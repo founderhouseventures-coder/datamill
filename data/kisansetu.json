@@ -45,5 +45,50 @@
   "source": "https://en.wikipedia.org/wiki/E-NAM",
   "official": "https://enam.gov.in",
   "added": "2026-12-22"
+ },
+ {
+  "slug": "pradhan-mantri-kisan-samman-nidhi",
+  "title": "Pradhan Mantri Kisan Samman Nidhi",
+  "description": "PM Kisan Samman Nidhi gives eligible Indian farmers up to ₹6,000 a year as direct income support.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "It is a government cash transfer scheme for farmers.",
+     "It provides a yearly payment of up to ₹6,000 per farmer."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "Any farmer who meets the eligibility criteria set by the Ministry of Agriculture.",
+     "The scheme is nationwide across India."
+    ]
+   },
+   {
+    "heading": "What it gives",
+    "items": [
+     "Direct cash is transferred to the farmer’s bank account each year.",
+     "The amount is meant as a minimum income support."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "The scheme was first tried in Telangana as the Rythu Bandhu program.",
+     "It is funded by the central government each year."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "PM किसान सम्मान निधि हर पात्र किसान को सालाना अधिकतम ₹6,000 सीधे बैंक में भेजता है। यह योजना पूरे भारत में लागू है और किसानों को न्यूनतम आय समर्थन देती है। यह पहले तेलंगाना में रिथु बंधु योजना के रूप में शुरू हुई थी।"
+    ]
+   }
+  ],
+  "rev": 1387739855,
+  "source": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
+  "official": "https://pmkisan.gov.in",
+  "added": "2026-12-23"
  }
 ]

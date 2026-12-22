@@ -1,34 +1,36 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 0,
+   "made": 30,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1797963112608
+   "lastOk": 1797983672776
   },
   "framescout": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1797963133380
+   "lastOk": 1797983683926
   },
   "kisansetu": {
-   "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1797963166393
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1797985508060,
+   "lastOk": 1797983690476,
+   "error": "Remunerative Approach for Agriculture and Allied sector Rejuvenation: summary failed its source check"
   },
   "cramwise": {
-   "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1797963339684
+   "made": 3,
+   "fails": 1,
+   "nextTry": 1797985511212,
+   "lastOk": 1797983696197,
+   "error": "The operation was aborted due to timeout"
   },
   "campusflow": {
    "made": 0,
    "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1797963112608
+   "nextTry": 1797994483925,
+   "lastOk": 1797983683925
   },
   "people-trestle": {
    "made": 0,
@@ -63,5 +65,5 @@
  },
  "budget": 90000,
  "day": "2026-12-23",
- "tokens": 0
+ "tokens": 9942
 }

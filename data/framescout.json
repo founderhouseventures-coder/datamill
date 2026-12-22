@@ -1,27 +1,19 @@
 [
  {
+  "title": "Mayday",
+  "date": "2026-09-04",
+  "directors": "John Francis Daley, Jonathan Goldstein",
+  "genres": "action-adventure film, action comedy film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q124743667"
+ },
+ {
   "title": "Tenzing",
   "date": "2026-09-04",
   "directors": "Jennifer Peedom",
   "genres": "biographical film, drama film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q134386482"
- },
- {
-  "title": "Elsinore",
-  "date": "2026-09-04",
-  "directors": "Simon Stone",
-  "genres": "biographical film, drama film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q137722359"
- },
- {
-  "title": "Mr. Nelson, Did You Kill People?",
-  "date": "2026-09-04",
-  "directors": "Shinya Tsukamoto",
-  "genres": "war drama",
-  "languages": "English, Vietnamese",
-  "source": "https://www.wikidata.org/entity/Q140681528"
  },
  {
   "title": "The Liberation",
@@ -48,20 +40,20 @@
   "source": "https://www.wikidata.org/entity/Q136673076"
  },
  {
-  "title": "Mayday",
+  "title": "Elsinore",
   "date": "2026-09-04",
-  "directors": "John Francis Daley, Jonathan Goldstein",
-  "genres": "action-adventure film, action comedy film",
+  "directors": "Simon Stone",
+  "genres": "biographical film, drama film",
   "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q124743667"
+  "source": "https://www.wikidata.org/entity/Q137722359"
  },
  {
-  "title": "Winkle Twinkle",
+  "title": "Mr. Nelson, Did You Kill People?",
   "date": "2026-09-04",
-  "directors": "Srijit Mukherji",
-  "genres": "political drama",
-  "languages": "Bangla",
-  "source": "https://www.wikidata.org/entity/Q141118646"
+  "directors": "Shinya Tsukamoto",
+  "genres": "war drama",
+  "languages": "English, Vietnamese",
+  "source": "https://www.wikidata.org/entity/Q140681528"
  },
  {
   "title": "Dharmasthala Niyojakavargam",
@@ -70,6 +62,14 @@
   "genres": "action film, drama film",
   "languages": "Telugu",
   "source": "https://www.wikidata.org/entity/Q141682656"
+ },
+ {
+  "title": "Winkle Twinkle",
+  "date": "2026-09-04",
+  "directors": "Srijit Mukherji",
+  "genres": "political drama",
+  "languages": "Bangla",
+  "source": "https://www.wikidata.org/entity/Q141118646"
  },
  {
   "title": "To Binu Anya Gati Nahi 2",
@@ -83,7 +83,7 @@
   "title": "Primetime",
   "date": "2026-09-05",
   "directors": "Lance Oppenheim",
-  "genres": "crime thriller film, biographical film, psychological thriller",
+  "genres": "crime thriller film, psychological thriller, biographical film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q133273688"
  },
@@ -104,14 +104,6 @@
   "source": "https://www.wikidata.org/entity/Q141336617"
  },
  {
-  "title": "Company",
-  "date": "2026-09-08",
-  "directors": "Casey Affleck",
-  "genres": "detective film, mystery film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q140673897"
- },
- {
   "title": "Musk",
   "date": "2026-09-08",
   "directors": "Alex Gibney",
@@ -120,20 +112,12 @@
   "source": "https://www.wikidata.org/entity/Q117253374"
  },
  {
-  "title": "The Housewife",
-  "date": "2026-09-10",
-  "directors": "Ben Shirinian",
-  "genres": "drama film",
+  "title": "Company",
+  "date": "2026-09-08",
+  "directors": "Casey Affleck",
+  "genres": "detective film, mystery film",
   "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q134540619"
- },
- {
-  "title": "The Uprising",
-  "date": "2026-09-10",
-  "directors": "Paul Greengrass",
-  "genres": "historical drama film, historical drama, action film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q135103999"
+  "source": "https://www.wikidata.org/entity/Q140673897"
  },
  {
   "title": "Runner",
@@ -144,12 +128,28 @@
   "source": "https://www.wikidata.org/entity/Q133809675"
  },
  {
+  "title": "The Uprising",
+  "date": "2026-09-10",
+  "directors": "Paul Greengrass",
+  "genres": "historical drama film, historical drama, action film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q135103999"
+ },
+ {
   "title": "Sardar 2",
   "date": "2026-09-10",
   "directors": "P.S Mithran",
   "genres": "",
   "languages": "Tamil",
   "source": "https://www.wikidata.org/entity/Q129255849"
+ },
+ {
+  "title": "The Housewife",
+  "date": "2026-09-10",
+  "directors": "Ben Shirinian",
+  "genres": "drama film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q134540619"
  },
  {
   "title": "Being Heumann",
@@ -162,7 +162,7 @@
  {
   "title": "Oasis: Don't Look Back in Anger",
   "date": "2026-09-10",
-  "directors": "Will Lovelace, Dylan Southern",
+  "directors": "Dylan Southern, Will Lovelace",
   "genres": "music documentary film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q140690388"
@@ -176,36 +176,12 @@
   "source": "https://www.wikidata.org/entity/Q141168534"
  },
  {
-  "title": "Always Lalisa",
-  "date": "2026-09-11",
-  "directors": "Sue Kim",
-  "genres": "biographical film, music documentary film, music-themed film, documentary film",
-  "languages": "English, Korean, Thai",
-  "source": "https://www.wikidata.org/entity/Q141155722"
- },
- {
-  "title": "Dorothy",
-  "date": "2026-09-11",
-  "directors": "Karthik Subbaraj",
-  "genres": "",
-  "languages": "",
-  "source": "https://www.wikidata.org/entity/Q140897986"
- },
- {
   "title": "The Fix",
   "date": "2026-09-11",
   "directors": "Guy Moshe",
   "genres": "action film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q130367869"
- },
- {
-  "title": "Not My Dog",
-  "date": "2026-09-11",
-  "directors": "Danny LeGare",
-  "genres": "adventure film, family film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141561786"
  },
  {
   "title": "The Face of Horror",
@@ -216,20 +192,36 @@
   "source": "https://www.wikidata.org/entity/Q136773031"
  },
  {
+  "title": "Always Lalisa",
+  "date": "2026-09-11",
+  "directors": "Sue Kim",
+  "genres": "music documentary film, music-themed film, biographical film, documentary film",
+  "languages": "English, Korean, Thai",
+  "source": "https://www.wikidata.org/entity/Q141155722"
+ },
+ {
+  "title": "Not My Dog",
+  "date": "2026-09-11",
+  "directors": "Danny LeGare",
+  "genres": "family film, adventure film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q141561786"
+ },
+ {
+  "title": "Dorothy",
+  "date": "2026-09-11",
+  "directors": "Karthik Subbaraj",
+  "genres": "",
+  "languages": "",
+  "source": "https://www.wikidata.org/entity/Q140897986"
+ },
+ {
   "title": "Misty Green",
   "date": "2026-09-12",
   "directors": "Chris Rock",
   "genres": "drama film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q135494084"
- },
- {
-  "title": "The Surgeon",
-  "date": "2026-09-12",
-  "directors": "Roshan Sethi",
-  "genres": "action thriller",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141162720"
  },
  {
   "title": "I Play Rocky",
@@ -254,6 +246,14 @@
   "genres": "comedy drama",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q137380437"
+ },
+ {
+  "title": "The Surgeon",
+  "date": "2026-09-12",
+  "directors": "Roshan Sethi",
+  "genres": "action thriller",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q141162720"
  },
  {
   "title": "Love of Your Life",
@@ -307,7 +307,7 @@
   "title": "Run Hide Fight: Infidels",
   "date": "2026-09-16",
   "directors": "Kyle Rankin",
-  "genres": "thriller film, action film",
+  "genres": "action film, thriller film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q140930829"
  },
@@ -376,6 +376,14 @@
   "source": "https://www.wikidata.org/entity/Q141256275"
  },
  {
+  "title": "Sense and Sensibility",
+  "date": "2026-09-25",
+  "directors": "Georgia Oakley",
+  "genres": "romantic drama film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q135436961"
+ },
+ {
   "title": "The Vvaan: Force of the Forrest",
   "date": "2026-09-25",
   "directors": "Deepak Kumar Mishra",
@@ -387,7 +395,7 @@
   "title": "Unabomber",
   "date": "2026-09-25",
   "directors": "Janus Metz Pedersen",
-  "genres": "biographical film, thriller film, drama film",
+  "genres": "thriller film, biographical film, drama film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q139596561"
  },
@@ -398,14 +406,6 @@
   "genres": "drama film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q141313877"
- },
- {
-  "title": "Sense and Sensibility",
-  "date": "2026-09-25",
-  "directors": "Georgia Oakley",
-  "genres": "romantic drama film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q135436961"
  },
  {
   "title": "Indiaː As I Didn't Know Her",
@@ -448,20 +448,20 @@
   "source": "https://www.wikidata.org/entity/Q141610759"
  },
  {
-  "title": "Rolling Loud: The Movie",
-  "date": "2026-10-02",
-  "directors": "Jeremy Garelick",
-  "genres": "comedy film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q132860000"
- },
- {
   "title": "Drishyam: The Conclusion",
   "date": "2026-10-02",
   "directors": "Abhishek Pathak",
   "genres": "crime thriller film",
   "languages": "Hindi",
   "source": "https://www.wikidata.org/entity/Q141475414"
+ },
+ {
+  "title": "Rolling Loud: The Movie",
+  "date": "2026-10-02",
+  "directors": "Jeremy Garelick",
+  "genres": "comedy film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q132860000"
  },
  {
   "title": "Behemoth!",
@@ -520,22 +520,6 @@
   "source": "https://www.wikidata.org/entity/Q134588273"
  },
  {
-  "title": "Found Alive",
-  "date": "2026-10-08",
-  "directors": "Carlota Pereda",
-  "genres": "thriller film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141530063"
- },
- {
-  "title": "Plucked",
-  "date": "2026-10-08",
-  "directors": "Usher Morgan, Katie Vincent",
-  "genres": "",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141666489"
- },
- {
   "title": "The Social Reckoning",
   "date": "2026-10-08",
   "directors": "Aaron Sorkin",
@@ -560,12 +544,20 @@
   "source": "https://www.wikidata.org/entity/Q137441668"
  },
  {
-  "title": "14th",
-  "date": "2026-10-09",
-  "directors": "Ava DuVernay",
-  "genres": "documentary film",
+  "title": "Found Alive",
+  "date": "2026-10-08",
+  "directors": "Carlota Pereda",
+  "genres": "thriller film",
   "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141182280"
+  "source": "https://www.wikidata.org/entity/Q141530063"
+ },
+ {
+  "title": "Plucked",
+  "date": "2026-10-08",
+  "directors": "Usher Morgan, Katie Vincent",
+  "genres": "",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q141666489"
  },
  {
   "title": "The Beast",
@@ -574,6 +566,14 @@
   "genres": "action film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q131187454"
+ },
+ {
+  "title": "14th",
+  "date": "2026-10-09",
+  "directors": "Ava DuVernay",
+  "genres": "documentary film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q141182280"
  },
  {
   "title": "Street Fighter",
@@ -592,22 +592,6 @@
   "source": "https://www.wikidata.org/entity/Q124128618"
  },
  {
-  "title": "Klara and the Sun",
-  "date": "2026-10-15",
-  "directors": "Taika Waititi",
-  "genres": "dystopian film, science fiction film, drama film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q124409386"
- },
- {
-  "title": "Maserati: The Brothers",
-  "date": "2026-10-15",
-  "directors": "Robert Moresco",
-  "genres": "biographical film, drama film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q131293830"
- },
- {
   "title": "Confession",
   "date": "2026-10-15",
   "directors": "Václav Marhoul",
@@ -624,14 +608,6 @@
   "source": "https://www.wikidata.org/entity/Q141921095"
  },
  {
-  "title": "Jailer 3",
-  "date": "2026-10-15",
-  "directors": "Nelson Dilipkumar",
-  "genres": "action comedy film",
-  "languages": "Tamil",
-  "source": "https://www.wikidata.org/entity/Q133255153"
- },
- {
   "title": "The Golden Daku",
   "date": "2026-10-15",
   "directors": "Nandita Roy, Shiboprosad Mukherjee",
@@ -640,12 +616,28 @@
   "source": "https://www.wikidata.org/entity/Q141740047"
  },
  {
-  "title": "Prahaar: The Ujjwal Nikam Story",
-  "date": "2026-10-16",
-  "directors": "Avinash Arun",
-  "genres": "",
-  "languages": "Hindi",
-  "source": "https://www.wikidata.org/entity/Q140694628"
+  "title": "Klara and the Sun",
+  "date": "2026-10-15",
+  "directors": "Taika Waititi",
+  "genres": "dystopian film, science fiction film, drama film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q124409386"
+ },
+ {
+  "title": "Maserati: The Brothers",
+  "date": "2026-10-15",
+  "directors": "Robert Moresco",
+  "genres": "biographical film, drama film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q131293830"
+ },
+ {
+  "title": "Jailer 3",
+  "date": "2026-10-15",
+  "directors": "Nelson Dilipkumar",
+  "genres": "action comedy film",
+  "languages": "Tamil",
+  "source": "https://www.wikidata.org/entity/Q133255153"
  },
  {
   "title": "Emperor vs Sarat Chandra",
@@ -654,6 +646,14 @@
   "genres": "historical drama film",
   "languages": "Bangla",
   "source": "https://www.wikidata.org/entity/Q138307614"
+ },
+ {
+  "title": "Prahaar: The Ujjwal Nikam Story",
+  "date": "2026-10-16",
+  "directors": "Avinash Arun",
+  "genres": "",
+  "languages": "Hindi",
+  "source": "https://www.wikidata.org/entity/Q140694628"
  },
  {
   "title": "DeSu7",
@@ -792,20 +792,20 @@
   "source": "https://www.wikidata.org/entity/Q142212233"
  },
  {
-  "title": "Beware Boiúna",
-  "date": "2026-11-12",
-  "directors": "Mike P. Nelson",
-  "genres": "horror film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q141052811"
- },
- {
   "title": "How to Rob a Bank",
   "date": "2026-11-12",
   "directors": "David Leitch",
   "genres": "heist film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q134520822"
+ },
+ {
+  "title": "Beware Boiúna",
+  "date": "2026-11-12",
+  "directors": "Mike P. Nelson",
+  "genres": "horror film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q141052811"
  },
  {
   "title": "Heartland",
@@ -835,7 +835,7 @@
   "title": "Steps",
   "date": "2026-11-20",
   "directors": "John Ripa, Alyce Tzue",
-  "genres": "comedy film, family film, musical film, adventure film, fantasy film",
+  "genres": "family film, musical film, adventure film, comedy film, fantasy film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q140324214"
  },
@@ -940,7 +940,7 @@
   "date": "2026-12-03",
   "directors": "Madhusree Dutta",
   "genres": "documentary film",
-  "languages": "German, Polish, English, Bangla, Mandarin",
+  "languages": "Polish, German, English, Mandarin, Bangla",
   "source": "https://www.wikidata.org/entity/Q142202385"
  },
  {
@@ -976,18 +976,10 @@
   "source": "https://www.wikidata.org/entity/Q115596471"
  },
  {
-  "title": "Above the Below",
-  "date": "2026-12-04",
-  "directors": "Idris Elba",
-  "genres": "survival film, thriller film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q125822675"
- },
- {
   "title": "Maatrubhumi: May War Rest in Peace",
   "date": "2026-12-04",
   "directors": "Apoorva Lakhia",
-  "genres": "war drama, historical film, historical drama film, action thriller, thriller film, action film, war film, drama film",
+  "genres": "action thriller, historical drama film, war drama, historical film, thriller film, war film, action film, drama film",
   "languages": "Hindi",
   "source": "https://www.wikidata.org/entity/Q137610467"
  },
@@ -998,6 +990,14 @@
   "genres": "biographical film",
   "languages": "Hindi",
   "source": "https://www.wikidata.org/entity/Q140471519"
+ },
+ {
+  "title": "Above the Below",
+  "date": "2026-12-04",
+  "directors": "Idris Elba",
+  "genres": "survival film, thriller film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q125822675"
  },
  {
   "title": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -1035,7 +1035,7 @@
   "title": "Avengers: Doomsday",
   "date": "2026-12-14",
   "directors": "Anthony Russo, Joe Russo",
-  "genres": "superhero film, science fiction film, adventure film, action film",
+  "genres": "superhero film, adventure film, science fiction film, action film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q113244839"
  },
@@ -1056,6 +1056,14 @@
   "source": "https://www.wikidata.org/entity/Q142435951"
  },
  {
+  "title": "Here Be Dragons",
+  "date": "2027-01-01",
+  "directors": "Iria Gómez Concheiro",
+  "genres": "thriller film, science fiction film, drama film",
+  "languages": "Spanish",
+  "source": "https://www.wikidata.org/entity/Q141626467"
+ },
+ {
   "title": "Lizard Music",
   "date": "2027-01-01",
   "directors": "Benny Safdie",
@@ -1072,36 +1080,12 @@
   "source": "https://www.wikidata.org/entity/Q141249434"
  },
  {
-  "title": "Trust the Man",
-  "date": "2027-01-01",
-  "directors": "Will Graham",
-  "genres": "",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q142441529"
- },
- {
-  "title": "Turpentine",
-  "date": "2027-01-01",
-  "directors": "Craig Zobel",
-  "genres": "",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q142441532"
- },
- {
   "title": "Eddie and the Beanstalk",
   "date": "2027-01-01",
   "directors": "Rich Moore",
   "genres": "family film, adventure film, fantasy film",
   "languages": "English",
   "source": "https://www.wikidata.org/entity/Q142578454"
- },
- {
-  "title": "Tiny Steps Take Giant Leaps",
-  "date": "2027-01-01",
-  "directors": "Krupesh Thacker",
-  "genres": "biographical film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q139997339"
  },
  {
   "title": "Rendezvous with Rama",
@@ -1120,6 +1104,46 @@
   "source": "https://www.wikidata.org/entity/Q104898016"
  },
  {
+  "title": "Pendulum",
+  "date": "2027-01-01",
+  "directors": "Mark Heyman",
+  "genres": "thriller film, mystery film, horror film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q134114137"
+ },
+ {
+  "title": "Tiny Steps Take Giant Leaps",
+  "date": "2027-01-01",
+  "directors": "Krupesh Thacker",
+  "genres": "biographical film",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q139997339"
+ },
+ {
+  "title": "Trust the Man",
+  "date": "2027-01-01",
+  "directors": "Will Graham",
+  "genres": "",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q142441529"
+ },
+ {
+  "title": "Turpentine",
+  "date": "2027-01-01",
+  "directors": "Craig Zobel",
+  "genres": "",
+  "languages": "English",
+  "source": "https://www.wikidata.org/entity/Q142441532"
+ },
+ {
+  "title": "Cortés",
+  "date": "2027-01-01",
+  "directors": "Paul Mignot",
+  "genres": "historical film",
+  "languages": "Nahuatl, Yucatec Maya, Castilian Spanish",
+  "source": "https://www.wikidata.org/entity/Q141774352"
+ },
+ {
   "title": "Nanakda Pagla Bhare Haranfad",
   "date": "2027-01-01",
   "directors": "Krupesh Thacker",
@@ -1134,30 +1158,6 @@
   "genres": "drama film",
   "languages": "",
   "source": "https://www.wikidata.org/entity/Q142455590"
- },
- {
-  "title": "Here Be Dragons",
-  "date": "2027-01-01",
-  "directors": "Iria Gómez Concheiro",
-  "genres": "thriller film, science fiction film, drama film",
-  "languages": "Spanish",
-  "source": "https://www.wikidata.org/entity/Q141626467"
- },
- {
-  "title": "Pendulum",
-  "date": "2027-01-01",
-  "directors": "Mark Heyman",
-  "genres": "mystery film, thriller film, horror film",
-  "languages": "English",
-  "source": "https://www.wikidata.org/entity/Q134114137"
- },
- {
-  "title": "Cortés",
-  "date": "2027-01-01",
-  "directors": "Paul Mignot",
-  "genres": "historical film",
-  "languages": "Nahuatl, Yucatec Maya, Castilian Spanish",
-  "source": "https://www.wikidata.org/entity/Q141774352"
  },
  {
   "title": "The Take",
