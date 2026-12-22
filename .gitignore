@@ -1,0 +1,4 @@
+alert.txt
+node_modules/
+.vercel/
+.env*

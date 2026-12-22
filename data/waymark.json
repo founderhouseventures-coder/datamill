@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "six-month-roadmap-to-complete-a-half-marathon",
+  "title": "Six-Month Roadmap to Complete a Half Marathon",
+  "description": "A step-by-step weekly plan to build endurance, improve speed, and successfully finish a half marathon in six months.",
+  "sections": [
+   {
+    "heading": "Phase 1: Build Base (Weeks 1-4)",
+    "items": [
+     "Run three times per week, each session lasting 30 to 40 minutes at an easy pace.",
+     "Include one day of cross-training such as cycling or swimming for 45 minutes.",
+     "Perform a 10-minute dynamic warm-up before every run.",
+     "Stretch for 10 minutes after each workout.",
+     "Checkpoint: At the end of week 4, be able to run 5 kilometers continuously without walking."
+    ]
+   },
+   {
+    "heading": "Phase 2: Increase Distance (Weeks 5-8)",
+    "items": [
+     "Increase the long run by 1 kilometer each week, reaching 8 km by week 8.",
+     "Keep two easy runs of 30 minutes each week.",
+     "Add a hill-repeat session once during week 6 and repeat in week 8.",
+     "Continue cross-training once per week for 45 minutes.",
+     "Checkpoint: Complete an 8-kilometer run at a comfortable pace by the end of week 8."
+    ]
+   },
+   {
+    "heading": "Phase 3: Add Speed Work (Weeks 9-12)",
+    "items": [
+     "Introduce interval training once per week: 4×800 m fast with 400 m jog recovery.",
+     "Maintain a weekly long run of 10-12 km, adding 1 km every two weeks.",
+     "Keep two easy runs of 30-35 minutes each week.",
+     "Add core strengthening exercises twice a week for 15 minutes.",
+     "Checkpoint: Finish a 10-kilometer run in under 65 minutes by week 12."
+    ]
+   },
+   {
+    "heading": "Phase 4: Peak Training (Weeks 13-20)",
+    "items": [
+     "Run a 15-kilometer long run in week 16 and an 18-kilometer run in week 19.",
+     "Keep one interval session per week, increasing repeats to 5×800 m.",
+     "Schedule one tempo run of 6 km at a steady challenging pace each week.",
+     "Continue easy runs and core work as before.",
+     "Checkpoint: Complete an 18-kilometer run without walking and feel comfortable at race pace by week 20."
+    ]
+   },
+   {
+    "heading": "Phase 5: Taper and Race (Weeks 21-24)",
+    "items": [
+     "Keep short easy runs of 30 minutes and a light tempo run of 5 km in week 21.",
+     "Do a final 10-kilometer run at race pace in week 22.",
+     "Rest fully two days before race day and focus on hydration and nutrition.",
+     "Checkpoint: Successfully finish the half marathon on race day, maintaining target pace."
+    ]
+   }
+  ],
+  "added": "2026-12-22"
+ }
+]

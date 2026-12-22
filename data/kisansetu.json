@@ -1,0 +1,49 @@
+[
+ {
+  "slug": "e-nam",
+  "title": "E-NAM",
+  "description": "eNAM is a digital platform where Indian farmers can sell their produce online directly to buyers.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "eNAM is an online market for agricultural commodities.",
+     "It connects farmers, traders and buyers through a website and a mobile app."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "Farmers who want to sell crops without middlemen.",
+     "Traders, buyers, processors and exporters looking for quality produce."
+    ]
+   },
+   {
+    "heading": "What it gives",
+    "items": [
+     "Instant weighing, same‑day stock lift and online payment.",
+     "Real‑time price information and transparent bidding.",
+     "Access to over 90 commodities across 1000 markets in 18 states."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "You can trade using the eNAM app in 8 languages.",
+     "Features like gate entry, BHIM UPI and MIS dashboard help you track sales.",
+     "One licence works for all markets in your state."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "eNAM एक डिजिटल प्लेटफ़ॉर्म है जहाँ किसान सीधे खरीदारों को अपनी फ़सल बेच सकते हैं। यह ऐप से त्वरित वजन, उसी दिन स्टॉक उठाना और ऑनलाइन भुगतान देता है। 1000 बाजारों में 90 से अधिक वस्तुएँ उपलब्ध हैं।"
+    ]
+   }
+  ],
+  "rev": 1382864999,
+  "source": "https://en.wikipedia.org/wiki/E-NAM",
+  "official": "https://enam.gov.in",
+  "added": "2026-12-22"
+ }
+]
