@@ -8,7 +8,7 @@ export const jobs = {
     title: "Open US federal grants for nonprofits", intro: "Live opportunities open to 501(c)(3) nonprofits, from Grants.gov. Closed grants are removed every day.",
   },
   framescout: {
-    kind: "movies", slot: "01:00", quota: 1, keep: 150, name: "FrameScout", site: "https://framescout.vercel.app", accent: "#b3472f",
+    kind: "movies", slot: "01:00", quota: 1, keep: 150, name: "FrameScout", site: "https://framescout-olive.vercel.app", accent: "#b3472f",
     title: "New and upcoming films", intro: "First releases from the last four months and the next two, from Wikidata. Older titles drop off by themselves.",
   },
   kisansetu: {
