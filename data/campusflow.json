@@ -1,1 +1,161 @@
-[]
+[
+ {
+  "slug": "physics-work-energy-and-power-class-test-1",
+  "title": "Physics: Work, energy and power: class test 1",
+  "description": "Ten checked questions on Physics: Work, energy and power, with an answer key.",
+  "chapter": "Physics: Work, energy and power",
+  "questions": [
+   {
+    "id": "a-1500-kg-car-accelerates-from-rest-to-20-m-s-in-10-s-assumi",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 1500 kg car accelerates from rest to 20 m/s in 10 s. Assuming constant power output, what is the average power supplied?",
+    "options": [
+     25000,
+     30000,
+     35000,
+     40000
+    ],
+    "unit": "W",
+    "answer": 1,
+    "solution": "The work done equals the change in kinetic energy: ½·1500·20² = 3.0×10⁵ J. Dividing by the time (10 s) gives an average power of 3.0×10⁴ W.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-block-slides-down-a-frictionless-8-m-long-incline-that-mak",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A block slides down a frictionless 8 m long incline that makes 30° with the horizontal, starting from rest. Find its speed at the bottom.",
+    "options": [
+     6.26,
+     7.07,
+     8.86,
+     9.9
+    ],
+    "unit": "m/s",
+    "answer": 2,
+    "solution": "The vertical drop is h = L·sinθ = 8·sin30° = 4 m. Using energy conservation, v = √(2gh) = √(2·9.8·4) ≈ 8.86 m/s.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-2-kg-mass-is-lifted-vertically-5-m-at-constant-speed-find-",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 2 kg mass is lifted vertically 5 m at constant speed. Find the work done by the lifting force.",
+    "options": [
+     10,
+     20,
+     50,
+     98
+    ],
+    "unit": "J",
+    "answer": 3,
+    "solution": "The work equals the change in gravitational potential energy. Multiply mass, gravitational acceleration (9.8 m/s^2) and height. The result is 98 joules.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-particle-of-mass-1-2-kg-moves-under-a-variable-force-f-x-5",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A particle of mass 1.2 kg moves under a variable force F(x)=5-0.8x newtons from x=0 to x=4 m. Find the net work done by the force.",
+    "options": [
+     12,
+     13.6,
+     14.5,
+     15.2
+    ],
+    "unit": "J",
+    "answer": 1,
+    "solution": "Integrate the force over the displacement: ∫0^4 (5-0.8x)dx gives 5x-0.4x^2 evaluated between 0 and 4. Subtract to obtain 13.6 joules.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-60-w-light-bulb-is-powered-for-3-minutes-find-the-energy-c",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 60 W light bulb is powered for 3 minutes. Find the energy consumed in joules.",
+    "options": [
+     5400,
+     7200,
+     10800,
+     18000
+    ],
+    "unit": "J",
+    "answer": 2,
+    "solution": "Convert the time to seconds (3 minutes = 180 s) and multiply by the power. The product gives the energy in joules.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-2-kg-particle-is-acted-on-by-a-constant-horizontal-force-o",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 2 kg particle is acted on by a constant horizontal force of 10 N starting from rest. When its speed reaches 5 m/s, what distance has it traveled?",
+    "options": [
+     1.8,
+     2.5,
+     3,
+     4
+    ],
+    "unit": "m",
+    "answer": 1,
+    "solution": "The kinetic energy at 5 m/s is ½mv² = 25 J. Since work equals force times distance, divide the kinetic energy by the force to obtain the distance traveled.",
+    "added": "2026-12-23"
+   },
+   {
+    "id": "a-0-5-kg-ball-is-dropped-from-a-height-of-8-m-air-resistance",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 0.5 kg ball is dropped from a height of 8 m (air resistance ignored). What is its kinetic energy just before it hits the ground?",
+    "options": [
+     27.5,
+     31.4,
+     39.2,
+     45.6
+    ],
+    "unit": "J",
+    "answer": 2,
+    "solution": "The ball starts from rest, so its kinetic energy equals the loss in gravitational potential energy. Potential energy lost is m·g·h. Substituting the given values gives the kinetic energy.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-3-kg-block-is-attached-to-a-spring-with-spring-constant-20",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 3 kg block is attached to a spring with spring constant 200 N/m on a frictionless surface. The spring is compressed 0.15 m and released. What is the maximum speed of the block?",
+    "options": [
+     0.85,
+     1.22,
+     1.5,
+     2
+    ],
+    "unit": "m/s",
+    "answer": 1,
+    "solution": "The stored elastic energy (½kx²) converts entirely to kinetic energy (½mv²) at the equilibrium point. Equate the two energies and solve for v, giving v = x·√(k/m).",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-60-w-motor-lifts-a-4-kg-load-vertically-at-constant-speed-",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A 60 W motor lifts a 4 kg load vertically at constant speed. How much time is required to raise the load through 10 m?",
+    "options": [
+     4.1,
+     6.53,
+     8.2,
+     10
+    ],
+    "unit": "s",
+    "answer": 1,
+    "solution": "Work done equals the gain in gravitational potential energy, m·g·h. Power is work per unit time, so time equals work divided by power. Substituting the numbers yields the required time.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-particle-moves-along-the-x-axis-under-a-force-f-x-3x2-n-x-",
+    "chapter": "Physics: Work, energy and power",
+    "question": "A particle moves along the x‑axis under a force F(x)=3x² N (x in metres). Starting from rest at x=0, what is the work done by the force when the particle reaches x=2 m?",
+    "options": [
+     6,
+     8,
+     10,
+     12
+    ],
+    "unit": "J",
+    "answer": 1,
+    "solution": "Work is the integral of the force over displacement: ∫₀²3x²dx. Performing the integration gives x³ evaluated from 0 to 2, which equals 8 J.",
+    "added": "2026-12-24"
+   }
+  ],
+  "added": "2026-12-24"
+ }
+]
