@@ -22,7 +22,7 @@ export const makers = {
     const mine = items.filter((q) => q.chapter === chapter);
     const { questions = [] } = await askJson(state, `Write 6 original single-correct numerical questions for Indian JEE/NEET students. Chapter: ${chapter}. Mix easy, medium and hard. Do not copy from any book, exam or website.
 Return JSON {"questions":[{"question","options":[4 different numbers],"unit":"unit or empty","answer":index 0-3,"expression":"the final answer as pure arithmetic with numbers substituted, using only + - * / ** ( ) sqrt sin cos tan log exp abs PI, angles in radians","solution":"2 to 5 short sentences that never mention the options"}]}.
-Give every constant in the question. Use plain text, no LaTeX. Options must be plain JSON numbers rounded to 3 significant figures.
+Give every constant in the question. For work or power, say which force does it. Use plain text, no LaTeX. Options must be plain JSON numbers rounded to 3 significant figures.
 Do not repeat these: ${mine.slice(-15).map((q) => q.question.slice(0, 90)).join(" | ") || "none"}`, 0.9);
     const fresh = questions.filter((q) => goodQuestion(q) && !mine.some((m) => similar(m.question, q.question))).map(sortOptions);
     if (!fresh.length) throw new Error("no question passed the arithmetic check");
