@@ -90,5 +90,144 @@
   "source": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
   "official": "https://pmkisan.gov.in",
   "added": "2026-12-23"
+ },
+ {
+  "slug": "soil-health-card-scheme",
+  "title": "Soil Health Card Scheme",
+  "description": "Soil Health Card Scheme gives farmers personalised soil test results and fertilizer advice.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "A government programme that provides soil health cards to farmers.",
+     "Cards contain crop‑wise nutrient and fertilizer recommendations."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "All farmers across India can receive a card for their farm."
+    ]
+   },
+   {
+    "heading": "What it gives",
+    "items": [
+     "Soil samples are tested in labs and experts suggest measures to improve soil.",
+     "Helps increase yields while lowering input costs."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "The scheme is funded with ₹568 crore, with ₹100 crore given to states for cards and labs."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "यह योजना किसानों को मिट्टी की जांच के आधार पर पोषक तत्वों की सलाह देती है। कार्ड में फसल‑वार उर्वरक की सिफ़ारिशें होती हैं। इस योजना के लिए सरकार ने ₹568 करोड़ बजट रखा है।"
+    ]
+   }
+  ],
+  "rev": 1388071350,
+  "source": "https://en.wikipedia.org/wiki/Soil_Health_Card_Scheme",
+  "official": "https://soilhealth.dac.gov.in",
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "pradhan-mantri-fasal-bima-yojana",
+  "title": "Pradhan Mantri Fasal Bima Yojana",
+  "description": "This scheme gives crop insurance to farmers so they get financial help if their notified crop is damaged or fails due to natural risks.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "It is a crop insurance scheme for farmers’ yields.",
+     "It gives comprehensive insurance cover against crop failure.",
+     "It is run by the Ministry of Agriculture and Farmers Welfare.",
+     "Selected insurance companies implement the scheme."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "All farmers growing notified crops in a notified area can join.",
+     "The farmer must have an insurable interest in the crop.",
+     "Enrolment is voluntary from the 2020 Kharif season."
+    ]
+   },
+   {
+    "heading": "What it covers",
+    "items": [
+     "Food crops, oilseeds, and annual commercial or horticultural crops.",
+     "Loss from prevented sowing due to deficit rainfall or bad weather.",
+     "Yield loss from drought, flood, pests, disease, fire, storm, hailstorm, lightning, and cyclone.",
+     "Post-harvest loss for up to two weeks for certain crops.",
+     "Loss from localized calamities like hailstorm, landslide, cloud burst, and lightning.",
+     "Add-on cover for wild animal attacks where states allow."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "The unit of insurance is usually a village or village panchayat for major crops.",
+     "Claims are assessed at the individual farmer’s field for localized calamities and post-harvest loss.",
+     "Losses from war, nuclear risks, malicious damage, and preventable risks are not covered.",
+     "The state government selects the insurance company through bidding."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "यह फसल बीमा योजना किसानों को फसल नुकसान होने पर आर्थिक मदद देती है। अधिसूचित फसल उगाने वाले सभी किसान शामिल हो सकते हैं, और 2020 से यह स्वैच्छिक है। यह सूखा, बाढ़, तूफान, ओलावृष्टि और कीटों जैसे जोखिमों को कवर करती है, पर युद्ध या जानबूझकर नुकसान शामिल नहीं है।"
+    ]
+   }
+  ],
+  "rev": 1342955743,
+  "source": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana",
+  "official": "https://pmfby.gov.in",
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "rythu-bandhu-scheme",
+  "title": "Rythu Bandhu scheme",
+  "description": "Rythu Bandhu is a Telangana government cash support of ₹5,000 per acre each season to help farmers invest in two crops a year.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "A direct cash assistance program for farm investment."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "All land‑owners in Telangana can receive it; tenant farmers are excluded."
+    ]
+   },
+   {
+    "heading": "What it gives",
+    "items": [
+     "₹5,000 per acre each season (₹10,000 per year) paid by bank cheque.",
+     "A Pattadar Passbook is issued with the payment."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "Payments go to land owners, not the tillers; rich owners also receive it.",
+     "Farmers can refuse the money through the ‘Give it up!’ option."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "रायथु बंधु योजना तेलंगाना सरकार की सीधी नकद सहायता है। हर एक एकड़ के लिए दो फसलों में ₹5,000, यानी साल में कुल ₹10,000 मिलते हैं। भुगतान जमीन मालिक को बैंक चेक से मिलता है, किरायेदार किसान इस योजना में शामिल नहीं हैं।"
+    ]
+   }
+  ],
+  "rev": 1388060665,
+  "source": "https://en.wikipedia.org/wiki/Rythu_Bandhu_scheme",
+  "added": "2026-12-23"
  }
 ]

@@ -43,5 +43,140 @@
   "answer": 2,
   "solution": "The vertical drop is h = L·sinθ = 8·sin30° = 4 m. Using energy conservation, v = √(2gh) = √(2·9.8·4) ≈ 8.86 m/s.",
   "added": "2026-12-23"
+ },
+ {
+  "id": "a-2-kg-mass-is-lifted-vertically-5-m-at-constant-speed-find-",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 2 kg mass is lifted vertically 5 m at constant speed. Find the work done on the mass.",
+  "options": [
+   10,
+   20,
+   50,
+   98
+  ],
+  "unit": "J",
+  "answer": 3,
+  "solution": "The work equals the change in gravitational potential energy. Multiply mass, gravitational acceleration (9.8 m/s^2) and height. The result is 98 joules.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-particle-of-mass-1-2-kg-moves-under-a-variable-force-f-x-5",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A particle of mass 1.2 kg moves under a variable force F(x)=5-0.8x newtons from x=0 to x=4 m. Find the net work done by the force.",
+  "options": [
+   12,
+   13.6,
+   14.5,
+   15.2
+  ],
+  "unit": "J",
+  "answer": 1,
+  "solution": "Integrate the force over the displacement: ∫0^4 (5-0.8x)dx gives 5x-0.4x^2 evaluated between 0 and 4. Subtract to obtain 13.6 joules.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-60-w-light-bulb-is-powered-for-3-minutes-find-the-energy-c",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 60 W light bulb is powered for 3 minutes. Find the energy consumed in joules.",
+  "options": [
+   5400,
+   7200,
+   10800,
+   18000
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "Convert the time to seconds (3 minutes = 180 s) and multiply by the power. The product gives the energy in joules.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-2-kg-particle-is-acted-on-by-a-constant-horizontal-force-o",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 2 kg particle is acted on by a constant horizontal force of 10 N starting from rest. When its speed reaches 5 m/s, what distance has it traveled?",
+  "options": [
+   1.8,
+   2.5,
+   3,
+   4
+  ],
+  "unit": "m",
+  "answer": 1,
+  "solution": "The kinetic energy at 5 m/s is ½mv² = 25 J. Since work equals force times distance, divide the kinetic energy by the force to obtain the distance traveled.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-copper-wire-has-resistivity-1-68e-8-ohm-m-length-2-m-and-c",
+  "chapter": "Physics: Current electricity",
+  "question": "A copper wire has resistivity 1.68e-8 ohm·m, length 2 m and cross‑sectional area 1.0e-6 m^2. What is its resistance?",
+  "options": [
+   0.025,
+   0.03,
+   0.0336,
+   0.045
+  ],
+  "unit": "ohm",
+  "answer": 2,
+  "solution": "Use the formula R=ρL/A. Multiply resistivity by length and divide by the area. The calculation gives 0.0336 ohm.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "three-resistors-are-connected-in-series-10-an-unknown-resist",
+  "chapter": "Physics: Current electricity",
+  "question": "Three resistors are connected in series: 10 Ω, an unknown resistor R, and 20 Ω. The series combination is connected to a 30 V battery and the current measured is 0.5 A. Find R.",
+  "options": [
+   25,
+   30,
+   35,
+   40
+  ],
+  "unit": "ohm",
+  "answer": 1,
+  "solution": "Total resistance equals V/I = 30/0.5 = 60 Ω. Subtract the known resistors (10 Ω and 20 Ω) from 60 Ω to obtain the unknown resistance.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-wire-of-length-0-5-m-and-cross-section-2e-7-m-2-is-made-of",
+  "chapter": "Physics: Current electricity",
+  "question": "A wire of length 0.5 m and cross‑section 2e-7 m^2 is made of a material whose resistivity varies with temperature as ρ=ρ0[1+α(T−T0)], where ρ0=1.0e-6 Ω·m at T0=20°C and α=0.004 per°C. Find the resistance when the wire is at 80°C.",
+  "options": [
+   2.5,
+   2.8,
+   3.1,
+   3.4
+  ],
+  "unit": "ohm",
+  "answer": 2,
+  "solution": "First compute the resistivity at 80°C: ρ=1.0e-6[1+0.004·60]=1.24e-6 Ω·m. Then use R=ρL/A with L=0.5 m and A=2e-7 m^2 to obtain 3.10 Ω.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "a-12-v-battery-has-an-internal-resistance-of-0-5-and-is-conn",
+  "chapter": "Physics: Current electricity",
+  "question": "A 12 V battery has an internal resistance of 0.5 Ω and is connected to an external resistor of 3 Ω. What is the terminal voltage across the external resistor?",
+  "options": [
+   9.5,
+   10.3,
+   11,
+   12
+  ],
+  "unit": "V",
+  "answer": 1,
+  "solution": "The terminal voltage equals the emf multiplied by the fraction R_ext/(R_int+R_ext). Substituting the values gives about 10.3 volts.",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "in-a-circuit-a-100-resistor-is-in-series-with-a-parallel-com",
+  "chapter": "Physics: Current electricity",
+  "question": "In a circuit, a 100 Ω resistor is in series with a parallel combination of 200 Ω and 300 Ω resistors. What is the total resistance of the circuit?",
+  "options": [
+   180,
+   200,
+   220,
+   250
+  ],
+  "unit": "ohm",
+  "answer": 2,
+  "solution": "First find the equivalent resistance of the parallel part: (200·300)/(200+300)=120 Ω. Add the series 100 Ω to obtain a total of 220 Ω.",
+  "added": "2026-12-23"
  }
 ]

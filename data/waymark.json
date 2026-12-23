@@ -55,5 +55,117 @@
    }
   ],
   "added": "2026-12-22"
+ },
+ {
+  "slug": "six-month-roadmap-to-launch-a-personal-blog",
+  "title": "Six-Month Roadmap to Launch a Personal Blog",
+  "description": "Step‑by‑step plan to define your niche, learn basic web tools, create content, build the site, and launch it with regular promotion.",
+  "sections": [
+   {
+    "heading": "Phase 1: Define Niche and Goals (Weeks 1‑2)",
+    "items": [
+     "Write down three topics you are passionate about and choose one as the blog focus.",
+     "Identify the primary audience and list three problems you can help them solve.",
+     "Set a clear publishing schedule, such as one post per week.",
+     "Draft a simple mission statement that guides your content decisions.",
+     "Review the plan with a friend and note any needed adjustments."
+    ]
+   },
+   {
+    "heading": "Phase 2: Learn Core Tools (Weeks 3‑4)",
+    "items": [
+     "Watch introductory tutorials on markup language and stylesheet basics.",
+     "Practice creating three simple pages: home, about, and contact.",
+     "Explore a free website builder and complete its guided project.",
+     "Set up a local development folder and organize files with clear naming.",
+     "Write a short reflection on what tool feels most comfortable for you."
+    ]
+   },
+   {
+    "heading": "Phase 3: Create Initial Content (Weeks 5‑8)",
+    "items": [
+     "Outline five article ideas that match your niche and audience needs.",
+     "Write the first draft of the introductory post, focusing on your story.",
+     "Edit one draft each day, improving clarity and adding headings.",
+     "Gather two relevant images that are free to use and add captions.",
+     "Store each post in a separate file and label them with dates."
+    ]
+   },
+   {
+    "heading": "Phase 4: Build the Blog Site (Weeks 9‑12)",
+    "items": [
+     "Choose a simple theme that matches your style and install it on the builder.",
+     "Add navigation links to the home, about, and contact pages.",
+     "Insert the first three posts and format them using headings and lists.",
+     "Configure a basic contact form that sends messages to your email.",
+     "Test the site on two devices and fix any layout issues."
+    ]
+   },
+   {
+    "heading": "Phase 5: Launch and Promote (Weeks 13‑16)",
+    "items": [
+     "Publish the site publicly and share the link with three acquaintances.",
+     "Write a brief announcement post describing what readers can expect.",
+     "Post the announcement on two social platforms and invite feedback.",
+     "Schedule the next two weeks of content in a calendar.",
+     "Review analytics after one week and note which pages attract most visitors."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "six-month-roadmap-to-secure-a-junior-data-analyst-position",
+  "title": "Six-Month Roadmap to Secure a Junior Data Analyst Position",
+  "description": "A step‑by‑step plan that builds essential data analysis skills, a portfolio, and job‑search tactics over six months.",
+  "sections": [
+   {
+    "heading": "Phase 1: Foundations (Weeks 1‑4)",
+    "items": [
+     "Week 1: Review basic statistics concepts and complete practice problems.",
+     "Week 2: Finish an introductory course on spreadsheet analysis and practice with sample datasets.",
+     "Week 3: Learn essential SQL commands and run queries on a sample database.",
+     "Week 4 checkpoint: assess understanding through a short quiz and identify gaps."
+    ]
+   },
+   {
+    "heading": "Phase 2: Core Skills (Weeks 5‑8)",
+    "items": [
+     "Week 5: Complete a module on data cleaning techniques using a scripting language.",
+     "Week 6: Practice data manipulation and visualization with a plotting library on a tutorial dataset.",
+     "Week 7: Build a small end‑to‑end analysis report that includes data import, cleaning, and visual summary.",
+     "Week 8 checkpoint: submit the report for peer review and incorporate feedback."
+    ]
+   },
+   {
+    "heading": "Phase 3: Portfolio Projects (Weeks 9‑12)",
+    "items": [
+     "Week 9: Choose a public dataset and define a business question to answer.",
+     "Week 10: Perform exploratory analysis and draft initial findings.",
+     "Week 11: Create a polished dashboard that visualizes key insights.",
+     "Week 12 checkpoint: add the project to an online portfolio and write a brief case study."
+    ]
+   },
+   {
+    "heading": "Phase 4: Job Search (Weeks 13‑20)",
+    "items": [
+     "Weeks 13‑14: Update résumé to highlight data analysis skills and projects.",
+     "Weeks 15‑16: Write tailored cover letters for three target companies.",
+     "Weeks 17‑18: Apply to at least five relevant entry‑level positions each week.",
+     "Weeks 19‑20: Network with professionals on a career platform and request informational interviews.",
+     "Week 20 checkpoint: review application responses and adjust strategy."
+    ]
+   },
+   {
+    "heading": "Phase 5: Interview and Offer (Weeks 21‑24)",
+    "items": [
+     "Week 21: Research common interview questions and prepare concise stories for each skill.",
+     "Week 22: Conduct mock interviews focusing on technical problem solving.",
+     "Week 23: Review feedback, refine answers, and practice whiteboard coding exercises.",
+     "Week 24 checkpoint: evaluate readiness and schedule real interviews; aim to secure an offer."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
  }
 ]

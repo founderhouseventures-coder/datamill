@@ -13,42 +13,40 @@
    "lastOk": 1797983683926
   },
   "kisansetu": {
-   "made": 1,
-   "fails": 1,
-   "nextTry": 1797985508060,
-   "lastOk": 1797983690476,
-   "error": "Remunerative Approach for Agriculture and Allied sector Rejuvenation: summary failed its source check"
+   "made": 4,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1797996960673
   },
   "cramwise": {
-   "made": 3,
-   "fails": 1,
-   "nextTry": 1797985511212,
-   "lastOk": 1797983696197,
-   "error": "The operation was aborted due to timeout"
+   "made": 12,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1797996942566
   },
   "campusflow": {
    "made": 0,
    "fails": 0,
-   "nextTry": 1797994483925,
-   "lastOk": 1797983683925
+   "nextTry": 1798007583677,
+   "lastOk": 1797996783677
   },
   "people-trestle": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1797963171443
+   "lastOk": 1797996892030
   },
   "waymark": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1797963245778
+   "lastOk": 1797996905810
   },
   "gatherly": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1797963258010
+   "lastOk": 1797996911956
   },
   "workundo": {
    "made": 0,
@@ -65,5 +63,5 @@
  },
  "budget": 90000,
  "day": "2026-12-23",
- "tokens": 9942
+ "tokens": 42605
 }

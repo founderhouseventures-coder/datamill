@@ -62,5 +62,121 @@
    }
   ],
   "added": "2026-12-22"
+ },
+ {
+  "slug": "onboarding-checklist-for-customer-support-representative-small-indian-company",
+  "title": "Onboarding Checklist for Customer Support Representative – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new customer support representative settle in, understand processes, and start handling queries effectively.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Complete the pre‑employment paperwork and share required identification documents.",
+     "Review the welcome email containing company policies, reporting manager’s contact, and first‑day schedule.",
+     "Set up a professional email address and ensure a reliable internet connection at home if remote.",
+     "Install the VPN client and test connectivity using the provided credentials.",
+     "Familiarize with the company’s product catalog and FAQ documents sent in advance."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Attend the HR orientation to learn about company culture, values, and workplace guidelines.",
+     "Meet the team lead and get introduced to the support team members.",
+     "Receive the work laptop, headset, and access badge; verify they are functional.",
+     "Log into the employee portal, set a strong password, and update personal profile.",
+     "Review the daily shift schedule and break timings for the support desk."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Shadow an experienced support agent for at least two shifts and observe call handling.",
+     "Complete the mandatory e‑learning modules on product basics and communication etiquette.",
+     "Practice using the ticketing system by creating and updating sample tickets.",
+     "Participate in the daily stand‑up meeting to understand ongoing issues and priorities.",
+     "Receive feedback on initial mock calls and note areas for improvement."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Handle real customer queries under supervision, aiming for a set number of tickets per day.",
+     "Attend a weekly performance review with the manager to discuss metrics and challenges.",
+     "Update the knowledge base with any new solutions discovered during calls.",
+     "Complete the advanced training on escalation procedures and conflict resolution.",
+     "Review personal performance metrics and set goals for the next month."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Access the ticketing system with a unique user ID and password.",
+     "Log into the CRM platform to view customer histories and update records.",
+     "Use the internal chat application for quick communication with teammates.",
+     "Access the knowledge base repository and contribute new articles as needed.",
+     "Ensure the headset is configured with the VoIP software and test call quality."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "onboarding-checklist-for-junior-software-developer-small-indian-company",
+  "title": "Onboarding Checklist for Junior Software Developer (Small Indian Company)",
+  "description": "A step‑by‑step guide to help a new junior software developer integrate into a small Indian firm, covering preparations, first day, initial weeks, and required tools.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Confirm receipt of signed offer letter and required documents.",
+     "Set up personal email address and share it with HR for communication.",
+     "Provide the new hire with a brief company overview and team structure.",
+     "Arrange a workstation, monitor, and basic office supplies.",
+     "Create a company account for the employee in the HR portal."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Welcome the new hire, introduce them to the team and assign a buddy.",
+     "Give a tour of the office, including restrooms, pantry, and emergency exits.",
+     "Review the company mission, values, and basic policies.",
+     "Complete the mandatory compliance forms and collect emergency contact details.",
+     "Set up the workstation, login credentials, and basic software access."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Schedule brief meetings with key team members to explain current projects.",
+     "Enroll the employee in the internal code repository and assign read‑only access to starter projects.",
+     "Provide an introductory coding standards guide and a simple onboarding task.",
+     "Organize a short session on the development workflow and version‑control practices.",
+     "Arrange a one‑on‑one with the manager to discuss expectations and initial goals."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Assign a small, self‑contained feature or bug fix to be completed independently.",
+     "Conduct a code review of the first contribution and give constructive feedback.",
+     "Schedule a knowledge‑sharing session on the core product architecture.",
+     "Ensure the new hire has attended the mandatory security and data‑privacy training.",
+     "Review progress with the manager and adjust the onboarding plan as needed."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide login credentials for the company VPN, email, and messaging platform.",
+     "Grant access to the issue‑tracking system, continuous‑integration server, and staging environment.",
+     "Install the approved IDE, language runtimes, and required libraries on the workstation.",
+     "Add the employee to the relevant Git repositories with appropriate permissions.",
+     "Supply any required licenses for third‑party tools and document their usage policies."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
  }
 ]
