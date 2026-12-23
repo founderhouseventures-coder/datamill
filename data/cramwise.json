@@ -178,5 +178,185 @@
   "answer": 2,
   "solution": "First find the equivalent resistance of the parallel part: (200·300)/(200+300)=120 Ω. Add the series 100 Ω to obtain a total of 220 Ω.",
   "added": "2026-12-23"
+ },
+ {
+  "id": "a-0-5-kg-ball-is-dropped-from-a-height-of-8-m-air-resistance",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 0.5 kg ball is dropped from a height of 8 m (air resistance ignored). What is its kinetic energy just before it hits the ground?",
+  "options": [
+   27.5,
+   31.4,
+   39.2,
+   45.6
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "The ball starts from rest, so its kinetic energy equals the loss in gravitational potential energy. Potential energy lost is m·g·h. Substituting the given values gives the kinetic energy.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-3-kg-block-is-attached-to-a-spring-with-spring-constant-20",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 3 kg block is attached to a spring with spring constant 200 N/m on a frictionless surface. The spring is compressed 0.15 m and released. What is the maximum speed of the block?",
+  "options": [
+   0.85,
+   1.22,
+   1.5,
+   2
+  ],
+  "unit": "m/s",
+  "answer": 1,
+  "solution": "The stored elastic energy (½kx²) converts entirely to kinetic energy (½mv²) at the equilibrium point. Equate the two energies and solve for v, giving v = x·√(k/m).",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-60-w-motor-lifts-a-4-kg-load-vertically-at-constant-speed-",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 60 W motor lifts a 4 kg load vertically at constant speed. How much time is required to raise the load through 10 m?",
+  "options": [
+   4.1,
+   6.53,
+   8.2,
+   10
+  ],
+  "unit": "s",
+  "answer": 1,
+  "solution": "Work done equals the gain in gravitational potential energy, m·g·h. Power is work per unit time, so time equals work divided by power. Substituting the numbers yields the required time.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-particle-moves-along-the-x-axis-under-a-force-f-x-3x2-n-x-",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A particle moves along the x‑axis under a force F(x)=3x² N (x in metres). Starting from rest at x=0, what is the work done by the force when the particle reaches x=2 m?",
+  "options": [
+   6,
+   8,
+   10,
+   12
+  ],
+  "unit": "J",
+  "answer": 1,
+  "solution": "Work is the integral of the force over displacement: ∫₀²3x²dx. Performing the integration gives x³ evaluated from 0 to 2, which equals 8 J.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-1500-kg-car-travels-at-a-constant-speed-of-25-m-s-on-a-lev",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A 1500 kg car travels at a constant speed of 25 m/s on a level road. The total resistive force (air drag plus rolling resistance) is 400 N. What is the power supplied by the engine?",
+  "options": [
+   8000,
+   9000,
+   10000,
+   12000
+  ],
+  "unit": "W",
+  "answer": 2,
+  "solution": "At constant speed the engine power balances the resistive power loss, which is force times velocity. Multiplying the resistive force by the speed gives the required engine power.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-2-00-mol-sample-of-ideal-gas-initially-at-300-k-is-heated-",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A 2.00 mol sample of ideal gas initially at 300 K is heated at constant volume until its pressure rises from 1.00 atm to 3.00 atm. Find the final temperature.",
+  "options": [
+   850,
+   900,
+   930,
+   1000
+  ],
+  "unit": "K",
+  "answer": 1,
+  "solution": "Use the ideal gas law at constant volume, so pressure is proportional to temperature. Multiply the initial temperature by the pressure ratio 3/1. The result gives the final temperature.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-carnot-engine-operates-between-a-hot-reservoir-at-500-k-an",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A Carnot engine operates between a hot reservoir at 500 K and a cold reservoir at 300 K. If it absorbs 1500 J of heat from the hot reservoir, calculate the work done by the engine.",
+  "options": [
+   300,
+   450,
+   600,
+   750
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "The efficiency of a Carnot engine is 1 minus the temperature ratio of the reservoirs. Multiply this efficiency by the heat taken from the hot source to obtain the work output.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "0-500-kg-of-water-at-20-c-is-heated-until-it-becomes-saturat",
+  "chapter": "Physics: Thermodynamics",
+  "question": "0.500 kg of water at 20°C is heated until it becomes saturated steam at 100°C at 1 atm. Assume specific heat cw = 4.18 kJ·kg^-1·K^-1 and latent heat Lv = 2256 kJ·kg^-1. Find the total heat required.",
+  "options": [
+   1100,
+   1200,
+   1300,
+   1400
+  ],
+  "unit": "kJ",
+  "answer": 2,
+  "solution": "First calculate the sensible heat to raise the water from 20°C to 100°C, then add the latent heat needed for vaporization. Sum both contributions for the total heat.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-piston-of-cross-sectional-area-0-020-m-2-moves-upward-by-0",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A piston of cross‑sectional area 0.020 m^2 moves upward by 0.15 m in 0.5 s while lifting a 5.0 kg load. Atmospheric pressure is 1.01×10^5 Pa. Assuming frictionless motion, find the average power delivered by the gas inside the cylinder. Use g = 9.80 m·s^-2.",
+  "options": [
+   480,
+   500,
+   621,
+   750
+  ],
+  "unit": "W",
+  "answer": 2,
+  "solution": "Calculate the work done against atmospheric pressure and the work done lifting the load, add them, and divide by the time interval to obtain average power.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "2-0-mol-of-a-monatomic-ideal-gas-is-heated-at-constant-volum",
+  "chapter": "Physics: Thermodynamics",
+  "question": "2.0 mol of a monatomic ideal gas is heated at constant volume, raising its temperature by 150 K. Find the increase in internal energy. Use R = 8.314 J·mol^-1·K^-1.",
+  "options": [
+   1800,
+   2500,
+   3740,
+   4500
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "For a monatomic ideal gas at constant volume, ΔU = (3/2) n R ΔT. Insert the given values and compute the product to obtain the change in internal energy.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "a-cylindrical-aluminum-wire-has-resistivity-2-82e-8-ohm-m-le",
+  "chapter": "Physics: Current electricity",
+  "question": "A cylindrical aluminum wire has resistivity 2.82e-8 ohm·m, length 0.30 m and cross‑sectional area 5e-7 m^2. What is its resistance?",
+  "options": [
+   0.012,
+   0.0169,
+   0.025,
+   0.034
+  ],
+  "unit": "ohm",
+  "answer": 1,
+  "solution": "Compute rho times length: 2.82e-8*0.3=8.46e-9. Divide by area 5e-7 giving 8.46e-9/5e-7=1.692e-2 ohm. Rounded to three significant figures gives 0.0169 ohm.",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "resistors-of-15-30-and-45-are-connected-such-that-30-and-45-",
+  "chapter": "Physics: Current electricity",
+  "question": "Resistors of 15 Ω, 30 Ω and 45 Ω are connected such that 30 Ω and 45 Ω are in parallel and this combination is in series with 15 Ω. Find the equivalent resistance.",
+  "options": [
+   22,
+   27,
+   33,
+   40
+  ],
+  "unit": "ohm",
+  "answer": 2,
+  "solution": "First find the parallel part: 1/(1/30+1/45)=90/5=18 Ω. Add the series resistor 15 Ω to obtain 33 Ω total.",
+  "added": "2026-12-24"
  }
 ]
