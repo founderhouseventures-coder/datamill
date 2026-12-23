@@ -1,25 +1,25 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 30,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797983672776
   },
   "framescout": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797983683926
   },
   "kisansetu": {
-   "made": 4,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797996960673
   },
   "cramwise": {
-   "made": 12,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797996942566
@@ -31,37 +31,37 @@
    "lastOk": 1798045078537
   },
   "people-trestle": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797996892030
   },
   "waymark": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797996905810
   },
   "gatherly": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1797996911956
   },
   "workundo": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798021618938
   },
   "govindwear": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798021653413
   }
  },
  "budget": 90000,
- "day": "2026-12-23",
- "tokens": 52769
+ "day": "2026-12-24",
+ "tokens": 0
 }
