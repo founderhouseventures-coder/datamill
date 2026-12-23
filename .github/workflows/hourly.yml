@@ -1,13 +1,13 @@
 name: Hourly
 on:
-  schedule: [{ cron: "13,43 * * * *" }] # GitHub skips or delays many of these; run.mjs works out what is due
+  schedule: [{ cron: "13,43 * * * *" }] # GitHub skips most of these, so the "next" job keeps the chain going; this only restarts it
   workflow_dispatch:
 permissions: { contents: write, issues: write }
-concurrency: { group: hourly, cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    concurrency: { group: hourly, cancel-in-progress: false }
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -27,3 +27,15 @@ jobs:
           open=$(gh issue list --search "Data has stopped in:title" --state open --json number -q '.[0].number')
           if [ -s alert.txt ]; then [ -n "$open" ] || gh issue create --title "Data has stopped" --body-file alert.txt
           elif [ -n "$open" ]; then gh issue close "$open" --comment "Data is flowing again."; fi
+  # Starts the next run after the "hourly" environment's 60-minute wait timer, which uses no runner time.
+  next:
+    needs: run
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly
+    concurrency: { group: next, cancel-in-progress: true } # one waiting link at a time, however many runs start
+    permissions: { actions: write }
+    steps:
+      - run: gh workflow run hourly.yml -R "$GITHUB_REPOSITORY"
+        env: { GH_TOKEN: "${{ github.token }}" }

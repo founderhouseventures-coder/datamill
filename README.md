@@ -9,9 +9,9 @@ Makes, checks, publishes and retires the data behind ten startup sites. Runs on 
 
 | When this happens | It does this |
 |---|---|
-| GitHub starts the run late | The next run picks up everything still due |
+| GitHub skips the timer | Each run starts the next one an hour later (wait timer on the `hourly` environment), and picks up everything still due |
 | Aether is out of tokens | AI jobs pause for an hour or more; the others continue |
-| A job fails | Tries again after 30 min, 1 h, 2 h, 4 h, then every 6 h |
+| A job fails | Tries 3 times in the run, then again after 30 min, 1 h, 2 h, 4 h, then every 6 h |
 | Daily token budget is spent (`DAILY_TOKENS`, 90,000) | AI jobs wait for the next IST day |
 | A job makes nothing for 48 hours | Opens a GitHub issue, and closes it on recovery |
 
