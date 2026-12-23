@@ -56,5 +56,119 @@
    }
   ],
   "added": "2026-12-22"
+ },
+ {
+  "slug": "hiring-checklist-for-residential-plumbing-repair",
+  "title": "Hiring Checklist for Residential Plumbing Repair",
+  "description": "A concise list of steps to follow when hiring a plumber for home repairs, covering preparation, questions, agreements, oversight, and final payment.",
+  "sections": [
+   {
+    "heading": "Before you call",
+    "items": [
+     "Write down the exact plumbing issue and any relevant details such as pipe locations or recent changes.",
+     "Gather the property address and preferred contact times for the plumber to call back.",
+     "Check that the plumber holds a current license and insurance for your area.",
+     "Read recent customer reviews or ask neighbors for referrals.",
+     "Make a short list of at least two local plumbers to compare options."
+    ]
+   },
+   {
+    "heading": "Questions to ask",
+    "items": [
+     "How many years have you been fixing similar plumbing problems?",
+     "Are you fully licensed and insured for work in this jurisdiction?",
+     "What warranty do you provide on parts and labor?",
+     "What is the typical time frame to complete a job like this?",
+     "Do you need me to prepare anything or move items before you start?"
+    ]
+   },
+   {
+    "heading": "What to agree in writing",
+    "items": [
+     "A detailed written estimate that breaks down labor, materials, and any additional charges.",
+     "A clear description of the work scope, including specific fixtures or pipe sections to be replaced.",
+     "Start date and expected completion date for the project.",
+     "Warranty length and what it covers for both parts and workmanship.",
+     "Payment terms, including any deposit amount and when final payment is due.",
+     "Responsibility for site cleanup and disposal of old materials."
+    ]
+   },
+   {
+    "heading": "While the work is on",
+    "items": [
+     "Ask the plumber to confirm the plan before beginning any demolition or cutting.",
+     "Observe that they wear appropriate protective gear and keep work areas tidy.",
+     "If the schedule changes, request a brief explanation and new completion estimate.",
+     "Make sure any unexpected issues are discussed and approved before extra work begins.",
+     "Keep a phone line open for quick questions or updates during the job."
+    ]
+   },
+   {
+    "heading": "Before you pay",
+    "items": [
+     "Inspect the completed work to verify all items in the written scope are finished.",
+     "Test faucets, drains, and any repaired fixtures to ensure proper operation.",
+     "Confirm that the work area is clean and all debris has been removed.",
+     "Ask for a written statement confirming the job is complete and the warranty is in effect.",
+     "Obtain an itemized receipt that matches the agreed estimate before making final payment."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "slug": "hiring-checklist-for-residential-house-painting",
+  "title": "Hiring Checklist for Residential House Painting",
+  "description": "Steps to hire a reliable house painter and protect your home before, during, and after the job.",
+  "sections": [
+   {
+    "heading": "Before you call",
+    "items": [
+     "Walk through each room and note which walls, ceilings, or trim need painting.",
+     "Decide on a color palette and collect paint swatches or samples.",
+     "Clear small furniture and valuables out of the rooms to be painted.",
+     "Check if the painter will need access to water and electricity."
+    ]
+   },
+   {
+    "heading": "Questions to ask",
+    "items": [
+     "How many years have you been painting homes like mine?",
+     "Can you provide references from recent local painting jobs?",
+     "Will you supply the paint and materials, or should I buy them?",
+     "Do you handle surface preparation such as sanding and priming?",
+     "Will you protect floors and furniture with drop cloths and tape?"
+    ]
+   },
+   {
+    "heading": "What to agree in writing",
+    "items": [
+     "The full scope of work, including rooms and surfaces to be painted.",
+     "The type and finish of paint to be used on each surface.",
+     "The start date and expected completion date.",
+     "How extra work or changes will be priced and approved.",
+     "The process for fixing touch-ups after the paint dries."
+    ]
+   },
+   {
+    "heading": "While the work is on",
+    "items": [
+     "Visit the site daily to check progress and address concerns early.",
+     "Make sure painters keep walkways clear and clean up debris each day.",
+     "Confirm that windows are closed during painting to keep dust out.",
+     "Ask for a quick walkthrough before painters leave each evening."
+    ]
+   },
+   {
+    "heading": "Before you pay",
+    "items": [
+     "Inspect every painted surface for drips, missed spots, or uneven coverage.",
+     "Test that paint has dried completely in corners and around trim.",
+     "Verify that all furniture and floors are uncovered and clean.",
+     "Confirm that any agreed touch-ups have been finished to your satisfaction."
+    ]
+   }
+  ],
+  "added": "2026-12-23"
  }
 ]
