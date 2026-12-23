@@ -43,7 +43,7 @@ export async function render(id, job, items, updated) {
       ? [...Map.groupBy(items, (q) => q.chapter)].map(([chapter, questions]) => ({ slug: slugify(chapter), title: `${chapter}: practice questions`, description: `${questions.length} solved numerical questions on ${chapter} for JEE and NEET.`, questions, added: questions.at(-1).added }))
       : [...items].reverse();
     if (job.kind === "grants") pages.sort((a, b) => Date.parse(a.closes) - Date.parse(b.closes));
-    index = pages.length ? `<ul class="rows">${pages.map((p) => `<li><a href="/library/${p.slug}">${esc(p.title)}</a><p class="soft">${esc(p.description)}</p></li>`).join("")}</ul>` : "<p>The first entries are being checked. Please look again tomorrow.</p>";
+    index = pages.length ? `<ul class="rows">${pages.map((p) => `<li><a href="/library/${p.slug}">${esc(p.title)}</a><p class="soft">${esc(p.description)}</p></li>`).join("")}</ul>` : "<p>The first entries are being checked. Please check back soon.</p>";
   }
   const write = (name, text) => writeFile(new URL(name, dir), text);
   await write("index.html", page(job, { title: job.title, description: job.intro, body: index, updated }));

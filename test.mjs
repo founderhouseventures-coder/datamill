@@ -47,6 +47,8 @@ test("a question needs its marked option, and only that, to match the arithmetic
   assert.ok(goodQuestion(q));
   assert.ok(!goodQuestion({ ...q, answer: 1 }));
   assert.ok(!goodQuestion({ ...q, options: [5, 15, 15, 30] }));
+  assert.ok(!goodQuestion({ ...q, options: [5, 10, 14.9, 30] }));
+  assert.ok(!goodQuestion({ ...q, solution: "So the second option is correct." }));
   assert.ok(!goodQuestion({ ...q, options: ["5", "10", "15", "30"] }));
 });
 test("options are sorted and the key follows", () => {

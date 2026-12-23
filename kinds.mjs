@@ -15,10 +15,13 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 export const makers = {
   async questions({ job, items, left, state, day }) {
     const count = (c) => items.filter((q) => q.chapter === c).length;
-    const chapter = [...job.chapters].sort((a, b) => count(a) - count(b))[0];
+    // Finish one set of ten at a time, because a class test needs ten. The random picks stop one hard chapter from blocking the rest.
+    const sets = (c) => Math.floor(count(c) / 10);
+    const chapter = Math.random() < 0.25 ? job.chapters[Math.floor(Math.random() * job.chapters.length)]
+      : [...job.chapters].sort((a, b) => sets(a) - sets(b) || count(b) - count(a))[0];
     const mine = items.filter((q) => q.chapter === chapter);
     const { questions = [] } = await askJson(state, `Write 6 original single-correct numerical questions for Indian JEE/NEET students. Chapter: ${chapter}. Mix easy, medium and hard. Do not copy from any book, exam or website.
-Return JSON {"questions":[{"question","options":[4 different numbers],"unit":"unit or empty","answer":index 0-3,"expression":"the final answer as pure arithmetic with numbers substituted, using only + - * / ** ( ) sqrt sin cos tan log exp abs PI, angles in radians","solution":"2 to 5 short sentences"}]}.
+Return JSON {"questions":[{"question","options":[4 different numbers],"unit":"unit or empty","answer":index 0-3,"expression":"the final answer as pure arithmetic with numbers substituted, using only + - * / ** ( ) sqrt sin cos tan log exp abs PI, angles in radians","solution":"2 to 5 short sentences that never mention the options"}]}.
 Give every constant in the question. Use plain text, no LaTeX. Options must be plain JSON numbers rounded to 3 significant figures.
 Do not repeat these: ${mine.slice(-15).map((q) => q.question.slice(0, 90)).join(" | ") || "none"}`, 0.9);
     const fresh = questions.filter((q) => goodQuestion(q) && !mine.some((m) => similar(m.question, q.question))).map(sortOptions);

@@ -14,13 +14,14 @@ export function sortOptions(q) {
   return { ...q, options, answer: options.indexOf(q.options[q.answer]) };
 }
 
-/** Shape is right, options differ, and the recalculated value matches the marked option and no other. */
+/** Shape is right, and the recalculated value equals the marked option to 3 figures and is not near any other. */
 export function goodQuestion(q) {
   if (!str(q?.question, 600) || !str(q.solution, 1500) || !Array.isArray(q.options) || q.options.length !== 4 || !q.options.every((o) => Number.isFinite(o))) return false;
+  if (/\b(option|choice)s?\b/i.test(q.solution)) return false; // options get re-sorted, so "the second option" would mislead
   if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) return false;
   const v = calc(q.expression);
   const near = q.options.map((o) => Math.abs(o - v) <= Math.max(Math.abs(v) * 0.01, 1e-9));
-  return near[q.answer] && near.filter(Boolean).length === 1;
+  return Number(q.options[q.answer]).toPrecision(3) === v.toPrecision(3) && near[q.answer] && near.filter(Boolean).length === 1;
 }
 
 // Models sometimes slip in a word from another script. Latin and Devanagari are the only ones we publish.

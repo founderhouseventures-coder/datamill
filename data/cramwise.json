@@ -26,7 +26,7 @@
   ],
   "unit": "W",
   "answer": 1,
-  "solution": "The work done equals the change in kinetic energy: ½·1500·20² = 3.0×10⁵ J. Dividing by the time (10 s) gives an average power of 3.0×10⁴ W. Hence the second option is correct.",
+  "solution": "The work done equals the change in kinetic energy: ½·1500·20² = 3.0×10⁵ J. Dividing by the time (10 s) gives an average power of 3.0×10⁴ W.",
   "added": "2026-12-23"
  },
  {
@@ -41,22 +41,7 @@
   ],
   "unit": "m/s",
   "answer": 2,
-  "solution": "The vertical drop is h = L·sinθ = 8·sin30° = 4 m. Using energy conservation, v = √(2gh) = √(2·9.8·4) ≈ 8.86 m/s. The other options arise from using wrong angles or forgetting the factor 2.",
-  "added": "2026-12-23"
- },
- {
-  "id": "a-rocket-of-initial-mass-5000-kg-ejects-gas-at-2500-m-s-rela",
-  "chapter": "Physics: Work, energy and power",
-  "question": "A rocket of initial mass 5000 kg ejects gas at 2500 m/s relative to the rocket. The mass‑flow rate is 20 kg/s and thrust acts for 20 s (gravity ignored). What is the rocket's final kinetic energy?",
-  "options": [
-   99700000,
-   102000000,
-   110000000,
-   120000000
-  ],
-  "unit": "J",
-  "answer": 0,
-  "solution": "Final mass = 5000 − 20·20 = 4600 kg. Velocity change Δv = ve·ln(m₀/m_f) = 2500·ln(5000/4600) ≈ 208. m/s. Final kinetic energy = ½·4600·208² ≈ 9.97×10⁷ J. The first option matches this calculation.",
+  "solution": "The vertical drop is h = L·sinθ = 8·sin30° = 4 m. Using energy conservation, v = √(2gh) = √(2·9.8·4) ≈ 8.86 m/s.",
   "added": "2026-12-23"
  }
 ]

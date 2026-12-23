@@ -21,7 +21,7 @@ state.budget = Number(process.env.DAILY_TOKENS) || 90_000;
 const all = {};
 for (const id of Object.keys(jobs)) all[id] = await read(`data/${id}.json`, []);
 
-const tried = new Set();
+const tried = new Set(), misses = {};
 while (Date.now() < stop) {
   const now = Date.now(), day = istDay(now);
   rollover(state, now);
@@ -40,6 +40,7 @@ while (Date.now() < stop) {
     console.log(`${id}: +${made}, ${all[id].length} live, ${state.tokens} tokens today`);
   } catch (e) {
     if (e instanceof LimitError) { state.aiPausedUntil = now + e.waitMs; console.log(`${id}: out of tokens, AI jobs pause until ${new Date(state.aiPausedUntil).toISOString()}`); }
+    else if ((misses[id] = (misses[id] ?? 0) + 1) < 3) { console.log(`${id}: ${e.message}; trying again`); continue; } // the next run may be hours away
     else { fail(s, e.message, now); console.log(`${id}: ${s.error}; next try ${new Date(s.nextTry).toISOString()}`); }
     tried.add(id);
   }

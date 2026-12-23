@@ -1,6 +1,6 @@
 name: Hourly
 on:
-  schedule: [{ cron: "23 * * * *" }] # GitHub often starts late; run.mjs works out what is due
+  schedule: [{ cron: "13,43 * * * *" }] # GitHub skips or delays many of these; run.mjs works out what is due
   workflow_dispatch:
 permissions: { contents: write, issues: write }
 concurrency: { group: hourly, cancel-in-progress: false }
