@@ -1,16 +1,16 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 0,
+   "made": 30,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798055670201
+   "lastOk": 1798141409202
   },
   "framescout": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798055681792
+   "lastOk": 1798141420625
   },
   "kisansetu": {
    "made": 0,
