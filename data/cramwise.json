@@ -358,5 +358,185 @@
   "answer": 2,
   "solution": "First find the parallel part: 1/(1/30+1/45)=90/5=18 Ω. Add the series resistor 15 Ω to obtain 33 Ω total.",
   "added": "2026-12-24"
+ },
+ {
+  "id": "at-stp-0-c-1-atm-22-4-l-of-any-ideal-gas-contains-1-mol-if-4",
+  "chapter": "Chemistry: Mole concept",
+  "question": "At STP (0 °C, 1 atm) 22.4 L of any ideal gas contains 1 mol. If 44.8 L of a gas is collected, how many moles are present?",
+  "options": [
+   0.25,
+   0.5,
+   1,
+   2
+  ],
+  "unit": "mol",
+  "answer": 3,
+  "solution": "Divide the collected volume by the molar volume at STP. The ratio gives the number of moles directly. No temperature or pressure correction is needed because the conditions are STP.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-compound-contains-by-mass-40-0-c-6-71-h-and-53-3-o-how-man",
+  "chapter": "Chemistry: Mole concept",
+  "question": "A compound contains by mass 40.0 % C, 6.71 % H and 53.3 % O. How many hydrogen atoms are present in its empirical formula?",
+  "options": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Convert each percentage to moles using the atomic masses. Divide the mole numbers by the smallest value to get the simplest whole‑number ratio. The ratio for hydrogen is two, giving two hydrogen atoms in the empirical formula.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-sample-of-gas-occupies-5-0-l-at-2-0-atm-and-300-k-using-r-",
+  "chapter": "Chemistry: Mole concept",
+  "question": "A sample of gas occupies 5.0 L at 2.0 atm and 300 K. Using R = 0.0821 L·atm·K⁻¹·mol⁻¹, how many moles are present?",
+  "options": [
+   0.25,
+   0.406,
+   0.5,
+   0.8
+  ],
+  "unit": "mol",
+  "answer": 1,
+  "solution": "Apply the ideal‑gas equation n = PV/RT. Substitute the pressure, volume, temperature and the gas constant, then evaluate the expression to obtain the number of moles.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-gas-at-1-00-atm-and-298-k-expands-isothermally-to-twice-it",
+  "chapter": "Chemistry: Mole concept",
+  "question": "A gas at 1.00 atm and 298 K expands isothermally to twice its original volume. What is the final pressure?",
+  "options": [
+   0.25,
+   0.5,
+   1,
+   2
+  ],
+  "unit": "atm",
+  "answer": 1,
+  "solution": "For an isothermal process, the product of pressure and volume remains constant. Doubling the volume therefore halves the pressure, giving the final pressure directly.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "in-the-reaction-2-al-3-cl2-2-alcl3-5-00-g-of-al-react-with-e",
+  "chapter": "Chemistry: Mole concept",
+  "question": "In the reaction 2 Al + 3 Cl2 → 2 AlCl3, 5.00 g of Al react with excess Cl2. How many grams of AlCl3 are formed? (Molar masses: Al = 26.98 g·mol⁻¹, AlCl3 = 133.34 g·mol⁻¹)",
+  "options": [
+   12.3,
+   24.7,
+   36.9,
+   48
+  ],
+  "unit": "g",
+  "answer": 1,
+  "solution": "First find moles of Al by dividing its mass by its molar mass. The stoichiometry shows Al and AlCl3 are produced in a 1:1 molar ratio, so the same number of moles of AlCl3 forms. Multiply those moles by the molar mass of AlCl3 to obtain the mass of product.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-9-v-battery-is-connected-across-a-resistor-of-3-0-what-is-",
+  "chapter": "Physics: Current electricity",
+  "question": "A 9 V battery is connected across a resistor of 3.0 Ω. What is the current flowing through the resistor?",
+  "options": [
+   1.5,
+   2,
+   2.5,
+   3
+  ],
+  "unit": "A",
+  "answer": 3,
+  "solution": "Use Ohm's law I=V/R. Divide the voltage by the resistance to obtain the current. The calculation gives 9 divided by 3.0 which equals 3 amperes.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-wire-of-length-0-8-m-and-cross-sectional-area-4-0e-7-m-2-i",
+  "chapter": "Physics: Current electricity",
+  "question": "A wire of length 0.8 m and cross‑sectional area 4.0e-7 m^2 is made of a material whose resistivity is 1.5e-8 Ω·m. Find its resistance.",
+  "options": [
+   0.024,
+   0.03,
+   0.036,
+   0.045
+  ],
+  "unit": "Ω",
+  "answer": 1,
+  "solution": "Apply the formula R=ρL/A. Multiply the resistivity by the length, then divide by the area. Substituting the numbers gives (1.5e-8*0.8)/(4.0e-7)=0.030 Ω.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-12-v-source-is-connected-to-two-resistors-in-parallel-6-an",
+  "chapter": "Physics: Current electricity",
+  "question": "A 12 V source is connected to two resistors in parallel, 6 Ω and 12 Ω. What is the total power dissipated in the resistors?",
+  "options": [
+   12,
+   18,
+   24,
+   36
+  ],
+  "unit": "W",
+  "answer": 3,
+  "solution": "First find the equivalent resistance of the parallel network: 1/R_eq=1/6+1/12, giving R_eq=4 Ω. Total power is V^2/R_eq, so 12^2 divided by 4 equals 36 watts.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-9-v-battery-has-an-internal-resistance-of-0-5-when-the-ter",
+  "chapter": "Physics: Current electricity",
+  "question": "A 9 V battery has an internal resistance of 0.5 Ω. When the terminal voltage across an external load is 6 V, what is the resistance of the load?",
+  "options": [
+   0.5,
+   1,
+   1.5,
+   2
+  ],
+  "unit": "Ω",
+  "answer": 1,
+  "solution": "Use the relation V_term=V_emf*R/(R+r_int). Rearranging gives R=r_int*V_term/(V_emf-V_term). Substituting the values yields (0.5*6)/(9-6)=1 Ω.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "three-resistors-have-values-r1-10-r2-20-and-r3-30-r2-and-r3-",
+  "chapter": "Physics: Current electricity",
+  "question": "Three resistors have values R1=10 Ω, R2=20 Ω and R3=30 Ω. R2 and R3 are connected in parallel, and this combination is in series with R1. What is the total resistance?",
+  "options": [
+   22,
+   24,
+   26,
+   28
+  ],
+  "unit": "Ω",
+  "answer": 0,
+  "solution": "Find the parallel resistance of R2 and R3 using R_parallel=R2*R3/(R2+R3). This gives 12 Ω. Add the series resistor R1: 10 Ω + 12 Ω = 22 Ω total.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "a-0-5-mol-ideal-gas-at-300-k-expands-isothermally-from-10-l-",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A 0.5 mol ideal gas at 300 K expands isothermally from 10 L to 20 L against a constant external pressure of 1.00 atm. How much work is done on the surroundings (in J)?",
+  "options": [
+   831,
+   950,
+   1010,
+   1230
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "Convert the volume change to cubic metres (10 L = 0.01 m^3). Multiply the external pressure in pascals by the volume change. The product gives the work done in joules.",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "two-moles-of-a-monatomic-ideal-gas-at-300-k-are-compressed-a",
+  "chapter": "Physics: Thermodynamics",
+  "question": "Two moles of a monatomic ideal gas at 300 K are compressed adiabatically from 0.010 m^3 to 0.0040 m^3. What is the final temperature (in K)?",
+  "options": [
+   480,
+   500,
+   553,
+   610
+  ],
+  "unit": "K",
+  "answer": 2,
+  "solution": "For an adiabatic process TV^{γ-1}=constant with γ=5/3. Compute the volume ratio, raise it to the power (γ‑1)=2/3, and multiply by the initial temperature.",
+  "added": "2026-12-25"
  }
 ]

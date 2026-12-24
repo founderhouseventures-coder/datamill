@@ -403,5 +403,50 @@
   "rev": 1367147320,
   "source": "https://en.wikipedia.org/wiki/Remunerative_Approach_for_Agriculture_and_Allied_sector_Rejuvenation",
   "added": "2026-12-24"
+ },
+ {
+  "slug": "kisan-credit-card",
+  "title": "Kisan Credit Card",
+  "description": "The Kisan Credit Card scheme provides short‑term and term loans to Indian farmers with insurance cover.",
+  "sections": [
+   {
+    "heading": "What it is",
+    "items": [
+     "A credit scheme introduced in August 1998 by public sector banks.",
+     "Prepared by NABARD on R.V. Gupta Committee recommendations."
+    ]
+   },
+   {
+    "heading": "Who it is for",
+    "items": [
+     "Farmers of India, including those in agriculture, fisheries and animal husbandry.",
+     "All commercial banks, Regional Rural Banks and state co‑operative banks participate."
+    ]
+   },
+   {
+    "heading": "What it gives",
+    "items": [
+     "Short‑term credit for crops and term loans for assets like cattle, pump sets, land development, plantation, drip irrigation.",
+     "Personal accident insurance up to ₹50,000 for death/permanent disability and ₹25,000 for other risks.",
+     "Validity five years, extendable up to three more years."
+    ]
+   },
+   {
+    "heading": "Good to know",
+    "items": [
+     "Insurance premium shared by bank and borrower in a 2:1 ratio.",
+     "Two types of credit: Cash Credit for working capital and Term Credit for capital expenditure."
+    ]
+   },
+   {
+    "heading": "हिंदी में",
+    "items": [
+     "किसान क्रेडिट कार्ड योजना 1998 में शुरू हुई और किसानों को ऋण देती है। यह योजना फसल के लिए अल्पकालिक और उपकरण, पशुपालन आदि के लिए दीर्घकालिक ऋण प्रदान करती है। ऋण पर 2:1 अनुपात में बैंक और किसान बीमा प्रीमियम साझा करते हैं।"
+    ]
+   }
+  ],
+  "rev": 1341659021,
+  "source": "https://en.wikipedia.org/wiki/Kisan_Credit_Card",
+  "added": "2026-12-25"
  }
 ]

@@ -13,17 +13,16 @@
    "lastOk": 1798141420625
   },
   "kisansetu": {
-   "made": 0,
-   "fails": 1,
-   "nextTry": 1798146883617,
-   "lastOk": 1798059333663,
-   "error": "Kisan Credit Card: summary failed its source check"
-  },
-  "cramwise": {
-   "made": 0,
+   "made": 4,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798063171732
+   "lastOk": 1798148733306
+  },
+  "cramwise": {
+   "made": 12,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798148816213
   },
   "campusflow": {
    "made": 0,
@@ -64,5 +63,5 @@
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 4470
+ "tokens": 20361
 }
