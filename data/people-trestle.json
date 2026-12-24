@@ -178,5 +178,121 @@
    }
   ],
   "added": "2026-12-23"
+ },
+ {
+  "slug": "onboarding-checklist-for-marketing-intern-small-indian-company",
+  "title": "Onboarding Checklist for Marketing Intern – Small Indian Company",
+  "description": "A concise list of tasks to help a new marketing intern settle in, learn the company’s processes, and start contributing effectively within the first month.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Receive signed offer letter and NDA.",
+     "Complete pre-employment paperwork through HR portal.",
+     "Set up personal email account for communications.",
+     "Review company brand guidelines and recent campaign case studies.",
+     "Schedule introductory call with marketing manager."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Attend welcome meeting with HR to collect ID badge and office keys.",
+     "Get workstation set up: laptop, monitor, and ergonomic chair.",
+     "Install required software: email client, design tools, analytics platform.",
+     "Meet the marketing team and understand team structure.",
+     "Review first week agenda and immediate priorities."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Shadow senior marketer on campaign planning meeting.",
+     "Complete brand voice training module.",
+     "Practice creating a social media post using company templates.",
+     "Analyze recent campaign performance report and discuss insights.",
+     "Set up weekly check‑in with manager to track progress."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Develop a small marketing asset (e.g., blog draft or flyer) for review.",
+     "Participate in brainstorming session for upcoming quarter’s campaigns.",
+     "Present findings from a competitor analysis to the team.",
+     "Learn to use the marketing automation tool for email scheduling.",
+     "Receive performance feedback and outline goals for next quarter."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Receive login credentials for company VPN and shared drives.",
+     "Get access to design software, analytics dashboard, and social media accounts.",
+     "Ensure mobile device is enrolled in MDM for secure access.",
+     "Obtain permissions for internal communication channels and project board.",
+     "Verify that all tools are functional and report any issues to IT."
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "slug": "onboarding-checklist-for-hr-assistant-small-indian-company",
+  "title": "Onboarding Checklist for HR Assistant – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new HR Assistant integrate quickly, covering paperwork, system access, team introductions and core responsibilities.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Review the employment contract and send the signed copy to HR.",
+     "Complete the pre‑boarding forms on the HR portal before the start date.",
+     "Provide a list of required documents such as ID proof, address proof, and bank details.",
+     "Share the company handbook and policy PDFs for early reading.",
+     "Arrange the workstation, chair and basic supplies in advance."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Meet the manager for a role overview, key priorities and performance expectations.",
+     "Take a guided tour of the office, locating the HR desk, restrooms, pantry and emergency exits.",
+     "Receive the workstation, set up the computer, and create a secure password for the new account.",
+     "Attend the orientation session that explains company culture, values and employee conduct guidelines.",
+     "Set up direct deposit for salary by entering banking details in the payroll system."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Shadow a senior HR colleague during the onboarding of a new employee to learn the process.",
+     "Learn how to process leave applications and approvals using the HR software.",
+     "Review attendance records and generate a sample weekly attendance report.",
+     "Attend a short training on basic labor regulations relevant to the assistant role.",
+     "Schedule brief one‑on‑one introductions with each team member to understand their functions."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Handle routine HR queries from staff independently, such as policy clarifications.",
+     "Process new hire documentation, update employee files and ensure all records are complete.",
+     "Assist in generating the monthly payroll assistance report under supervision.",
+     "Conduct an exit interview for a departing employee and record feedback.",
+     "Participate in the monthly HR team meeting and share one improvement idea."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Obtain access to the HR management system with appropriate permissions for employee data.",
+     "Set up company email, calendar and instant messaging accounts on the workstation.",
+     "Install the document management and file‑sharing tools needed for HR files.",
+     "Receive login credentials for the payroll processing portal and test a dummy entry.",
+     "Gain access to the company intranet and policy repository for reference materials."
+    ]
+   }
+  ],
+  "added": "2026-12-24"
  }
 ]
