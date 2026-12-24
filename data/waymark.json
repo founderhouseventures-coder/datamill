@@ -167,5 +167,131 @@
    }
   ],
   "added": "2026-12-23"
+ },
+ {
+  "slug": "six-month-roadmap-to-publish-a-short-story-collection",
+  "title": "Six-Month Roadmap to Publish a Short Story Collection",
+  "description": "A step‑by‑step plan to write, edit, and self‑publish a collection of short stories within six months, with weekly tasks and progress checks.",
+  "sections": [
+   {
+    "heading": "Month 1 – Idea Generation & Planning",
+    "items": [
+     "Week 1: Brainstorm twenty story ideas and jot brief premises for each.",
+     "Week 2: Choose five ideas that excite you most and write one‑sentence summaries.",
+     "Week 3: Draft a detailed outline for each chosen story, including key scenes.",
+     "Week 4: Create a writing schedule allocating two evenings per week for drafting.",
+     "Checkpoint: Review all outlines and confirm they are ready for full drafting."
+    ]
+   },
+   {
+    "heading": "Month 2 – First Drafts",
+    "items": [
+     "Week 5: Write the first 1,000 words of Story 1, focusing on opening tension.",
+     "Week 6: Write the first 1,000 words of Story 2, establishing main characters.",
+     "Week 7: Write the first 1,000 words of Story 3, setting the central conflict.",
+     "Week 8: Write the first 1,000 words of Story 4, introducing the setting.",
+     "Checkpoint: Have initial drafts of all four stories at 1,000 words each."
+    ]
+   },
+   {
+    "heading": "Month 3 – Complete Drafts",
+    "items": [
+     "Week 9: Finish the full draft of Story 1, aiming for a complete narrative.",
+     "Week 10: Finish the full draft of Story 2, maintaining consistent pacing.",
+     "Week 11: Finish the full draft of Story 3, ensuring a clear climax.",
+     "Week 12: Finish the full draft of Story 4, delivering a satisfying resolution.",
+     "Checkpoint: All four stories have complete first drafts ready for revision."
+    ]
+   },
+   {
+    "heading": "Month 4 – Revision & Feedback",
+    "items": [
+     "Week 13: Revise Story 1 using a self‑edit checklist for structure and voice.",
+     "Week 14: Revise Story 2, tightening dialogue and removing filler scenes.",
+     "Week 15: Revise Story 3, sharpening descriptions and pacing.",
+     "Week 16: Revise Story 4, checking for consistency and emotional impact.",
+     "Checkpoint: Second drafts of all stories are polished and ready for external feedback."
+    ]
+   },
+   {
+    "heading": "Month 5 – Professional Editing & Formatting",
+    "items": [
+     "Week 17: Send second drafts to beta readers and collect written notes.",
+     "Week 18: Incorporate beta feedback into each story, addressing major issues.",
+     "Week 19: Work with a professional editor for a line‑edit of the manuscript.",
+     "Week 20: Apply final edits and format the manuscript for ebook distribution.",
+     "Checkpoint: The manuscript is fully edited, formatted, and ready for publishing."
+    ]
+   },
+   {
+    "heading": "Month 6 – Publishing & Promotion",
+    "items": [
+     "Week 21: Set up a self‑publishing account and upload the ebook file.",
+     "Week 22: Write a compelling book description and author biography.",
+     "Week 23: Create or commission a cover image that reflects the collection’s tone.",
+     "Week 24: Launch the ebook, share announcements on social platforms, and monitor initial sales.",
+     "Checkpoint: The short story collection is live, and early performance metrics are being tracked."
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "slug": "ten-week-roadmap-to-cook-weekly-meals-at-home",
+  "title": "Ten-Week Roadmap to Cook Weekly Meals at Home",
+  "description": "Learn to plan, shop for, and cook simple dinners every week without stress.",
+  "sections": [
+   {
+    "heading": "Weeks 1-2: Set Up Your Kitchen",
+    "items": [
+     "Clear one countertop space for food prep and keep only essential tools nearby.",
+     "Make a list of five dinners your household already enjoys and will eat again.",
+     "Buy one sharp chef's knife, two cutting boards, and three storage containers.",
+     "Write down the days you will cook and put the list on the fridge.",
+     "Spend one Sunday washing and chopping vegetables for the coming week."
+    ]
+   },
+   {
+    "heading": "Weeks 3-4: Cook Five Simple Dinners",
+    "items": [
+     "Choose one recipe with fewer than eight ingredients and cook it on Monday.",
+     "Repeat the same recipe on Thursday to build confidence without new decisions.",
+     "Add one side vegetable that takes ten minutes or less to prepare.",
+     "Eat the meal at a table without screens to notice what you like and dislike.",
+     "Keep a notebook by the stove and jot down one change for next time."
+    ]
+   },
+   {
+    "heading": "Weeks 5-6: Build a Shopping Routine",
+    "items": [
+     "Check your pantry and fridge before writing a shopping list for the week.",
+     "Shop once per week on the same day and buy only what is on the list.",
+     "Pick two proteins and three vegetables that work in multiple meals.",
+     "Store dry goods in clear containers so you can see when supplies run low.",
+     "Cook a large batch of grains or beans on Sunday for quick weekday bowls."
+    ]
+   },
+   {
+    "heading": "Weeks 7-8: Try New Recipes",
+    "items": [
+     "Find one recipe from a cookbook or website that uses an ingredient you already own.",
+     "Cook the new recipe on a weekend when you have extra time.",
+     "Compare the result to your favorite meals and note what you would adjust.",
+     "Invite a friend or family member to share one of the dishes you made.",
+     "Replace one familiar dinner with the new recipe if it was enjoyable."
+    ]
+   },
+   {
+    "heading": "Weeks 9-10: Make Cooking Automatic",
+    "items": [
+     "Set a recurring calendar reminder for your weekly shopping and prep day.",
+     "Rotate through a list of ten meals you can make without looking at instructions.",
+     "Keep backup pantry staples like canned tomatoes and dried pasta for busy nights.",
+     "Review your notebook at the end of week ten and keep only the meals you liked.",
+     "Plan the next month of dinners using the same simple steps you have practiced."
+    ]
+   }
+  ],
+  "added": "2026-12-24"
  }
 ]
