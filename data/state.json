@@ -38,9 +38,10 @@
   },
   "waymark": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1797996905810
+   "fails": 1,
+   "nextTry": 1798082791425,
+   "lastOk": 1797996905810,
+   "error": "The operation was aborted due to timeout"
   },
   "gatherly": {
    "made": 0,
@@ -63,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-24",
- "tokens": 30169
+ "tokens": 35364
 }
