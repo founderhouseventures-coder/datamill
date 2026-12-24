@@ -49,10 +49,10 @@
    "lastOk": 1798085816752
   },
   "workundo": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798021618938
+   "lastOk": 1798089535273
   },
   "govindwear": {
    "made": 0,
@@ -63,5 +63,5 @@
  },
  "budget": 90000,
  "day": "2026-12-24",
- "tokens": 53424
+ "tokens": 57545
 }
