@@ -43,11 +43,10 @@
    "lastOk": 1798170491771
   },
   "gatherly": {
-   "made": 1,
-   "fails": 1,
-   "nextTry": 1798172337917,
-   "lastOk": 1798170448563,
-   "error": "draft repeats an existing topic"
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798174206066
   },
   "workundo": {
    "made": 0,
@@ -64,5 +63,5 @@
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 47913
+ "tokens": 50457
 }

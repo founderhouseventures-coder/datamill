@@ -363,5 +363,65 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "community-karaoke-night-planning-template-india",
+  "title": "Community Karaoke Night Planning Template (India)",
+  "description": "A concise checklist to organize a fun karaoke night for a neighbourhood or small community in India, covering preparation, event flow, team duties, needed items, and wrap‑up.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Choose a suitable indoor or covered outdoor venue that can accommodate a small crowd and a sound system.",
+     "Reserve the venue for the desired date and time and confirm any required permissions.",
+     "Invite participants through local messaging groups, flyers, and word of mouth, asking for song requests in advance.",
+     "Arrange a simple registration desk to collect contact details and distribute event tickets or entry slips.",
+     "Test the karaoke equipment, microphones, and speaker system a day before the event to ensure proper functionality."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "5:00 PM – Open doors, welcome guests, and guide them to the registration desk.",
+     "5:30 PM – Brief introduction, explain rules, and announce the order of performers.",
+     "5:45 PM – First round of karaoke performances begins, allowing 3‑5 minutes per song.",
+     "7:30 PM – Short break for refreshments and equipment check.",
+     "7:45 PM – Continue performances, encouraging audience participation and applause.",
+     "9:30 PM – Closing remarks, thank participants, and announce any upcoming events."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator: oversees overall flow, handles emergencies, and ensures schedule adherence.",
+     "Technical lead: sets up and operates the karaoke machine, microphones, and sound mixing.",
+     "Registration host: manages the entry desk, distributes tickets, and records attendance.",
+     "Refreshments volunteer: arranges water, tea, and light snacks for guests.",
+     "MC/host: introduces singers, reads song requests, and keeps the audience engaged."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Karaoke system with song library, projector or screen, and a reliable power source.",
+     "Two handheld microphones with spare batteries or chargers.",
+     "Seating arrangements: chairs or floor cushions for audience comfort.",
+     "Simple décor such as string lights, banners, and a welcome sign.",
+     "Refreshments: water, tea, and light snacks in disposable cups and plates.",
+     "First‑aid kit and a fire extinguisher for safety."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Collect feedback forms or quick verbal comments from participants about the experience.",
+     "Turn off and safely pack all technical equipment, checking for any damage.",
+     "Clean the venue, removing décor, waste, and leftover refreshments.",
+     "Send thank‑you messages to volunteers, performers, and the venue manager.",
+     "Archive photos, recordings, and a brief summary for future event planning."
+    ]
+   }
+  ],
+  "added": "2026-12-25"
  }
 ]
