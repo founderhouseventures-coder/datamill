@@ -351,5 +351,61 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "six-month-roadmap-to-build-a-portfolio-website-for-freelance-writing",
+  "title": "Six-Month Roadmap to Build a Portfolio Website for Freelance Writing",
+  "description": "A step-by-step plan to create a professional portfolio website showcasing your writing samples and attracting clients.",
+  "sections": [
+   {
+    "heading": "Weeks 1–6: Foundation and Planning",
+    "items": [
+     "Research successful freelance writer portfolios for style and structure ideas.",
+     "Define your target audience and the type of writing services you want to offer.",
+     "Write a clear, compelling bio that highlights your experience and value.",
+     "Select 5–7 of your best writing samples to feature prominently.",
+     "Choose a website platform like Squarespace or WordPress for ease of use.",
+     "Check your domain name availability and register a professional URL.",
+     "Create a basic site map outlining all pages you’ll need."
+    ]
+   },
+   {
+    "heading": "Weeks 7–12: Site Setup and Content Development",
+    "items": [
+     "Set up your website with your chosen platform and customize the theme.",
+     "Add your logo, branding colors, and a clean, readable font throughout.",
+     "Upload your bio and writing samples with brief, engaging descriptions.",
+     "Write an ‘About’ page that tells your story and builds trust with visitors.",
+     "Create a ‘Services’ page detailing your writing packages and pricing options.",
+     "Include a contact form and display professional email and social links.",
+     "Test all links, forms, and pages on mobile and desktop devices."
+    ]
+   },
+   {
+    "heading": "Weeks 13–18: Optimization and Outreach Preparation",
+    "items": [
+     "Add SEO keywords related to freelance writing to improve search visibility.",
+     "Write a compelling ‘Hire Me’ call-to-action on every major page.",
+     "Set up Google Analytics to track site traffic and visitor behavior.",
+     "Create a simple blog section for sharing writing tips and industry insights.",
+     "Connect your site to LinkedIn and add social sharing buttons.",
+     "Reach out to past clients for testimonials and add them to your site.",
+     "Proofread all content and fix any broken links or spelling errors."
+    ]
+   },
+   {
+    "heading": "Weeks 19–24: Launch and Client Outreach",
+    "items": [
+     "Announce your new portfolio website on social media and email list.",
+     "Submit your site to Google Search Console and Bing Webmaster Tools.",
+     "Join 3 freelance platforms and include a link to your portfolio.",
+     "Send personalized outreach emails to 10 potential clients or agencies.",
+     "Offer a limited-time discount or free sample to early visitors.",
+     "Track which pages get the most views and adjust content accordingly.",
+     "Schedule weekly reviews to update samples and add new testimonials."
+    ]
+   }
+  ],
+  "added": "2026-12-25"
  }
 ]
