@@ -49,10 +49,11 @@
    "lastOk": 1798174206066
   },
   "workundo": {
-   "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798089535273
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798179733246,
+   "lastOk": 1798177867367,
+   "error": "The operation was aborted due to timeout"
   },
   "govindwear": {
    "made": 0,
@@ -63,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 50457
+ "tokens": 57473
 }
