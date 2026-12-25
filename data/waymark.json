@@ -293,5 +293,63 @@
    }
   ],
   "added": "2026-12-24"
+ },
+ {
+  "slug": "six-month-roadmap-to-earn-a-project-management-certification",
+  "title": "Six-Month Roadmap to Earn a Project Management Certification",
+  "description": "A step-by-step plan to study, practice, and pass a project management certification in six months.",
+  "sections": [
+   {
+    "heading": "Weeks 1‑4: Foundations",
+    "items": [
+     "Read the introductory chapter of the official study guide to understand exam structure.",
+     "Create a study schedule allocating two hours on weekdays and three hours on weekends.",
+     "Watch the first set of video lessons covering project lifecycle basics.",
+     "Summarize key concepts in a personal notebook for quick reference.",
+     "Checkpoint: At the end of week 4, assess knowledge gaps and adjust the schedule accordingly."
+    ]
+   },
+   {
+    "heading": "Weeks 5‑8: Core Knowledge",
+    "items": [
+     "Study the sections on scope, schedule, and cost management, taking detailed notes.",
+     "Complete end‑of‑chapter quizzes to test comprehension of each knowledge area.",
+     "Join an online discussion forum and answer at least three peer questions each week.",
+     "Apply concepts by drafting a mock project charter for a simple personal project.",
+     "Checkpoint: Review quiz results and ensure most answers are correct before moving on."
+    ]
+   },
+   {
+    "heading": "Weeks 9‑12: Practice Exams",
+    "items": [
+     "Take a full‑length practice exam under timed conditions to gauge stamina.",
+     "Analyze each incorrect answer to identify underlying misunderstandings.",
+     "Re‑read the study guide sections related to the most missed questions.",
+     "Repeat a shorter practice quiz every two days focusing on weak areas.",
+     "Checkpoint: Confirm that the practice exam score has improved noticeably before proceeding."
+    ]
+   },
+   {
+    "heading": "Weeks 13‑16: Application & Review",
+    "items": [
+     "Create a detailed study summary sheet that links concepts to real‑world scenarios.",
+     "Teach a friend or colleague a key topic to reinforce your own understanding.",
+     "Complete a second full‑length practice exam to measure progress.",
+     "Update the mock project charter with lessons learned from practice questions.",
+     "Checkpoint: Verify that you feel confident explaining all major knowledge areas without notes."
+    ]
+   },
+   {
+    "heading": "Weeks 17‑20: Final Exam & Certification",
+    "items": [
+     "Schedule the official exam for a convenient date within the final week.",
+     "Perform a light review of the summary sheet each morning leading up to the exam.",
+     "Rest well and maintain a balanced routine to keep focus sharp.",
+     "Take the exam, following the time management plan developed during practice.",
+     "Checkpoint: Celebrate completion and record lessons learned for future certifications."
+    ]
+   }
+  ],
+  "added": "2026-12-25"
  }
 ]

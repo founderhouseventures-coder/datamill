@@ -37,10 +37,11 @@
    "lastOk": 1798161318170
   },
   "waymark": {
-   "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798085759929
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798166875316,
+   "lastOk": 1798164954855,
+   "error": "editor scored 6: Inaccurate internal contradiction (Week 1 assigns 10 lessons but Phase 1 checkpoint requires 30) and generic/vague tasks (unspecified grammar topics, undefined textbook, assumes local"
   },
   "gatherly": {
    "made": 0,
@@ -63,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 24758
+ "tokens": 40536
 }
