@@ -538,5 +538,185 @@
   "answer": 2,
   "solution": "For an adiabatic process TV^{γ-1}=constant with γ=5/3. Compute the volume ratio, raise it to the power (γ‑1)=2/3, and multiply by the initial temperature.",
   "added": "2026-12-25"
+ },
+ {
+  "id": "a-1500-j-of-heat-is-supplied-to-a-0-5-kg-block-of-copper-spe",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A 1500 J of heat is supplied to a 0.5 kg block of copper (specific heat 385 J/kg·K) at constant pressure. What is the temperature rise?",
+  "options": [
+   5,
+   6.15,
+   7.79,
+   8.25
+  ],
+  "unit": "K",
+  "answer": 2,
+  "solution": "The temperature change equals heat divided by the product of mass and specific heat. Substitute the given values and compute the quotient. The result is the rise in Kelvin.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-carnot-refrigerator-works-between-a-low-reservoir-at-250-k",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A Carnot refrigerator works between a low reservoir at 250 K and a high reservoir at 320 K, extracting 5000 J of heat from the low side each cycle. What is the minimum work input per cycle?",
+  "options": [
+   1400,
+   1750,
+   2100,
+   2500
+  ],
+  "unit": "J",
+  "answer": 0,
+  "solution": "The coefficient of performance for a Carnot refrigerator is TL/(TH‑TL). Divide the extracted heat by this COP to obtain the required work. Insert the temperatures and heat quantity and compute.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-0-8-kg-aluminum-block-c-900-j-kg-k-at-150-c-is-placed-in-0",
+  "chapter": "Physics: Thermodynamics",
+  "question": "A 0.8 kg aluminum block (c=900 J/kg·K) at 150°C is placed in 0.5 kg water (c=4180 J/kg·K) at 25°C inside an insulated container. What is the final equilibrium temperature?",
+  "options": [
+   48.3,
+   57,
+   62.5,
+   70
+  ],
+  "unit": "°C",
+  "answer": 1,
+  "solution": "Set the heat lost by aluminum equal to the heat gained by water. Express each heat as m·c·ΔT and solve for the common final temperature. Substituting the masses and specific heats yields the result.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "two-moles-of-a-diatomic-ideal-gas-cv-5-2-r-are-compressed-ad",
+  "chapter": "Physics: Thermodynamics",
+  "question": "Two moles of a diatomic ideal gas (Cv=5/2 R) are compressed adiabatically from 0.040 m^3 to 0.010 m^3. The initial temperature is 300 K. Find the final temperature.",
+  "options": [
+   480,
+   522,
+   560,
+   600
+  ],
+  "unit": "K",
+  "answer": 1,
+  "solution": "For an adiabatic process TV^{γ‑1}=constant, with γ=1.4 for a diatomic gas. Use the volume ratio to raise to the power γ‑1, multiply by the initial temperature, and evaluate.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "the-latent-heat-of-fusion-of-ice-is-334-kj-kg-how-much-heat-",
+  "chapter": "Physics: Thermodynamics",
+  "question": "The latent heat of fusion of ice is 334 kJ/kg. How much heat is required to melt 0.250 kg of ice at 0°C?",
+  "options": [
+   50000,
+   66800,
+   83500,
+   100000
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "Heat needed equals mass times latent heat. Multiply the given mass by the latent heat value, converting kilojoules to joules, to obtain the required energy.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "calculate-the-number-of-moles-in-5-00-g-of-water-h2o",
+  "chapter": "Chemistry: Mole concept",
+  "question": "Calculate the number of moles in 5.00 g of water (H2O).",
+  "options": [
+   0.25,
+   0.278,
+   0.3,
+   0.333
+  ],
+  "unit": "mol",
+  "answer": 1,
+  "solution": "Water has a molar mass of 18.0 g per mole. Divide the mass 5.00 g by 18.0 to obtain the amount of substance. The result is the mole quantity.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-sample-contains-0-500-mol-of-an-ideal-gas-at-27-c-and-1-20",
+  "chapter": "Chemistry: Mole concept",
+  "question": "A sample contains 0.500 mol of an ideal gas at 27°C and 1.20 atm. What volume does it occupy? Use R = 0.082057 L·atm·K⁻¹·mol⁻¹.",
+  "options": [
+   8.5,
+   9,
+   10.3,
+   12.5
+  ],
+  "unit": "L",
+  "answer": 2,
+  "solution": "Convert the temperature to Kelvin (27+273 = 300 K). Apply the ideal‑gas law V = nRT/P with the given values and compute the volume.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-binary-compound-a2b-contains-two-atoms-of-a-atomic-mass-24",
+  "chapter": "Chemistry: Mole concept",
+  "question": "A binary compound A2B contains two atoms of A (atomic mass 24.0 g/mol) per formula unit. A 3.00 g sample yields 0.0250 mol of A atoms on complete decomposition. Determine the molar mass of element B.",
+  "options": [
+   150,
+   180,
+   192,
+   210
+  ],
+  "unit": "g/mol",
+  "answer": 2,
+  "solution": "Each mole of A2B gives two moles of A atoms, so the sample corresponds to 0.0250/2 = 0.0125 mol of compound. Divide the sample mass by this mole amount to obtain the compound's molar mass, then subtract the contribution of the two A atoms (2*24.0) to isolate B's molar mass.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "0-250-mol-of-nacl-is-dissolved-in-500-ml-of-water-what-is-th",
+  "chapter": "Chemistry: Mole concept",
+  "question": "0.250 mol of NaCl is dissolved in 500 mL of water. What is the resulting molarity?",
+  "options": [
+   0.125,
+   0.25,
+   0.5,
+   1
+  ],
+  "unit": "M",
+  "answer": 2,
+  "solution": "Molarity is defined as moles of solute per litre of solution. Convert 500 mL to 0.500 L and divide the given moles by this volume.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "2-00-g-of-gas-x-molar-mass-44-0-g-mol-is-converted-to-1-80-g",
+  "chapter": "Chemistry: Mole concept",
+  "question": "2.00 g of gas X (molar mass 44.0 g/mol) is converted to 1.80 g of gas Y (molar mass 28.0 g/mol) at constant temperature and pressure. What is the change in the number of moles of gas?",
+  "options": [
+   -0.02,
+   -0.0188,
+   0.0188,
+   0.02
+  ],
+  "unit": "mol",
+  "answer": 2,
+  "solution": "Find the initial moles of X by dividing its mass by its molar mass, then find the final moles of Y similarly. Subtract the initial amount from the final amount to get the net change in moles.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-5-kg-crate-is-pulled-horizontally-by-a-constant-force-of-2",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 5 kg crate is pulled horizontally by a constant force of 20 N. The kinetic friction coefficient is 0.2. What is the acceleration?",
+  "options": [
+   0,
+   1.6,
+   2.04,
+   3
+  ],
+  "unit": "m/s^2",
+  "answer": 2,
+  "solution": "Calculate the friction force as mu times mg. Subtract friction from the applied force to get net force. Divide net force by the mass to obtain acceleration. The result is 2.04 meters per second squared.",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "a-1500-kg-car-accelerates-from-rest-to-20-m-s-in-10-s-what-i",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 1500 kg car accelerates from rest to 20 m/s in 10 s. What is the average net force on the car?",
+  "options": [
+   1500,
+   2000,
+   3000,
+   3500
+  ],
+  "unit": "N",
+  "answer": 2,
+  "solution": "Find the acceleration as change in speed divided by time. Multiply the mass by this acceleration to get the net force. The average net force equals 3000 newtons.",
+  "added": "2026-12-26"
  }
 ]
