@@ -50,20 +50,19 @@
   },
   "workundo": {
    "made": 1,
-   "fails": 2,
-   "nextTry": 1798185290486,
+   "fails": 3,
+   "nextTry": 1798192683642,
    "lastOk": 1798177867367,
    "error": "draft repeats an existing topic"
   },
   "govindwear": {
-   "made": 1,
-   "fails": 1,
-   "nextTry": 1798183597797,
-   "lastOk": 1798181636381,
-   "error": "draft failed the shape or risky-claim check: {\"title\":\"Measuring and Choosing Outfit Sizes for a Laddu Gopal Idol\",\"description\":\"Simpl"
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798185512712
   }
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 73191
+ "tokens": 84392
 }
