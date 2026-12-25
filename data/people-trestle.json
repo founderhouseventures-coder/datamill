@@ -294,5 +294,123 @@
    }
   ],
   "added": "2026-12-24"
+ },
+ {
+  "slug": "onboarding-checklist-for-finance-analyst-small-indian-company",
+  "title": "Onboarding Checklist for Finance Analyst – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new finance analyst settle in, understand processes, and gain access to required tools in a small Indian firm.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Send a welcome email with reporting manager’s name, start date, and first‑day agenda.",
+     "Share employee handbook and company policies for review.",
+     "Request completed tax and banking forms for payroll setup.",
+     "Provide list of required documents (ID proof, educational certificates) for HR verification.",
+     "Set up corporate email account and share login credentials securely."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Conduct a brief orientation covering company mission, values, and office layout.",
+     "Introduce the new analyst to the finance team and key cross‑functional partners.",
+     "Review the role’s core responsibilities and immediate priorities with the manager.",
+     "Walk through the expense reporting and invoice processing procedures.",
+     "Ensure the workstation, monitor, and chair are ergonomically arranged."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Schedule training on the accounting software and internal reporting templates.",
+     "Assign a mentor to answer day‑to‑day queries and guide on best practices.",
+     "Review recent financial statements to understand the company’s performance trends.",
+     "Observe a full month‑end close cycle and note each step.",
+     "Complete mandatory compliance e‑learning modules."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Take ownership of preparing a simple financial report under supervision.",
+     "Participate in the weekly finance team meeting and share progress updates.",
+     "Get feedback from manager on accuracy, presentation, and timeliness of work.",
+     "Finalize payroll processing for a small batch to demonstrate competence.",
+     "Document any process improvement ideas observed during the first month."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide access to accounting software with appropriate role permissions.",
+     "Grant read‑only access to the ERP system for reference.",
+     "Set up shared drive folders for finance documents and templates.",
+     "Install spreadsheet and data‑visualisation tools with company license.",
+     "Add the analyst to relevant communication channels and distribution lists."
+    ]
+   }
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "slug": "onboarding-checklist-for-operations-coordinator-small-indian-company",
+  "title": "Onboarding Checklist for Operations Coordinator – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new Operations Coordinator settle in, understand processes, and start contributing within the first month.",
+  "sections": [
+   {
+    "heading": "Before Day One",
+    "items": [
+     "Review the employee handbook and company policies emailed before start.",
+     "Complete and return all required HR forms, including tax and personal details.",
+     "Set up personal email account and confirm receipt of login credentials.",
+     "Read the operations manual to familiarize with core workflows.",
+     "Schedule a virtual meet‑up with the reporting manager to discuss first‑day agenda."
+    ]
+   },
+   {
+    "heading": "Day One",
+    "items": [
+     "Arrive at the office by 9:00 am and meet the onboarding buddy at reception.",
+     "Collect ID badge, parking pass, and office supplies kit.",
+     "Attend a welcome session covering company culture and core values.",
+     "Join the introductory meeting with the operations team to learn team structure.",
+     "Set up workstation, log into the corporate network, and test email and chat."
+    ]
+   },
+   {
+    "heading": "First Week",
+    "items": [
+     "Shadow the senior operations coordinator on daily task tracking and reporting.",
+     "Participate in the weekly operations planning meeting and observe agenda setting.",
+     "Complete the mandatory safety and compliance training modules.",
+     "Review the inventory management system and practice creating a stock entry.",
+     "Familiarize with the vendor communication templates and send a test email.",
+     "Receive feedback from the manager on initial performance and clarify doubts."
+    ]
+   },
+   {
+    "heading": "First Month",
+    "items": [
+     "Take ownership of a small process improvement project and present findings.",
+     "Conduct a full audit of pending purchase orders and update status in the system.",
+     "Attend a cross‑departmental meeting to understand inter‑team dependencies.",
+     "Update the operations handbook with any new observations or suggestions.",
+     "Meet with the manager for a formal 30‑day performance review and set next goals."
+    ]
+   },
+   {
+    "heading": "Access and Tools",
+    "items": [
+     "Obtain access to the ERP system with appropriate user role and permissions.",
+     "Get login credentials for the project management software and join the relevant boards.",
+     "Set up two‑factor authentication for all corporate accounts.",
+     "Install the approved VPN client and verify remote connectivity.",
+     "Receive a company‑issued laptop with pre‑installed productivity suite.",
+     "Add the official communication channels (chat groups, email lists) to your profile."
+    ]
+   }
+  ],
+  "added": "2026-12-25"
  }
 ]

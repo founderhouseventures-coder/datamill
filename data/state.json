@@ -31,10 +31,10 @@
    "lastOk": 1798157669731
   },
   "people-trestle": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798073598644
+   "lastOk": 1798161318170
   },
   "waymark": {
    "made": 0,
@@ -63,5 +63,5 @@
  },
  "budget": 90000,
  "day": "2026-12-25",
- "tokens": 20361
+ "tokens": 24758
 }
