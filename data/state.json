@@ -50,10 +50,10 @@
    "error": "editor scored 7: Accurate and useful for an Indian colony setting, but includes generic event-planning boilerplate and omits safety cautions about non-toxic powders, skin allergies, and slip hazards, "
   },
   "workundo": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798192836623
+   "lastOk": 1798263119142
   },
   "govindwear": {
    "made": 0,
@@ -64,5 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-26",
- "tokens": 87671
+ "tokens": 91633,
+ "aiPausedUntil": 1798266727831
 }
