@@ -316,5 +316,164 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "physics-thermodynamics-class-test-1",
+  "title": "Physics: Thermodynamics: class test 1",
+  "description": "Ten checked questions on Physics: Thermodynamics, with an answer key.",
+  "chapter": "Physics: Thermodynamics",
+  "questions": [
+   {
+    "id": "a-2-00-mol-sample-of-ideal-gas-initially-at-300-k-is-heated-",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A 2.00 mol sample of ideal gas initially at 300 K is heated at constant volume until its pressure rises from 1.00 atm to 3.00 atm. Find the final temperature.",
+    "options": [
+     850,
+     900,
+     930,
+     1000
+    ],
+    "unit": "K",
+    "answer": 1,
+    "solution": "Use the ideal gas law at constant volume, so pressure is proportional to temperature. Multiply the initial temperature by the pressure ratio 3/1. The result gives the final temperature.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-carnot-engine-operates-between-a-hot-reservoir-at-500-k-an",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A Carnot engine operates between a hot reservoir at 500 K and a cold reservoir at 300 K. If it absorbs 1500 J of heat from the hot reservoir, calculate the work done by the engine.",
+    "options": [
+     300,
+     450,
+     600,
+     750
+    ],
+    "unit": "J",
+    "answer": 2,
+    "solution": "The efficiency of a Carnot engine is 1 minus the temperature ratio of the reservoirs. Multiply this efficiency by the heat taken from the hot source to obtain the work output.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "0-500-kg-of-water-at-20-c-is-heated-until-it-becomes-saturat",
+    "chapter": "Physics: Thermodynamics",
+    "question": "0.500 kg of water at 20°C is heated until it becomes saturated steam at 100°C at 1 atm. Assume specific heat cw = 4.18 kJ·kg^-1·K^-1 and latent heat Lv = 2256 kJ·kg^-1. Find the total heat required.",
+    "options": [
+     1100,
+     1200,
+     1300,
+     1400
+    ],
+    "unit": "kJ",
+    "answer": 2,
+    "solution": "First calculate the sensible heat to raise the water from 20°C to 100°C, then add the latent heat needed for vaporization. Sum both contributions for the total heat.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-piston-of-cross-sectional-area-0-020-m-2-moves-upward-by-0",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A piston of cross‑sectional area 0.020 m^2 moves upward by 0.15 m in 0.5 s while lifting a 5.0 kg load. Atmospheric pressure is 1.01×10^5 Pa. Assuming frictionless motion, find the average power delivered by the gas inside the cylinder. Use g = 9.80 m·s^-2.",
+    "options": [
+     480,
+     500,
+     621,
+     750
+    ],
+    "unit": "W",
+    "answer": 2,
+    "solution": "Calculate the work done against atmospheric pressure and the work done lifting the load, add them, and divide by the time interval to obtain average power.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "2-0-mol-of-a-monatomic-ideal-gas-is-heated-at-constant-volum",
+    "chapter": "Physics: Thermodynamics",
+    "question": "2.0 mol of a monatomic ideal gas is heated at constant volume, raising its temperature by 150 K. Find the increase in internal energy. Use R = 8.314 J·mol^-1·K^-1.",
+    "options": [
+     1800,
+     2500,
+     3740,
+     4500
+    ],
+    "unit": "J",
+    "answer": 2,
+    "solution": "For a monatomic ideal gas at constant volume, ΔU = (3/2) n R ΔT. Insert the given values and compute the product to obtain the change in internal energy.",
+    "added": "2026-12-24"
+   },
+   {
+    "id": "a-0-5-mol-ideal-gas-at-300-k-expands-isothermally-from-10-l-",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A 0.5 mol ideal gas at 300 K expands isothermally from 10 L to 20 L against a constant external pressure of 1.00 atm. How much work is done on the surroundings (in J)?",
+    "options": [
+     831,
+     950,
+     1010,
+     1230
+    ],
+    "unit": "J",
+    "answer": 2,
+    "solution": "Convert the volume change to cubic metres (10 L = 0.01 m^3). Multiply the external pressure in pascals by the volume change. The product gives the work done in joules.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "two-moles-of-a-monatomic-ideal-gas-at-300-k-are-compressed-a",
+    "chapter": "Physics: Thermodynamics",
+    "question": "Two moles of a monatomic ideal gas at 300 K are compressed adiabatically from 0.010 m^3 to 0.0040 m^3. What is the final temperature (in K)?",
+    "options": [
+     480,
+     500,
+     553,
+     610
+    ],
+    "unit": "K",
+    "answer": 2,
+    "solution": "For an adiabatic process TV^{γ-1}=constant with γ=5/3. Compute the volume ratio, raise it to the power (γ‑1)=2/3, and multiply by the initial temperature.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "a-1500-j-of-heat-is-supplied-to-a-0-5-kg-block-of-copper-spe",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A 1500 J of heat is supplied to a 0.5 kg block of copper (specific heat 385 J/kg·K) at constant pressure. What is the temperature rise?",
+    "options": [
+     5,
+     6.15,
+     7.79,
+     8.25
+    ],
+    "unit": "K",
+    "answer": 2,
+    "solution": "The temperature change equals heat divided by the product of mass and specific heat. Substitute the given values and compute the quotient. The result is the rise in Kelvin.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-carnot-refrigerator-works-between-a-low-reservoir-at-250-k",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A Carnot refrigerator works between a low reservoir at 250 K and a high reservoir at 320 K, extracting 5000 J of heat from the low side each cycle. What is the minimum work input per cycle?",
+    "options": [
+     1400,
+     1750,
+     2100,
+     2500
+    ],
+    "unit": "J",
+    "answer": 0,
+    "solution": "The coefficient of performance for a Carnot refrigerator is TL/(TH‑TL). Divide the extracted heat by this COP to obtain the required work. Insert the temperatures and heat quantity and compute.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-0-8-kg-aluminum-block-c-900-j-kg-k-at-150-c-is-placed-in-0",
+    "chapter": "Physics: Thermodynamics",
+    "question": "A 0.8 kg aluminum block (c=900 J/kg·K) at 150°C is placed in 0.5 kg water (c=4180 J/kg·K) at 25°C inside an insulated container. What is the final equilibrium temperature?",
+    "options": [
+     48.3,
+     57,
+     62.5,
+     70
+    ],
+    "unit": "°C",
+    "answer": 1,
+    "solution": "Set the heat lost by aluminum equal to the heat gained by water. Express each heat as m·c·ΔT and solve for the common final temperature. Substituting the masses and specific heats yields the result.",
+    "added": "2026-12-26"
+   }
+  ],
+  "added": "2026-12-26"
  }
 ]
