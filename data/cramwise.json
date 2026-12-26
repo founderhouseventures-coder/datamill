@@ -718,5 +718,185 @@
   "answer": 2,
   "solution": "Find the acceleration as change in speed divided by time. Multiply the mass by this acceleration to get the net force. The average net force equals 3000 newtons.",
   "added": "2026-12-26"
+ },
+ {
+  "id": "a-3-kg-block-on-a-frictionless-horizontal-surface-is-pushed-",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 3 kg block on a frictionless horizontal surface is pushed by a constant horizontal force of 12 N. What is its acceleration?",
+  "options": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "unit": "m/s^2",
+  "answer": 2,
+  "solution": "Using Newton's second law, net force equals mass times acceleration. The only horizontal force is 12 N. Divide the force by the mass 3 kg to obtain the acceleration.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-5-kg-crate-rests-on-a-horizontal-surface-with-kinetic-fric",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 5 kg crate rests on a horizontal surface with kinetic friction coefficient 0.2. A horizontal force of 30 N is applied. What is the net force on the crate?",
+  "options": [
+   20.2,
+   22,
+   24.5,
+   26.1
+  ],
+  "unit": "N",
+  "answer": 0,
+  "solution": "First compute the kinetic friction: μk·m·g = 0.2×5×9.8 = 9.8 N. Subtract this from the applied 30 N to get the net force.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-0-5-kg-ball-is-thrown-straight-upward-with-an-initial-spee",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 0.5 kg ball is thrown straight upward with an initial speed of 20 m/s. Ignoring air resistance, how long does it take to reach the highest point?",
+  "options": [
+   1.96,
+   2.04,
+   2.1,
+   2.2
+  ],
+  "unit": "s",
+  "answer": 1,
+  "solution": "At the top the vertical velocity becomes zero. The time to stop is the initial speed divided by the gravitational acceleration g = 9.8 m/s².",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-2-kg-block-lies-on-a-rough-horizontal-surface-s-0-6-k-0-4-",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 2 kg block lies on a rough horizontal surface (μs=0.6, μk=0.4). A horizontal force increases uniformly from 0 to 30 N in 5 s. What is the maximum acceleration of the block during this interval?",
+  "options": [
+   5.2,
+   7.35,
+   9.8,
+   11.1
+  ],
+  "unit": "m/s^2",
+  "answer": 3,
+  "solution": "After overcoming static friction, the block moves under kinetic friction. The net force is the applied force minus kinetic friction μk·m·g. At the end of 5 s the applied force is 30 N, giving the largest acceleration.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-0-2-kg-mass-is-attached-to-a-light-horizontal-rod-that-rot",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 0.2 kg mass is attached to a light horizontal rod that rotates about a vertical axis, moving in a circle of radius 0.5 m with constant speed 4 m/s. What centripetal force is required?",
+  "options": [
+   6.4,
+   8,
+   10,
+   12
+  ],
+  "unit": "N",
+  "answer": 0,
+  "solution": "Centripetal force equals m·v²/r. Substitute the mass, speed, and radius to compute the required force.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "how-many-different-arrangements-can-be-made-of-the-four-dist",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "How many different arrangements can be made of the four distinct letters in the word MATH?",
+  "options": [
+   12,
+   24,
+   36,
+   48
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "The four letters are all distinct, so the number of arrangements equals the factorial of 4. Compute 4! by multiplying 4,3,2,1. The result is the required count.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "in-how-many-ways-can-3-of-8-different-books-be-placed-on-a-s",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "In how many ways can 3 of 8 different books be placed on a shelf where order matters?",
+  "options": [
+   168,
+   336,
+   512,
+   720
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "We need permutations of 8 items taken 3 at a time. Multiply the first three descending numbers from 8. This gives the total ordered selections.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "how-many-permutations-of-5-distinct-books-on-a-shelf-have-th",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "How many permutations of 5 distinct books on a shelf have the two particular books not placed together?",
+  "options": [
+   72,
+   84,
+   96,
+   108
+  ],
+  "unit": "",
+  "answer": 0,
+  "solution": "Total permutations of 5 books are 5! = 120. Treat the two restricted books as a single block; then there are 4! ways to arrange the block with the other three, and 2! ways to order the block internally, giving 48 undesired arrangements. Subtract from 120.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "in-how-many-ways-can-7-identical-balls-be-put-into-3-distinc",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "In how many ways can 7 identical balls be put into 3 distinct boxes if each box must contain at least one ball?",
+  "options": [
+   10,
+   15,
+   20,
+   21
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Give each box one ball, leaving 4 balls to distribute. Using stars and bars, the count equals C(4+3-1,3-1) = C(6,2). Compute 6*5/2 to obtain the number of ways.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-4-character-password-has-a-digit-0-9-a-lowercase-letter-a-",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "A 4-character password has a digit (0-9), a lowercase letter (a-z), an uppercase letter (A-Z), and a symbol (!,@,#,$,%,^,&,*,~,?) in that order, with no character repeated. How many possible passwords exist?",
+  "options": [
+   65000,
+   67600,
+   70200,
+   72000
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Select a digit in 10 ways, a lowercase letter in 26 ways, an uppercase letter in 26 ways, and a symbol in 10 ways. Since the sets are disjoint, no repetition occurs across positions, so multiply the four counts.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-1500-kg-car-accelerates-uniformly-from-rest-to-25-m-s-in-8",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 1500 kg car accelerates uniformly from rest to 25 m/s in 8 s. What is the magnitude of the net force acting on the car?",
+  "options": [
+   3750,
+   4000,
+   4690,
+   5200
+  ],
+  "unit": "N",
+  "answer": 2,
+  "solution": "First find the acceleration using v = at, so a = 25/8 m/s^2. Multiply this acceleration by the mass to obtain the net force: 1500 kg times 25/8 gives 4687.5 N, which rounds to 4.69×10^3 N.",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "a-0-8-kg-block-slides-down-a-rough-incline-that-makes-a-30-d",
+  "chapter": "Physics: Laws of motion",
+  "question": "A 0.8 kg block slides down a rough incline that makes a 30 degree angle with the horizontal. The coefficient of kinetic friction is 0.15. Find the block's acceleration down the plane.",
+  "options": [
+   2.95,
+   3.1,
+   3.63,
+   4.12
+  ],
+  "unit": "m/s^2",
+  "answer": 2,
+  "solution": "Resolve gravity along the plane (mg sinθ) and subtract the friction force (μ mg cosθ). Divide the net force by the mass. Using g = 9.8 m/s^2, sin30° = 0.5 and cos30° ≈ 0.866 gives an acceleration of about 3.63 m/s^2.",
+  "added": "2026-12-27"
  }
 ]

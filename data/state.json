@@ -19,10 +19,10 @@
    "lastOk": 1798317871014
   },
   "cramwise": {
-   "made": 0,
+   "made": 12,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798236770340
+   "lastOk": 1798321521570
   },
   "campusflow": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-27",
- "tokens": 0,
+ "tokens": 15621,
  "aiPausedUntil": 1798266727831
 }
