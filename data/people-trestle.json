@@ -412,5 +412,120 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "onboarding-checklist-for-content-writer-small-indian-company",
+  "title": "Onboarding Checklist for Content Writer – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new content writer settle in, understand the brand voice, tools, and workflow in a small Indian firm.",
+  "sections": [
+   {
+    "heading": "Before Day One",
+    "items": [
+     "Send welcome email with reporting manager's contact and first‑day agenda.",
+     "Share company brand guide and style guide PDF for review.",
+     "Set up employee profile in HR portal and collect personal documents.",
+     "Provide login credentials for email and project management tool.",
+     "Arrange desk space and ergonomic chair in the office."
+    ]
+   },
+   {
+    "heading": "Day One",
+    "items": [
+     "Conduct office tour, introduce to team members and key stakeholders.",
+     "Review job description, performance expectations, and probation timeline.",
+     "Walk through the content creation workflow and editorial calendar.",
+     "Set up email signature and add company branding to document templates.",
+     "Schedule one‑on‑one with reporting manager to discuss first assignment."
+    ]
+   },
+   {
+    "heading": "First Week",
+    "items": [
+     "Assign the first writing brief and guide through research resources.",
+     "Pair with senior writer for shadowing a content review meeting.",
+     "Provide access to SEO and keyword research tools and demonstrate usage.",
+     "Conduct a brief training on the content management system publishing process.",
+     "Gather feedback on onboarding experience and clarify any doubts."
+    ]
+   },
+   {
+    "heading": "First Month",
+    "items": [
+     "Complete three varied content pieces (blog, social post, case study) with feedback loops.",
+     "Attend weekly editorial meeting and contribute ideas for upcoming topics.",
+     "Review analytics dashboard to understand content performance metrics.",
+     "Finish training modules on brand voice, plagiarism checks, and image sourcing.",
+     "Set personal development goals with manager for the next quarter."
+    ]
+   },
+   {
+    "heading": "Access and Tools",
+    "items": [
+     "Email account (company domain) with calendar integration.",
+     "Project management board for task assignment and tracking.",
+     "Content Management System for drafting, editing, and publishing.",
+     "SEO and keyword research platform for optimizing content."
+    ]
+   }
+  ],
+  "added": "2026-12-26"
+ },
+ {
+  "slug": "onboarding-checklist-for-junior-graphic-designer-small-indian-company",
+  "title": "Onboarding Checklist for Junior Graphic Designer – Small Indian Company",
+  "description": "A step‑by‑step guide to help a new junior graphic designer settle in, access resources, and start contributing within the first month.",
+  "sections": [
+   {
+    "heading": "Before Day One",
+    "items": [
+     "Send welcome email with reporting manager's contact and first‑day agenda.",
+     "Share company brand guidelines and recent design assets for preview.",
+     "Request proof of identity and address for HR records.",
+     "Create a workstation request and confirm hardware specifications.",
+     "Add the new hire to the design Slack channel and shared drive."
+    ]
+   },
+   {
+    "heading": "Day One",
+    "items": [
+     "Introduce the new designer to the team and assign a buddy for the first month.",
+     "Provide a tour of the office, highlighting the design studio, meeting rooms, and pantry.",
+     "Set up the computer, monitor, and graphics tablet with required drivers.",
+     "Walk through the onboarding portal, explaining policies, leave procedures, and payroll.",
+     "Review the first‑day schedule, including a brief meeting with the creative lead."
+    ]
+   },
+   {
+    "heading": "First Week",
+    "items": [
+     "Complete mandatory compliance and security training modules.",
+     "Grant access to the design asset library, project management tool, and version‑control system.",
+     "Assign a small design task (e.g., social media post) to practice tools and feedback loops.",
+     "Schedule one‑on‑one meetings with senior designers to discuss workflow and expectations.",
+     "Attend the weekly creative briefing to observe project pipelines."
+    ]
+   },
+   {
+    "heading": "First Month",
+    "items": [
+     "Deliver a portfolio of three varied design pieces for internal review.",
+     "Participate in a client pitch rehearsal to understand presentation standards.",
+     "Shadow a senior designer on a live project and contribute to revisions.",
+     "Complete a self‑assessment and discuss career growth goals with the manager.",
+     "Provide feedback on the onboarding experience to improve the process."
+    ]
+   },
+   {
+    "heading": "Access and Tools",
+    "items": [
+     "Receive login credentials for the design suite, cloud storage, and communication apps.",
+     "Install Adobe Creative Cloud, Figma, and any licensed plugins required for projects.",
+     "Set up two‑factor authentication for all company accounts.",
+     "Add the designer to the shared fonts repository and ensure font licensing compliance.",
+     "Verify that the printer, plotter, and color calibration devices are reachable from the workstation."
+    ]
+   }
+  ],
+  "added": "2026-12-26"
  }
 ]
