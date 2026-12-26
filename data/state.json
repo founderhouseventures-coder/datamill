@@ -1,56 +1,56 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 30,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798226705817
   },
   "framescout": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798230344420
   },
   "kisansetu": {
-   "made": 4,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798233988343
   },
   "cramwise": {
-   "made": 12,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798236770340
   },
   "campusflow": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798244035394
   },
   "people-trestle": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798247674638
   },
   "waymark": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798259373525
   },
   "gatherly": {
-   "made": 1,
+   "made": 0,
    "fails": 1,
    "nextTry": 1798261229399,
    "lastOk": 1798259269622,
    "error": "editor scored 7: Accurate and useful for an Indian colony setting, but includes generic event-planning boilerplate and omits safety cautions about non-toxic powders, skin allergies, and slip hazards, "
   },
   "workundo": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798263119142
@@ -63,7 +63,7 @@
   }
  },
  "budget": 90000,
- "day": "2026-12-26",
- "tokens": 91633,
+ "day": "2026-12-27",
+ "tokens": 0,
  "aiPausedUntil": 1798266727831
 }
