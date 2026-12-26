@@ -38,10 +38,10 @@
   },
   "waymark": {
    "made": 0,
-   "fails": 1,
-   "nextTry": 1798253232502,
+   "fails": 2,
+   "nextTry": 1798259054211,
    "lastOk": 1798170491771,
-   "error": "editor scored 7: Safe and accurate, but generic backup guidance and weak file-count verification keep it below 8."
+   "error": "editor scored 7: Generic references (\"first three chords,\" \"simple tune\") lack specificity; omits posture/ergonomics for safety; advises playing through mistakes, which can reinforce errors."
   },
   "gatherly": {
    "made": 0,
@@ -64,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-26",
- "tokens": 33771
+ "tokens": 49793
 }
