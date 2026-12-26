@@ -38,9 +38,10 @@
   },
   "waymark": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798170491771
+   "fails": 1,
+   "nextTry": 1798253232502,
+   "lastOk": 1798170491771,
+   "error": "editor scored 7: Safe and accurate, but generic backup guidance and weak file-count verification keep it below 8."
   },
   "gatherly": {
    "made": 0,
@@ -63,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-26",
- "tokens": 17490
+ "tokens": 33771
 }
