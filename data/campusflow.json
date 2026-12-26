@@ -475,5 +475,164 @@
    }
   ],
   "added": "2026-12-26"
+ },
+ {
+  "slug": "physics-laws-of-motion-class-test-1",
+  "title": "Physics: Laws of motion: class test 1",
+  "description": "Ten checked questions on Physics: Laws of motion, with an answer key.",
+  "chapter": "Physics: Laws of motion",
+  "questions": [
+   {
+    "id": "a-2-kg-block-is-pulled-on-a-horizontal-surface-by-a-constant",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 2 kg block is pulled on a horizontal surface by a constant horizontal force of 10 N. The coefficient of kinetic friction between the block and the surface is 0.2. Find the acceleration of the block.",
+    "options": [
+     2.5,
+     3.04,
+     3.5,
+     4
+    ],
+    "unit": "m/s^2",
+    "answer": 1,
+    "solution": "Friction = 0.2*2*9.8 = 3.92 N. Net force = 10-3.92 = 6.08 N. Acceleration = net force / mass = 6.08/2 = 3.04 m/s^2.",
+    "added": "2026-12-22"
+   },
+   {
+    "id": "a-5-kg-crate-is-pulled-horizontally-by-a-constant-force-of-2",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 5 kg crate is pulled horizontally by a constant force of 20 N. The kinetic friction coefficient is 0.2. What is the acceleration?",
+    "options": [
+     0,
+     1.6,
+     2.04,
+     3
+    ],
+    "unit": "m/s^2",
+    "answer": 2,
+    "solution": "Calculate the friction force as mu times mg. Subtract friction from the applied force to get net force. Divide net force by the mass to obtain acceleration. The result is 2.04 meters per second squared.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-1500-kg-car-accelerates-from-rest-to-20-m-s-in-10-s-what-i",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 1500 kg car accelerates from rest to 20 m/s in 10 s. What is the average net force on the car?",
+    "options": [
+     1500,
+     2000,
+     3000,
+     3500
+    ],
+    "unit": "N",
+    "answer": 2,
+    "solution": "Find the acceleration as change in speed divided by time. Multiply the mass by this acceleration to get the net force. The average net force equals 3000 newtons.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-3-kg-block-on-a-frictionless-horizontal-surface-is-pushed-",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 3 kg block on a frictionless horizontal surface is pushed by a constant horizontal force of 12 N. What is its acceleration?",
+    "options": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "unit": "m/s^2",
+    "answer": 2,
+    "solution": "Using Newton's second law, net force equals mass times acceleration. The only horizontal force is 12 N. Divide the force by the mass 3 kg to obtain the acceleration.",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-5-kg-crate-rests-on-a-horizontal-surface-with-kinetic-fric",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 5 kg crate rests on a horizontal surface with kinetic friction coefficient 0.2. A horizontal force of 30 N is applied. What is the net force on the crate?",
+    "options": [
+     20.2,
+     22,
+     24.5,
+     26.1
+    ],
+    "unit": "N",
+    "answer": 0,
+    "solution": "First compute the kinetic friction: μk·m·g = 0.2×5×9.8 = 9.8 N. Subtract this from the applied 30 N to get the net force.",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-0-5-kg-ball-is-thrown-straight-upward-with-an-initial-spee",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 0.5 kg ball is thrown straight upward with an initial speed of 20 m/s. Ignoring air resistance, how long does it take to reach the highest point?",
+    "options": [
+     1.96,
+     2.04,
+     2.1,
+     2.2
+    ],
+    "unit": "s",
+    "answer": 1,
+    "solution": "At the top the vertical velocity becomes zero. The time to stop is the initial speed divided by the gravitational acceleration g = 9.8 m/s².",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-2-kg-block-lies-on-a-rough-horizontal-surface-s-0-6-k-0-4-",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 2 kg block lies on a rough horizontal surface (μs=0.6, μk=0.4). A horizontal force increases uniformly from 0 to 30 N in 5 s. What is the maximum acceleration of the block during this interval?",
+    "options": [
+     5.2,
+     7.35,
+     9.8,
+     11.1
+    ],
+    "unit": "m/s^2",
+    "answer": 3,
+    "solution": "After overcoming static friction, the block moves under kinetic friction. The net force is the applied force minus kinetic friction μk·m·g. At the end of 5 s the applied force is 30 N, giving the largest acceleration.",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-0-2-kg-mass-is-attached-to-a-light-horizontal-rod-that-rot",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 0.2 kg mass is attached to a light horizontal rod that rotates about a vertical axis, moving in a circle of radius 0.5 m with constant speed 4 m/s. What centripetal force is required?",
+    "options": [
+     6.4,
+     8,
+     10,
+     12
+    ],
+    "unit": "N",
+    "answer": 0,
+    "solution": "Centripetal force equals m·v²/r. Substitute the mass, speed, and radius to compute the required force.",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-1500-kg-car-accelerates-uniformly-from-rest-to-25-m-s-in-8",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 1500 kg car accelerates uniformly from rest to 25 m/s in 8 s. What is the magnitude of the net force acting on the car?",
+    "options": [
+     3750,
+     4000,
+     4690,
+     5200
+    ],
+    "unit": "N",
+    "answer": 2,
+    "solution": "First find the acceleration using v = at, so a = 25/8 m/s^2. Multiply this acceleration by the mass to obtain the net force: 1500 kg times 25/8 gives 4687.5 N, which rounds to 4.69×10^3 N.",
+    "added": "2026-12-27"
+   },
+   {
+    "id": "a-0-8-kg-block-slides-down-a-rough-incline-that-makes-a-30-d",
+    "chapter": "Physics: Laws of motion",
+    "question": "A 0.8 kg block slides down a rough incline that makes a 30 degree angle with the horizontal. The coefficient of kinetic friction is 0.15. Find the block's acceleration down the plane.",
+    "options": [
+     2.95,
+     3.1,
+     3.63,
+     4.12
+    ],
+    "unit": "m/s^2",
+    "answer": 2,
+    "solution": "Resolve gravity along the plane (mg sinθ) and subtract the friction force (μ mg cosθ). Divide the net force by the mass. Using g = 9.8 m/s^2, sin30° = 0.5 and cos30° ≈ 0.866 gives an acceleration of about 3.63 m/s^2.",
+    "added": "2026-12-27"
+   }
+  ],
+  "added": "2026-12-27"
  }
 ]
