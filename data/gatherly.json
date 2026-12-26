@@ -423,5 +423,66 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "neighborhood-street-cricket-tournament-planning-template-india",
+  "title": "Neighborhood Street Cricket Tournament Planning Template (India)",
+  "description": "A simple plan to organize a friendly weekend cricket match for residents in a local colony or street.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Pick a safe open space such as a vacant plot or wide street and agree on the date with nearby households.",
+     "Form two teams from interested residents and agree on a simple set of local rules before match day.",
+     "Visit the venue a day earlier to check for holes, glass, or other hazards on the ground.",
+     "Ask each team to bring their own bat, ball, and stumps to avoid last-minute borrowing.",
+     "Put up a handwritten notice on the community board with match time and team names.",
+     "Arrange drinking water and a basic first-aid box for the players."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "Gather all players at the venue thirty minutes before the scheduled start time for toss and warm-up.",
+     "Assign one person to keep score on a notebook throughout the match.",
+     "Start the first innings at the agreed time and switch sides after the first team completes its overs.",
+     "Announce a short water break between innings for players and spectators.",
+     "Declare the winning team once the final ball is played and scores are compared.",
+     "Collect all equipment and clear litter before leaving the ground."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator: fixes the date, venue, and communicates with all teams.",
+     "Umpire: makes decisions on outs, wides, and no-balls during the match.",
+     "Scorer: records runs, wickets, and overs in a notebook.",
+     "Water in-charge: fills bottles and hands them out during breaks.",
+     "Clean-up lead: gathers trash and checks that the venue is left tidy."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Cricket bat and ball suitable for street play.",
+     "Wooden or plastic stumps and bails.",
+     "Notebook and pen for scoring.",
+     "Drinking water in bottles or a large container with cups.",
+     "Basic first-aid box with bandages and antiseptic wipes.",
+     "Trash bags for collecting wrappers and litter."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Thank all players and neighbors for participating and maintaining peace.",
+     "Share the final score with everyone through the community group or notice board.",
+     "Return any borrowed items to their owners the same day.",
+     "Note down what worked well and what can improve for the next match.",
+     "Store shared equipment in a safe place for future use."
+    ]
+   }
+  ],
+  "added": "2026-12-26"
  }
 ]

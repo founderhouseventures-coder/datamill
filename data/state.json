@@ -37,17 +37,17 @@
    "lastOk": 1798247674638
   },
   "waymark": {
-   "made": 0,
-   "fails": 2,
-   "nextTry": 1798259054211,
-   "lastOk": 1798170491771,
-   "error": "editor scored 7: Generic references (\"first three chords,\" \"simple tune\") lack specificity; omits posture/ergonomics for safety; advises playing through mistakes, which can reinforce errors."
-  },
-  "gatherly": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798174206066
+   "lastOk": 1798259373525
+  },
+  "gatherly": {
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798261229399,
+   "lastOk": 1798259269622,
+   "error": "editor scored 7: Accurate and useful for an Indian colony setting, but includes generic event-planning boilerplate and omits safety cautions about non-toxic powders, skin allergies, and slip hazards, "
   },
   "workundo": {
    "made": 0,
@@ -64,5 +64,5 @@
  },
  "budget": 90000,
  "day": "2026-12-26",
- "tokens": 49793
+ "tokens": 87671
 }

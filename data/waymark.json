@@ -407,5 +407,121 @@
    }
   ],
   "added": "2026-12-25"
+ },
+ {
+  "slug": "six-month-roadmap-to-master-python-for-automation",
+  "title": "Six-Month Roadmap to Master Python for Automation",
+  "description": "A step-by-step plan to learn Python fundamentals, build automation scripts, and create a portfolio that showcases your ability to streamline tasks.",
+  "sections": [
+   {
+    "heading": "Phase 1: Foundations (Weeks 1-4)",
+    "items": [
+     "Read and complete exercises from the first two chapters of the Python basics guide.",
+     "Write a script that prints the first 100 Fibonacci numbers.",
+     "Practice using lists, dictionaries, and loops by solving daily coding challenges.",
+     "Set up a Git repository and commit all work for version control.",
+     "Checkpoint: Build a small command-line calculator that can add, subtract, multiply, and divide."
+    ]
+   },
+   {
+    "heading": "Phase 2: Core Automation Skills (Weeks 5-8)",
+    "items": [
+     "Learn file handling by creating a program that organizes files into folders based on extension.",
+     "Study the os and shutil modules and write a script to back up a chosen directory to a zip archive.",
+     "Explore the csv module by converting a sample spreadsheet into JSON format.",
+     "Write a script that reads emails via IMAP and saves attachments to a local folder.",
+     "Checkpoint: Combine the above tools into a single script that cleans a download folder and logs actions."
+    ]
+   },
+   {
+    "heading": "Phase 3: Project Development (Weeks 9-12)",
+    "items": [
+     "Select a personal workflow that could be automated, such as renaming photos or generating reports.",
+     "Design the script's requirements and outline the functions needed.",
+     "Implement the script, using functions, error handling, and logging.",
+     "Test the script with varied data sets and document any edge cases.",
+     "Checkpoint: Publish the completed project on a public code hosting platform with a README."
+    ]
+   },
+   {
+    "heading": "Phase 4: Advanced Topics (Weeks 13-16)",
+    "items": [
+     "Learn to use the requests library to interact with web APIs.",
+     "Create a script that pulls weather data from a free API and writes a daily summary to a file.",
+     "Introduce concurrency by rewriting a time-intensive script with threading.",
+     "Study basic unit testing and add tests for the main functions of your project.",
+     "Checkpoint: Add API integration and tests to your earlier project, ensuring all tests pass."
+    ]
+   },
+   {
+    "heading": "Phase 5: Portfolio & Job Preparation (Weeks 17-20)",
+    "items": [
+     "Write concise project descriptions and include screenshots in the repository README.",
+     "Create a short video demo showing the script in action and upload it to a portfolio site.",
+     "Draft a one-page summary of your automation skills and projects.",
+     "Practice explaining each project in a 2-minute pitch for interviews.",
+     "Checkpoint: Share your portfolio link with a mentor and incorporate feedback."
+    ]
+   }
+  ],
+  "added": "2026-12-26"
+ },
+ {
+  "slug": "eight-week-roadmap-to-build-a-daily-sketching-habit",
+  "title": "Eight-Week Roadmap to Build a Daily Sketching Habit",
+  "description": "A step-by-step plan to go from occasional doodles to a consistent daily sketching routine over eight weeks.",
+  "sections": [
+   {
+    "heading": "Weeks 1–2: Start Small",
+    "items": [
+     "Buy a sketchbook and a pencil you like and keep them on your desk.",
+     "Set a timer for ten minutes each morning and draw anything in front of you.",
+     "Date every page so you can see progress over time.",
+     "Sketch the same object three times from different angles to practice observation.",
+     "Finish the week by reviewing your drawings and picking one you like."
+    ]
+   },
+   {
+    "heading": "Weeks 3–4: Build Momentum",
+    "items": [
+     "Draw for fifteen minutes every day at the same time to form a routine.",
+     "Try sketching without erasing to build confidence in your lines.",
+     "Draw your hands, feet, or face in a mirror to challenge yourself.",
+     "Carry your sketchbook with you and make one quick drawing outside each week.",
+     "Share one sketch with a friend or family member and ask what they notice."
+    ]
+   },
+   {
+    "heading": "Weeks 5–6: Explore Subjects",
+    "items": [
+     "Spend one session sketching plants or trees from a window or park.",
+     "Draw a simple object using only shadows and no outlines.",
+     "Copy a drawing you admire to understand how the artist used lines.",
+     "Create a page of ten quick gesture drawings of people or animals.",
+     "Use a different tool, such as a pen or charcoal, for one week."
+    ]
+   },
+   {
+    "heading": "Weeks 7–8: Refine and Share",
+    "items": [
+     "Choose one subject and draw it every day for a week to see improvement.",
+     "Add light and shade to a sketch to give it depth.",
+     "Arrange your favorite sketches on a wall or in a folder.",
+     "Photograph your best work and write a short note about what you learned.",
+     "Plan a regular sketching time for the next month and put it on your calendar."
+    ]
+   },
+   {
+    "heading": "Beyond Week 8: Keep the Habit",
+    "items": [
+     "Keep your sketchbook visible so drawing stays easy to start.",
+     "Join a local drawing group or online community if you want feedback.",
+     "Set a monthly theme, such as buildings or faces, to guide your practice.",
+     "Review old sketchbooks once a season to remember how far you have come.",
+     "Allow yourself to miss a day without stopping the habit altogether."
+    ]
+   }
+  ],
+  "added": "2026-12-26"
  }
 ]
