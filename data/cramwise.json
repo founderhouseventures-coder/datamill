@@ -898,5 +898,185 @@
   "answer": 2,
   "solution": "Resolve gravity along the plane (mg sinθ) and subtract the friction force (μ mg cosθ). Divide the net force by the mass. Using g = 9.8 m/s^2, sin30° = 0.5 and cos30° ≈ 0.866 gives an acceleration of about 3.63 m/s^2.",
   "added": "2026-12-27"
+ },
+ {
+  "id": "from-a-group-of-7-distinct-students-how-many-different-commi",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "From a group of 7 distinct students, how many different committees of 3 members can be formed?",
+  "options": [
+   21,
+   28,
+   35,
+   42
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "First choose 3 students out of 7. The number of combinations is nCr = n!/(r!(n-r)!). Compute 7!/(3!4!) which equals 7*6*5/(3*2*1)=35. Thus there are thirty‑five possible committees.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "how-many-distinct-arrangements-can-be-made-of-the-letters-in",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "How many distinct arrangements can be made of the letters in the word BANANA? (All letters are used.)",
+  "options": [
+   30,
+   60,
+   90,
+   120
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "The word has 6 letters with repetitions: A appears 3 times, N appears 2 times, B appears once. The number of distinct permutations is 6! divided by the factorials of the repeats, i.e., 6!/(3!2!). Evaluating gives 720/(6*2)=60.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "from-10-distinct-objects-placed-in-a-line-select-an-ordered-",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "From 10 distinct objects placed in a line, select an ordered sequence of 4 objects such that no two chosen objects are adjacent in the original line. How many such sequences exist?",
+  "options": [
+   560,
+   720,
+   840,
+   960
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "First choose 4 positions out of 10 with no adjacency; this can be done in C(10-4+1,4)=C(7,4)=35 ways. The chosen objects can then be ordered in 4! = 24 ways. Multiplying gives 35*24 = 840 possible sequences.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "how-many-ways-can-8-distinct-balls-be-placed-into-3-distinct",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "How many ways can 8 distinct balls be placed into 3 distinct boxes so that each box contains at least one ball?",
+  "options": [
+   5120,
+   5796,
+   5904,
+   6000
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Use inclusion‑exclusion for onto functions. Total assignments are 3^8. Subtract assignments missing at least one box: C(3,1)*2^8. Add back assignments missing two boxes: C(3,2)*1^8. Computing 3^8 - 3*2^8 + 3*1^8 = 6561 - 768 + 3 = 5796.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "find-the-value-of-the-definite-integral-of-3x-2-from-x-0-to-",
+  "chapter": "Maths: Definite integrals",
+  "question": "Find the value of the definite integral of 3x^2 from x=0 to x=2.",
+  "options": [
+   6,
+   8,
+   10,
+   12
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Integrate 3x^2 to get x^3. Evaluate x^3 at the limits 2 and 0. At x=2 the antiderivative gives 8 and at x=0 it gives 0. Subtracting yields 8.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "evaluate-the-integral-of-1-x-with-respect-to-x-from-x-1-to-x",
+  "chapter": "Maths: Definite integrals",
+  "question": "Evaluate the integral of 1/x with respect to x from x=1 to x=e.",
+  "options": [
+   0.5,
+   1,
+   1.5,
+   2
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "The antiderivative of 1/x is the natural logarithm ln|x|. Compute ln(e)-ln(1). Since ln(e)=1 and ln(1)=0, the result is 1.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "compute-the-definite-integral-of-sin-2-x-from-x-0-to-x-pi-2",
+  "chapter": "Maths: Definite integrals",
+  "question": "Compute the definite integral of sin^2(x) from x=0 to x=PI/2.",
+  "options": [
+   0.785,
+   1.57,
+   2.36,
+   3.14
+  ],
+  "unit": "",
+  "answer": 0,
+  "solution": "Use the identity sin^2(x)= (1-cos(2x))/2. Integrate term by term from 0 to PI/2. The cosine term vanishes, leaving (1/2)*(PI/2)=PI/4.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "find-the-exact-value-of-the-integral-of-e-x-from-x-0-to-x-1",
+  "chapter": "Maths: Definite integrals",
+  "question": "Find the exact value of the integral of e^x from x=0 to x=1.",
+  "options": [
+   0.718,
+   1,
+   1.72,
+   2.72
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "The antiderivative of e^x is e^x. Evaluate e^x at the limits 1 and 0, giving e^1 - e^0 = e - 1.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "evaluate-the-integral-of-x-sqrt-4-x-2-from-x-0-to-x-2",
+  "chapter": "Maths: Definite integrals",
+  "question": "Evaluate the integral of x*sqrt(4 - x^2) from x=0 to x=2.",
+  "options": [
+   2,
+   2.33,
+   2.67,
+   3.14
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "Substitute x=2 sinθ, which transforms the integral to 8∫_0^{π/2} sinθ cos^2θ dθ. Integrate to obtain 8/3.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "calculate-the-numerical-value-of-the-integral-of-arctan-x-x-",
+  "chapter": "Maths: Definite integrals",
+  "question": "Calculate the numerical value of the integral of arctan(x)/x from x=0 to x=1.",
+  "options": [
+   0.577,
+   0.785,
+   0.916,
+   1.047
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "The integral equals Catalan's constant, approximately 0.915965. This constant arises from the series representation of arctan(x)/x integrated over [0,1].",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "in-how-many-ways-can-you-select-an-ordered-pair-of-distinct-",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "In how many ways can you select an ordered pair of distinct objects from six different objects?",
+  "options": [
+   12,
+   15,
+   20,
+   30
+  ],
+  "unit": "",
+  "answer": 3,
+  "solution": "We need permutations of 2 out of 6. The first position can be filled by any of the six objects. After choosing it, five objects remain for the second position. Multiplying gives the total ordered pairs.",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "the-letters-of-the-word-problem-are-all-distinct-how-many-ar",
+  "chapter": "Maths: Permutations and combinations",
+  "question": "The letters of the word PROBLEM are all distinct. How many arrangements avoid having P and R next to each other?",
+  "options": [
+   3360,
+   3600,
+   3840,
+   4080
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "Total permutations of seven distinct letters are 7! = 5040. Treat P and R as a block; the block plus the other five letters give 6! arrangements, and P and R can be ordered in 2 ways, giving 2*720 = 1440 forbidden arrangements. Subtracting yields 3600 allowed arrangements.",
+  "added": "2026-12-28"
  }
 ]
