@@ -32,10 +32,10 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 1,
-   "nextTry": 1798333772497,
+   "fails": 2,
+   "nextTry": 1798339298504,
    "lastOk": 1798247674638,
-   "error": "draft repeats an existing topic"
+   "error": "editor scored 6: Sharing login credentials is unsafe; confirming details 'with the office admin' is circular since the new hire is the admin. Otherwise specific and practical."
   },
   "waymark": {
    "made": 0,
@@ -65,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2026-12-27",
- "tokens": 19720,
+ "tokens": 34094,
  "aiPausedUntil": 1798266727831
 }
