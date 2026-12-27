@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { calc, foreign, goodDoc, goodQuestion, grounded, similar, sortOptions, trimRisky } from "./checks.mjs";
+import { clip, head } from "./render.mjs";
 import { jobs } from "./jobs.mjs";
 import { makers } from "./kinds.mjs";
 import { due, fail, rollover, stuck, succeed } from "./schedule.mjs";
@@ -82,4 +83,10 @@ test("papers use ten unused questions and wait when there are too few", async ()
 });
 test("every job points at a real maker", () => {
   for (const [id, j] of Object.entries(jobs)) assert.ok(makers[j.kind] && /^\d\d:\d\d$/.test(j.slot) && j.quota > 0, id);
+});
+test("titles and descriptions fit a search result", () => {
+  assert.equal(head("Event plans", "Gatherly"), "Event plans | Gatherly");
+  const long = "A very long page title that keeps going well past what a search result shows";
+  assert.ok(head(long, "Gatherly").length <= 65 && clip(long, 30).length <= 31);
+  for (const [id, j] of Object.entries(jobs)) assert.match(j.image, /^\//, id);
 });

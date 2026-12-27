@@ -13,9 +13,13 @@ h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:.6em 0 .3em;text-w
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px}dt{color:var(--soft)}dd{margin:0}summary{cursor:pointer;font-weight:600;padding:6px 0}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 footer{color:var(--soft);font-size:.92rem;border-top:1px solid var(--line);margin-top:48px}@media print{header,footer{display:none}.key{break-before:page}}`;
 
+/** Search results cut longer text, so stop at a whole word. */
+export const clip = (s, max) => s.length <= max ? s : s.slice(0, max).replace(/\s+\S*$/, "") + "…";
+export const head = (title, name) => `${title} | ${name}`.length <= 65 ? `${title} | ${name}` : clip(title, 64);
+
 function page(job, { path = "", title, description, body, updated }) {
   const url = `${job.site}/library${path}`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | ${esc(job.name)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><style>:root{--accent:${job.accent}}${CSS}</style></head><body><header><a href="/">${esc(job.name)}</a><a href="/library">Library</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main><footer>Updated ${updated}. Drafted and checked automatically. ${link("/", `Go to ${job.name}`)}</footer></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(head(title, job.name))}</title><meta name="description" content="${esc(clip(description, 160))}"><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${job.site}${job.image}"><meta name="twitter:card" content="summary_large_image"><style>:root{--accent:${job.accent}}${CSS}</style></head><body><header><a href="/">${esc(job.name)}</a><a href="/library">Library</a></header><main><h1>${esc(title)}</h1><p>${esc(description)}</p>${body}</main><footer>Updated ${updated}. Drafted and checked automatically. ${link("/", `Go to ${job.name}`)}</footer></body></html>`;
 }
 
 const question = (q) => `<li><p>${esc(q.question)}</p><ol type="A">${q.options.map((o) => `<li>${esc(o)} ${esc(q.unit)}</li>`).join("")}</ol>`;
