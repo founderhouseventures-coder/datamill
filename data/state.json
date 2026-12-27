@@ -1,50 +1,50 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 30,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798314144132
   },
   "framescout": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798314155142
   },
   "kisansetu": {
-   "made": 4,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798317871014
   },
   "cramwise": {
-   "made": 12,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798321521570
   },
   "campusflow": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798328324612
   },
   "people-trestle": {
-   "made": 1,
+   "made": 0,
    "fails": 2,
    "nextTry": 1798347155170,
    "lastOk": 1798339463274,
    "error": "editor scored 6: Too generic; lacks India-specific procurement compliance (GST, TDS, PAN, local vendor onboarding) and small-company context; mostly applicable to any office role."
   },
   "waymark": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798343569126
   },
   "gatherly": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798343538844
@@ -63,7 +63,7 @@
   }
  },
  "budget": 90000,
- "day": "2026-12-27",
- "tokens": 91275,
+ "day": "2026-12-28",
+ "tokens": 0,
  "aiPausedUntil": 1798347322066
 }
