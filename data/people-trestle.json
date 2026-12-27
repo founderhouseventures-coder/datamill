@@ -527,5 +527,65 @@
    }
   ],
   "added": "2026-12-26"
+ },
+ {
+  "slug": "onboarding-checklist-for-office-administrator-small-indian-company",
+  "title": "Onboarding Checklist for Office Administrator - Small Indian Company",
+  "description": "A practical onboarding plan for a new office administrator in a small Indian company.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Confirm the joining date, reporting time, and office address with the new hire.",
+     "Prepare a workstation with a desk, chair, and basic stationery.",
+     "Create a list of key contacts including the manager, admin lead, and nearby colleagues.",
+     "Set up an email account and share login details with the new hire.",
+     "Arrange an introductory meeting with the team on the first day."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Give a tour of the office, including restrooms, pantry, emergency exits, and attendance machine.",
+     "Introduce the new hire to immediate team members and other department heads.",
+     "Explain daily work hours, break timings, and attendance marking process.",
+     "Hand over an employee handbook or basic company policies document.",
+     "Show where office supplies are stored and how to request more."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Train the new hire on filing, scanning, and organizing physical documents.",
+     "Assign a small task such as updating a contact list or preparing a meeting room.",
+     "Review the process for receiving and logging courier deliveries.",
+     "Schedule a check-in with the manager at the end of the week.",
+     "Explain how to book meeting rooms and manage shared calendars.",
+     "Show how to handle visitor entry and maintain the visitor register."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Ask the new hire to draft standard replies for common vendor or visitor queries.",
+     "Review attendance records and leave application process with the new hire.",
+     "Assign responsibility for maintaining office pantry stock and placing orders.",
+     "Conduct a feedback session to address any challenges in the first month.",
+     "Set clear expectations for monthly reporting on admin tasks and expenses.",
+     "Identify one process improvement idea the new hire can implement."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide login credentials for the company email and attendance portal.",
+     "Grant access to shared drives for policies, forms, and templates.",
+     "Share contact numbers for IT support and building maintenance.",
+     "Issue an office ID card and access key if applicable.",
+     "Add the new hire to internal chat groups and mailing lists."
+    ]
+   }
+  ],
+  "added": "2026-12-27"
  }
 ]

@@ -523,5 +523,73 @@
    }
   ],
   "added": "2026-12-26"
+ },
+ {
+  "slug": "12-week-roadmap-to-learn-basic-acoustic-guitar-songs",
+  "title": "12-Week Roadmap to Learn Basic Acoustic Guitar Songs",
+  "description": "A step-by-step plan to go from holding the guitar to playing simple songs confidently.",
+  "sections": [
+   {
+    "heading": "Weeks 1-2: Guitar Basics",
+    "items": [
+     "Choose a comfortable acoustic guitar and tune each string to the correct note.",
+     "Learn the names of the six strings and practice holding the pick correctly.",
+     "Press each string cleanly behind the frets without muting neighboring strings.",
+     "Play steady down-strums on open strings while keeping an even pulse.",
+     "Checkpoint: Switch between E minor and A minor chords ten times in a row without stopping."
+    ]
+   },
+   {
+    "heading": "Weeks 3-4: First Chords",
+    "items": [
+     "Add C major and G major chords to your daily chord-switching routine.",
+     "Practice moving between E minor, A minor, C major, and G major without looking at your fingers.",
+     "Strum each chord four times, then change to the next chord on the beat.",
+     "Play a two-chord song loop using E minor and A minor with a steady down-strum pattern.",
+     "Checkpoint: Play a two-minute chord progression smoothly without stopping."
+    ]
+   },
+   {
+    "heading": "Weeks 5-6: Simple Strumming",
+    "items": [
+     "Learn a basic down-up strumming pattern and count aloud while playing.",
+     "Apply the pattern to a four-chord progression using C, G, A minor, and E minor.",
+     "Practice changing chords on the last strum of each measure to build timing.",
+     "Play along with a slow recording of a simple song you enjoy.",
+     "Checkpoint: Strum through a full song verse without breaking rhythm."
+    ]
+   },
+   {
+    "heading": "Weeks 7-8: Finger Placement and Melody",
+    "items": [
+     "Practice picking individual strings to play simple three-note melodies.",
+     "Learn the notes on the first three frets of the high E and B strings.",
+     "Combine a chord strum with a single-note melody line between chord changes.",
+     "Strengthen finger independence by lifting one finger at a time while holding a chord.",
+     "Checkpoint: Play a short melody fragment cleanly over a chord background."
+    ]
+   },
+   {
+    "heading": "Weeks 9-10: Song Structure",
+    "items": [
+     "Choose a short song with three or four chords and learn its verse and chorus.",
+     "Memorize the order of song sections so you can play from start to finish.",
+     "Practice starting and stopping the song at the correct points without hesitation.",
+     "Record yourself playing the song once to notice uneven timing or buzzing strings.",
+     "Checkpoint: Perform the chosen song from beginning to end without stopping."
+    ]
+   },
+   {
+    "heading": "Weeks 11-12: Confidence and Refinement",
+    "items": [
+     "Play the song for a friend or family member and ask for one piece of feedback.",
+     "Add a second song to your repertoire using chords you already know.",
+     "Practice playing both songs back-to-back to build stamina.",
+     "Review your earliest chord shapes and notice how much easier they feel.",
+     "Checkpoint: Play both songs for someone else and set a new musical goal."
+    ]
+   }
+  ],
+  "added": "2026-12-27"
  }
 ]
