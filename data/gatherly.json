@@ -484,5 +484,65 @@
    }
   ],
   "added": "2026-12-26"
+ },
+ {
+  "slug": "neighborhood-kids-puppet-show-planning-template-india",
+  "title": "Neighborhood Kids' Puppet Show Planning Template (India)",
+  "description": "A concise guide to plan a small puppet show for children in a local Indian neighborhood, covering preparation, schedule, team, materials, and post‑event tasks.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Confirm venue availability and seating capacity for families.",
+     "Set a date and time that avoids local school hours and festivals.",
+     "Invite local schools or community groups to participate or attend.",
+     "Arrange for a simple stage or raised platform with a backdrop.",
+     "Prepare a short promotional flyer and share it through neighborhood WhatsApp groups."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "15:00 – Doors open, welcome volunteers greet attendees.",
+     "15:15 – Introduction by host, explaining the story and safety rules.",
+     "15:20 – First puppet act begins, lasting about 10 minutes.",
+     "15:35 – Short intermission with a sing‑along song for children.",
+     "15:45 – Second puppet act continues with a different tale.",
+     "16:00 – Audience participation segment where kids help move puppets.",
+     "16:15 – Closing thanks, distribution of small souvenir stickers."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator oversees overall planning and timeline.",
+     "Host or narrator guides the audience and introduces each act.",
+     "Puppet operators manage the puppets and stage movements.",
+     "Sound assistant handles microphone and background music.",
+     "Volunteer greeters assist with seating and distribute flyers."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Simple wooden or cardboard puppet figures with strings.",
+     "Portable speaker, microphone, and a playlist of background music.",
+     "Backdrop fabric or painted board depicting a simple scene.",
+     "Seating mats or chairs for families, arranged in rows.",
+     "Small stickers or crayons as take‑away souvenirs for children."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Collect all puppets, props, and equipment for safe storage.",
+     "Thank volunteers and participants via a group message.",
+     "Clean the venue, ensuring no litter or debris remains.",
+     "Gather brief feedback from parents to improve future shows.",
+     "Document photos and notes for the event archive."
+    ]
+   }
+  ],
+  "added": "2026-12-27"
  }
 ]

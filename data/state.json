@@ -32,24 +32,22 @@
   },
   "people-trestle": {
    "made": 1,
-   "fails": 1,
-   "nextTry": 1798341384202,
+   "fails": 2,
+   "nextTry": 1798347155170,
    "lastOk": 1798339463274,
-   "error": "draft repeats an existing topic"
+   "error": "editor scored 6: Too generic; lacks India-specific procurement compliance (GST, TDS, PAN, local vendor onboarding) and small-company context; mostly applicable to any office role."
   },
   "waymark": {
-   "made": 1,
-   "fails": 1,
-   "nextTry": 1798341545061,
-   "lastOk": 1798339509334,
-   "error": "The operation was aborted due to timeout"
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798343569126
   },
   "gatherly": {
-   "made": 0,
-   "fails": 1,
-   "nextTry": 1798261229399,
-   "lastOk": 1798259269622,
-   "error": "editor scored 7: Accurate and useful for an Indian colony setting, but includes generic event-planning boilerplate and omits safety cautions about non-toxic powders, skin allergies, and slip hazards, "
+   "made": 1,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798343538844
   },
   "workundo": {
    "made": 0,
@@ -66,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-27",
- "tokens": 65804,
- "aiPausedUntil": 1798266727831
+ "tokens": 91275,
+ "aiPausedUntil": 1798347322066
 }
