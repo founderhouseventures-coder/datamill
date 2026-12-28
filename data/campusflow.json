@@ -634,5 +634,164 @@
    }
   ],
   "added": "2026-12-27"
+ },
+ {
+  "slug": "chemistry-mole-concept-class-test-1",
+  "title": "Chemistry: Mole concept: class test 1",
+  "description": "Ten checked questions on Chemistry: Mole concept, with an answer key.",
+  "chapter": "Chemistry: Mole concept",
+  "questions": [
+   {
+    "id": "at-stp-0-c-1-atm-22-4-l-of-any-ideal-gas-contains-1-mol-if-4",
+    "chapter": "Chemistry: Mole concept",
+    "question": "At STP (0 °C, 1 atm) 22.4 L of any ideal gas contains 1 mol. If 44.8 L of a gas is collected, how many moles are present?",
+    "options": [
+     0.25,
+     0.5,
+     1,
+     2
+    ],
+    "unit": "mol",
+    "answer": 3,
+    "solution": "Divide the collected volume by the molar volume at STP. The ratio gives the number of moles directly. No temperature or pressure correction is needed because the conditions are STP.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "a-compound-contains-by-mass-40-0-c-6-71-h-and-53-3-o-how-man",
+    "chapter": "Chemistry: Mole concept",
+    "question": "A compound contains by mass 40.0 % C, 6.71 % H and 53.3 % O. How many hydrogen atoms are present in its empirical formula?",
+    "options": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "Convert each percentage to moles using the atomic masses. Divide the mole numbers by the smallest value to get the simplest whole‑number ratio. The ratio for hydrogen is two, giving two hydrogen atoms in the empirical formula.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "a-sample-of-gas-occupies-5-0-l-at-2-0-atm-and-300-k-using-r-",
+    "chapter": "Chemistry: Mole concept",
+    "question": "A sample of gas occupies 5.0 L at 2.0 atm and 300 K. Using R = 0.0821 L·atm·K⁻¹·mol⁻¹, how many moles are present?",
+    "options": [
+     0.25,
+     0.406,
+     0.5,
+     0.8
+    ],
+    "unit": "mol",
+    "answer": 1,
+    "solution": "Apply the ideal‑gas equation n = PV/RT. Substitute the pressure, volume, temperature and the gas constant, then evaluate the expression to obtain the number of moles.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "a-gas-at-1-00-atm-and-298-k-expands-isothermally-to-twice-it",
+    "chapter": "Chemistry: Mole concept",
+    "question": "A gas at 1.00 atm and 298 K expands isothermally to twice its original volume. What is the final pressure?",
+    "options": [
+     0.25,
+     0.5,
+     1,
+     2
+    ],
+    "unit": "atm",
+    "answer": 1,
+    "solution": "For an isothermal process, the product of pressure and volume remains constant. Doubling the volume therefore halves the pressure, giving the final pressure directly.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "in-the-reaction-2-al-3-cl2-2-alcl3-5-00-g-of-al-react-with-e",
+    "chapter": "Chemistry: Mole concept",
+    "question": "In the reaction 2 Al + 3 Cl2 → 2 AlCl3, 5.00 g of Al react with excess Cl2. How many grams of AlCl3 are formed? (Molar masses: Al = 26.98 g·mol⁻¹, AlCl3 = 133.34 g·mol⁻¹)",
+    "options": [
+     12.3,
+     24.7,
+     36.9,
+     48
+    ],
+    "unit": "g",
+    "answer": 1,
+    "solution": "First find moles of Al by dividing its mass by its molar mass. The stoichiometry shows Al and AlCl3 are produced in a 1:1 molar ratio, so the same number of moles of AlCl3 forms. Multiply those moles by the molar mass of AlCl3 to obtain the mass of product.",
+    "added": "2026-12-25"
+   },
+   {
+    "id": "calculate-the-number-of-moles-in-5-00-g-of-water-h2o",
+    "chapter": "Chemistry: Mole concept",
+    "question": "Calculate the number of moles in 5.00 g of water (H2O).",
+    "options": [
+     0.25,
+     0.278,
+     0.3,
+     0.333
+    ],
+    "unit": "mol",
+    "answer": 1,
+    "solution": "Water has a molar mass of 18.0 g per mole. Divide the mass 5.00 g by 18.0 to obtain the amount of substance. The result is the mole quantity.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-sample-contains-0-500-mol-of-an-ideal-gas-at-27-c-and-1-20",
+    "chapter": "Chemistry: Mole concept",
+    "question": "A sample contains 0.500 mol of an ideal gas at 27°C and 1.20 atm. What volume does it occupy? Use R = 0.082057 L·atm·K⁻¹·mol⁻¹.",
+    "options": [
+     8.5,
+     9,
+     10.3,
+     12.5
+    ],
+    "unit": "L",
+    "answer": 2,
+    "solution": "Convert the temperature to Kelvin (27+273 = 300 K). Apply the ideal‑gas law V = nRT/P with the given values and compute the volume.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "a-binary-compound-a2b-contains-two-atoms-of-a-atomic-mass-24",
+    "chapter": "Chemistry: Mole concept",
+    "question": "A binary compound A2B contains two atoms of A (atomic mass 24.0 g/mol) per formula unit. A 3.00 g sample yields 0.0250 mol of A atoms on complete decomposition. Determine the molar mass of element B.",
+    "options": [
+     150,
+     180,
+     192,
+     210
+    ],
+    "unit": "g/mol",
+    "answer": 2,
+    "solution": "Each mole of A2B gives two moles of A atoms, so the sample corresponds to 0.0250/2 = 0.0125 mol of compound. Divide the sample mass by this mole amount to obtain the compound's molar mass, then subtract the contribution of the two A atoms (2*24.0) to isolate B's molar mass.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "0-250-mol-of-nacl-is-dissolved-in-500-ml-of-water-what-is-th",
+    "chapter": "Chemistry: Mole concept",
+    "question": "0.250 mol of NaCl is dissolved in 500 mL of water. What is the resulting molarity?",
+    "options": [
+     0.125,
+     0.25,
+     0.5,
+     1
+    ],
+    "unit": "M",
+    "answer": 2,
+    "solution": "Molarity is defined as moles of solute per litre of solution. Convert 500 mL to 0.500 L and divide the given moles by this volume.",
+    "added": "2026-12-26"
+   },
+   {
+    "id": "2-00-g-of-gas-x-molar-mass-44-0-g-mol-is-converted-to-1-80-g",
+    "chapter": "Chemistry: Mole concept",
+    "question": "2.00 g of gas X (molar mass 44.0 g/mol) is converted to 1.80 g of gas Y (molar mass 28.0 g/mol) at constant temperature and pressure. What is the change in the number of moles of gas?",
+    "options": [
+     -0.02,
+     -0.0188,
+     0.0188,
+     0.02
+    ],
+    "unit": "mol",
+    "answer": 2,
+    "solution": "Find the initial moles of X by dividing its mass by its molar mass, then find the final moles of Y similarly. Subtract the initial amount from the final amount to get the net change in moles.",
+    "added": "2026-12-26"
+   }
+  ],
+  "added": "2026-12-28"
  }
 ]
