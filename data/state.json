@@ -32,10 +32,10 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 2,
-   "nextTry": 1798347155170,
+   "fails": 3,
+   "nextTry": 1798428592713,
    "lastOk": 1798339463274,
-   "error": "editor scored 6: Too generic; lacks India-specific procurement compliance (GST, TDS, PAN, local vendor onboarding) and small-company context; mostly applicable to any office role."
+   "error": "draft repeats an existing topic"
   },
   "waymark": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-28",
- "tokens": 13436,
+ "tokens": 18107,
  "aiPausedUntil": 1798347322066
 }
