@@ -32,23 +32,24 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 3,
-   "nextTry": 1798428592713,
+   "fails": 4,
+   "nextTry": 1798444156653,
    "lastOk": 1798339463274,
    "error": "draft repeats an existing topic"
   },
   "waymark": {
    "made": 0,
-   "fails": 1,
-   "nextTry": 1798427786478,
+   "fails": 2,
+   "nextTry": 1798433759783,
    "lastOk": 1798343569126,
-   "error": "editor scored 6: Safe and broadly sensible, but too generic (no sun hours, spacing, frost dates, or climate zones) and the 10-week \"first harvest\" claim is inaccurate for many vegetables, limiting rea"
+   "error": "The operation was aborted due to timeout"
   },
   "gatherly": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798343538844
+   "fails": 1,
+   "nextTry": 1798431750188,
+   "lastOk": 1798343538844,
+   "error": "editor scored 6: Missing critical safety steps (adverse reaction management, post-donation rest, biomedical waste disposal) and includes an unsafe donor contact list without consent/privacy safeguards"
   },
   "workundo": {
    "made": 0,
@@ -65,6 +66,6 @@
  },
  "budget": 90000,
  "day": "2026-12-28",
- "tokens": 36715,
+ "tokens": 67610,
  "aiPausedUntil": 1798347322066
 }
