@@ -1153,5 +1153,50 @@
   "answer": 1,
   "solution": "The antiderivative of sin(x) is -cos(x). Evaluate -cos(x) from 0 to PI gives [-cos(PI)]-[-cos(0)]= -(-1)-(-1)=2.",
   "added": "2026-12-29"
+ },
+ {
+  "id": "a-car-moves-with-an-initial-speed-of-20-m-s-and-decelerates-",
+  "chapter": "Physics: Kinematics",
+  "question": "A car moves with an initial speed of 20 m/s and decelerates uniformly to rest in 8 s. Find the distance covered during this time.",
+  "options": [
+   78,
+   80,
+   82,
+   84
+  ],
+  "unit": "m",
+  "answer": 1,
+  "solution": "The deceleration is (0-20)/8 = -2.5 m/s^2. Using s = ut + 0.5*a*t^2 with u=20, t=8 and a=-2.5 gives the travelled distance.",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a-particle-moves-along-a-straight-line-with-position-x-t-5-t",
+  "chapter": "Physics: Kinematics",
+  "question": "A particle moves along a straight line with position x(t)=5*t**3-12*t**2+7*t meters. Find its instantaneous speed at t=2 s.",
+  "options": [
+   18.5,
+   19,
+   19.5,
+   20
+  ],
+  "unit": "m/s",
+  "answer": 1,
+  "solution": "Speed is the time derivative of position: v=dx/dt=15t^2-24t+7. Evaluating at t=2 s gives the instantaneous speed.",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a-particle-moves-in-a-straight-line-with-velocity-v-t-4-t-ex",
+  "chapter": "Physics: Kinematics",
+  "question": "A particle moves in a straight line with velocity v(t)=4*t*exp(-0.2*t) m/s. Find the total distance traveled from t=0 to t=∞.",
+  "options": [
+   90,
+   95,
+   100,
+   105
+  ],
+  "unit": "m",
+  "answer": 2,
+  "solution": "The integral of t*e^{-kt} from 0 to ∞ equals 1/k^2. Here k=0.2, so the distance is 4*(1/0.2^2). Evaluating gives the total distance traveled.",
+  "added": "2026-12-29"
  }
 ]
