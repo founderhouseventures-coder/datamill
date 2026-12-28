@@ -38,24 +38,22 @@
    "error": "draft repeats an existing topic"
   },
   "waymark": {
-   "made": 0,
-   "fails": 2,
-   "nextTry": 1798433759783,
-   "lastOk": 1798343569126,
-   "error": "The operation was aborted due to timeout"
-  },
-  "gatherly": {
-   "made": 0,
-   "fails": 1,
-   "nextTry": 1798431750188,
-   "lastOk": 1798343538844,
-   "error": "editor scored 6: Missing critical safety steps (adverse reaction management, post-donation rest, biomedical waste disposal) and includes an unsafe donor contact list without consent/privacy safeguards"
-  },
-  "workundo": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798263119142
+   "lastOk": 1798434197792
+  },
+  "gatherly": {
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798434093806
+  },
+  "workundo": {
+   "made": 1,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798434021612
   },
   "govindwear": {
    "made": 0,
@@ -66,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-28",
- "tokens": 67610,
+ "tokens": 91475,
  "aiPausedUntil": 1798347322066
 }
