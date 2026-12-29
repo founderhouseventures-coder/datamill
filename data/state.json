@@ -19,16 +19,16 @@
    "lastOk": 1798491603458
   },
   "cramwise": {
-   "made": 8,
+   "made": 12,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798498903708
+   "lastOk": 1798502548895
   },
   "campusflow": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798417738398
+   "lastOk": 1798502548890
   },
   "people-trestle": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-29",
- "tokens": 14076,
+ "tokens": 19262,
  "aiPausedUntil": 1798502513767
 }

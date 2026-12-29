@@ -1198,5 +1198,65 @@
   "answer": 2,
   "solution": "The integral of t*e^{-kt} from 0 to ∞ equals 1/k^2. Here k=0.2, so the distance is 4*(1/0.2^2). Evaluating gives the total distance traveled.",
   "added": "2026-12-29"
+ },
+ {
+  "id": "a-particle-starts-from-rest-and-accelerates-uniformly-at-3-m",
+  "chapter": "Physics: Kinematics",
+  "question": "A particle starts from rest and accelerates uniformly at 3 m/s^2 for 4 s. What is its displacement?",
+  "options": [
+   12,
+   18,
+   24,
+   30
+  ],
+  "unit": "m",
+  "answer": 2,
+  "solution": "The displacement under constant acceleration is given by s = 0.5*a*t^2. Substituting a=3 and t=4 yields s = 0.5*3*4^2 = 24 meters.",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a-car-travels-at-25-m-s-for-10-s-and-then-uniformly-decelera",
+  "chapter": "Physics: Kinematics",
+  "question": "A car travels at 25 m/s for 10 s and then uniformly decelerates to rest in 5 s. What total distance does it cover?",
+  "options": [
+   280,
+   300,
+   313,
+   350
+  ],
+  "unit": "m",
+  "answer": 2,
+  "solution": "First segment: distance = speed*time = 25*10 = 250 m. Deceleration a = -v/t = -25/5 = -5 m/s^2. Second segment distance = v_i*t + 0.5*a*t^2 = 25*5 + 0.5*(-5)*5^2 = 62.5 m. Total distance = 250 + 62.5 = 312.5 ≈ 313 m.",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a-projectile-is-launched-from-ground-with-speed-40-m-s-at-30",
+  "chapter": "Physics: Kinematics",
+  "question": "A projectile is launched from ground with speed 40 m/s at 30° above horizontal. Ignoring air resistance, at what time does its vertical displacement equal half of its maximum height on the way down?",
+  "options": [
+   0.599,
+   2.04,
+   3.48,
+   4.12
+  ],
+  "unit": "s",
+  "answer": 2,
+  "solution": "Maximum height H = (v0^2 sin^2θ)/(2g) = 20.408 m, half of it is 10.204 m. Solve -4.9 t^2 + 20 t - 10.204 = 0. The larger root gives t ≈ 3.48 s, the time on the descent when the height is half the maximum.",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a-train-accelerates-uniformly-at-0-8-m-s-2-its-speed-is-12-m",
+  "chapter": "Physics: Kinematics",
+  "question": "A train accelerates uniformly at 0.8 m/s^2. Its speed is 12 m/s when it passes a signal and later reaches 24 m/s. How long does the speed increase take?",
+  "options": [
+   10,
+   12,
+   15,
+   20
+  ],
+  "unit": "s",
+  "answer": 2,
+  "solution": "Time for a change in speed under constant acceleration is Δv/a. Here Δv = 24-12 = 12 m/s and a = 0.8 m/s^2, so t = 12/0.8 = 15 seconds.",
+  "added": "2026-12-29"
  }
 ]
