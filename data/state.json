@@ -32,8 +32,8 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 4,
-   "nextTry": 1798444156653,
+   "fails": 5,
+   "nextTry": 1798527798081,
    "lastOk": 1798339463274,
    "error": "draft repeats an existing topic"
   },
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-29",
- "tokens": 19262,
+ "tokens": 23673,
  "aiPausedUntil": 1798502513767
 }
