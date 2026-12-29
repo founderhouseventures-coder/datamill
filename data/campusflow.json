@@ -952,5 +952,164 @@
    }
   ],
   "added": "2026-12-29"
+ },
+ {
+  "slug": "maths-definite-integrals-class-test-1",
+  "title": "Maths: Definite integrals: class test 1",
+  "description": "Ten checked questions on Maths: Definite integrals, with an answer key.",
+  "chapter": "Maths: Definite integrals",
+  "questions": [
+   {
+    "id": "find-the-value-of-the-definite-integral-of-3x-2-from-x-0-to-",
+    "chapter": "Maths: Definite integrals",
+    "question": "Find the value of the definite integral of 3x^2 from x=0 to x=2.",
+    "options": [
+     6,
+     8,
+     10,
+     12
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "Integrate 3x^2 to get x^3. Evaluate x^3 at the limits 2 and 0. At x=2 the antiderivative gives 8 and at x=0 it gives 0. Subtracting yields 8.",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "evaluate-the-integral-of-1-x-with-respect-to-x-from-x-1-to-x",
+    "chapter": "Maths: Definite integrals",
+    "question": "Evaluate the integral of 1/x with respect to x from x=1 to x=e.",
+    "options": [
+     0.5,
+     1,
+     1.5,
+     2
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "The antiderivative of 1/x is the natural logarithm ln|x|. Compute ln(e)-ln(1). Since ln(e)=1 and ln(1)=0, the result is 1.",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "compute-the-definite-integral-of-sin-2-x-from-x-0-to-x-pi-2",
+    "chapter": "Maths: Definite integrals",
+    "question": "Compute the definite integral of sin^2(x) from x=0 to x=PI/2.",
+    "options": [
+     0.785,
+     1.57,
+     2.36,
+     3.14
+    ],
+    "unit": "",
+    "answer": 0,
+    "solution": "Use the identity sin^2(x)= (1-cos(2x))/2. Integrate term by term from 0 to PI/2. The cosine term vanishes, leaving (1/2)*(PI/2)=PI/4.",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "find-the-exact-value-of-the-integral-of-e-x-from-x-0-to-x-1",
+    "chapter": "Maths: Definite integrals",
+    "question": "Find the exact value of the integral of e^x from x=0 to x=1.",
+    "options": [
+     0.718,
+     1,
+     1.72,
+     2.72
+    ],
+    "unit": "",
+    "answer": 2,
+    "solution": "The antiderivative of e^x is e^x. Evaluate e^x at the limits 1 and 0, giving e^1 - e^0 = e - 1.",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "evaluate-the-integral-of-x-sqrt-4-x-2-from-x-0-to-x-2",
+    "chapter": "Maths: Definite integrals",
+    "question": "Evaluate the integral of x*sqrt(4 - x^2) from x=0 to x=2.",
+    "options": [
+     2,
+     2.33,
+     2.67,
+     3.14
+    ],
+    "unit": "",
+    "answer": 2,
+    "solution": "Substitute x=2 sinθ, which transforms the integral to 8∫_0^{π/2} sinθ cos^2θ dθ. Integrate to obtain 8/3.",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "calculate-the-numerical-value-of-the-integral-of-arctan-x-x-",
+    "chapter": "Maths: Definite integrals",
+    "question": "Calculate the numerical value of the integral of arctan(x)/x from x=0 to x=1.",
+    "options": [
+     0.577,
+     0.785,
+     0.916,
+     1.047
+    ],
+    "unit": "",
+    "answer": 2,
+    "solution": "The integral equals Catalan's constant, approximately 0.915965. This constant arises from the series representation of arctan(x)/x integrated over [0,1].",
+    "added": "2026-12-28"
+   },
+   {
+    "id": "calculate-the-definite-integral-of-the-constant-function-5-w",
+    "chapter": "Maths: Definite integrals",
+    "question": "Calculate the definite integral of the constant function 5 with respect to x from x = 0 to x = 3.",
+    "options": [
+     12,
+     15,
+     18,
+     20
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "The integrand does not depend on x, so the integral equals the constant multiplied by the interval length. The interval length is 3-0 = 3. Multiplying gives 5*3 = 15. Hence the value of the integral is 15.",
+    "added": "2026-12-29"
+   },
+   {
+    "id": "find-the-value-of-the-integral-of-2-x-with-respect-to-x-from",
+    "chapter": "Maths: Definite integrals",
+    "question": "Find the value of the integral of 2*x with respect to x from x = 1 to x = 4.",
+    "options": [
+     12,
+     15,
+     20,
+     24
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "An antiderivative of 2*x is x^2. Evaluate x^2 at the bounds: at x=4 gives 16, at x=1 gives 1. Subtracting yields 16-1 = 15, which is the required integral.",
+    "added": "2026-12-29"
+   },
+   {
+    "id": "find-the-exact-value-of-the-integral-of-x-exp-x-with-respect",
+    "chapter": "Maths: Definite integrals",
+    "question": "Find the exact value of the integral of x*exp(x) with respect to x from x = 0 to x = 1.",
+    "options": [
+     0.8,
+     1,
+     1.2,
+     1.5
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "Use integration by parts: ∫x*e^x dx = (x-1)*e^x + C. Evaluate at 1: (1-1)*e^1 = 0. At 0: (0-1)*e^0 = -1. Subtracting gives 0 - (-1) = 1.",
+    "added": "2026-12-29"
+   },
+   {
+    "id": "compute-the-definite-integral-of-4-x-with-respect-to-x-from-",
+    "chapter": "Maths: Definite integrals",
+    "question": "Compute the definite integral of 4*x with respect to x from x=1 to x=3.",
+    "options": [
+     14,
+     15,
+     16,
+     17
+    ],
+    "unit": "",
+    "answer": 2,
+    "solution": "Integrate 4*x to get 2*x^2. Evaluate at the upper limit 3 gives 2*9=18. Evaluate at the lower limit 1 gives 2*1=2. Subtract: 18-2=16.",
+    "added": "2026-12-29"
+   }
+  ],
+  "added": "2026-12-30"
  }
 ]
