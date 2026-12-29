@@ -32,10 +32,10 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 6,
-   "nextTry": 1798549567079,
+   "fails": 7,
+   "nextTry": 1798573945142,
    "lastOk": 1798339463274,
-   "error": "editor scored 7: Safe and accurate, but too generic; lacks India-specific compliance, safety detail, and actionable specificity for a real store keeper."
+   "error": "draft repeats an existing topic"
   },
   "waymark": {
    "made": 2,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-29",
- "tokens": 82368,
+ "tokens": 86851,
  "aiPausedUntil": 1798502513767
 }
