@@ -51,9 +51,10 @@
   },
   "workundo": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798434021612
+   "fails": 1,
+   "nextTry": 1798525721424,
+   "lastOk": 1798434021612,
+   "error": "draft repeats an existing topic"
   },
   "govindwear": {
    "made": 0,
@@ -64,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2026-12-29",
- "tokens": 43106,
+ "tokens": 50351,
  "aiPausedUntil": 1798502513767
 }
