@@ -44,10 +44,10 @@
    "lastOk": 1798509881050
   },
   "gatherly": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798434093806
+   "lastOk": 1798516616145
   },
   "workundo": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-29",
- "tokens": 37840,
+ "tokens": 43106,
  "aiPausedUntil": 1798502513767
 }

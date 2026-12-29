@@ -667,5 +667,126 @@
    }
   ],
   "added": "2026-12-28"
+ },
+ {
+  "slug": "neighborhood-pet-adoption-drive-planning-template-india",
+  "title": "Neighborhood Pet Adoption Drive Planning Template (India)",
+  "description": "A concise checklist to organise a small pet adoption drive in a local Indian community, covering preparation, day‑of flow, roles, needed items, and post‑event follow‑up.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Confirm partnership with a local animal shelter and obtain a list of adoptable pets.",
+     "Secure a community space such as a park pavilion or community hall for the drive date.",
+     "Obtain any required permissions from local authorities for holding a public event.",
+     "Promote the event through flyers, social media groups, and nearby schools or colleges.",
+     "Arrange volunteer sign‑up sheet and assign tasks for set‑up, registration, and pet care.",
+     "Prepare registration forms for potential adopters, including contact and home‑check details."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "08:00 – 09:00: Volunteers arrive, set up tables, chairs, signage, and pet cages.",
+     "09:00 – 09:30: Welcome desk opens, collect visitor registrations and distribute information sheets.",
+     "09:30 – 12:30: Pet introduction sessions, guided walks, and interaction time with each animal.",
+     "12:30 – 13:00: Break, refresh water for pets, and tidy the area.",
+     "13:00 – 14:30: Adoption interviews, paperwork completion, and final pet handover.",
+     "14:30 – 15:00: Clean‑up, thank volunteers, and close the venue."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator – oversees overall planning, liaises with shelter and authorities.",
+     "Volunteer manager – organizes volunteer shifts and assigns on‑day responsibilities.",
+     "Registration desk lead – handles visitor sign‑in, distributes forms, and answers queries.",
+     "Pet care volunteers – ensure animals have food, water, and a calm environment.",
+     "Adoption officers – conduct adopter interviews and complete paperwork.",
+     "Clean‑up crew – manage waste collection and venue restoration after the drive."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Tables, chairs, and canopy or tents for shade.",
+     "Signage banners, directional arrows, and pet information boards.",
+     "Registration forms, pens, and clipboards.",
+     "Pet cages, leashes, water bowls, and basic grooming tools.",
+     "First‑aid kit for both humans and animals.",
+     "Waste bags, cleaning wipes, and hand sanitizer stations."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Compile a list of adopted pets with new owner contact details for follow‑up.",
+     "Send thank‑you messages to volunteers, partners, and attendees.",
+     "Return any borrowed equipment to owners and settle any pending paperwork.",
+     "Evaluate the event by gathering feedback from volunteers and the shelter.",
+     "Update social media with photos and success stories to maintain community interest.",
+     "Store reusable supplies in a designated location for future events."
+    ]
+   }
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "slug": "local-street-food-festival-planning-template-india",
+  "title": "Local Street Food Festival Planning Template (India)",
+  "description": "A step‑by‑step guide to organize a small street‑food festival in an Indian neighbourhood, covering preparation, event flow, roles, supplies, and post‑event wrap‑up.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Confirm the date, time, and venue with the local community centre and obtain any required permits.",
+     "Invite local food vendors and collect their menu options and equipment needs.",
+     "Arrange for basic utilities such as water supply, waste bins, and portable toilets.",
+     "Promote the event through flyers, social media, and neighbourhood groups.",
+     "Create a layout map indicating vendor stalls, seating areas, and emergency exits."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "08:00 – 09:00: Set up vendor stalls, tables, chairs, and signage.",
+     "09:00 – 09:30: Test electricity connections and lighting.",
+     "09:30 – 10:00: Brief volunteers on crowd management and safety procedures.",
+     "10:00 – 18:00: Event open to public; monitor vendor needs and cleanliness.",
+     "18:00 – 19:00: Close stalls, collect waste, and conduct a final safety check."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator – oversees overall planning and on‑site decision making.",
+     "Vendor liaison – contacts vendors, confirms participation, and addresses their queries.",
+     "Volunteer manager – assigns tasks to volunteers and tracks attendance.",
+     "Safety officer – ensures fire safety, first aid, and crowd control measures.",
+     "Clean‑up team lead – organizes waste collection and venue restoration."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Tables, chairs, and canopy tents for each vendor stall.",
+     "Extension cords, power strips, and surge protectors for electrical equipment.",
+     "Signage boards for directions, vendor names, and emergency exits.",
+     "Waste bins, recycling bags, and cleaning tools such as brooms and dustpans.",
+     "First‑aid kit, fire extinguisher, and hand‑sanitiser stations."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Conduct a brief debrief with volunteers to note successes and improvement points.",
+     "Collect feedback forms from vendors and attendees for future planning.",
+     "Ensure all rented equipment is returned and the venue is left clean.",
+     "Compile a final report summarizing attendance, expenses, and lessons learned.",
+     "Send thank‑you messages to vendors, volunteers, and community partners."
+    ]
+   }
+  ],
+  "added": "2026-12-29"
  }
 ]
