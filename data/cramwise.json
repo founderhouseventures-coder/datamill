@@ -1258,5 +1258,140 @@
   "answer": 2,
   "solution": "Time for a change in speed under constant acceleration is Δv/a. Here Δv = 24-12 = 12 m/s and a = 0.8 m/s^2, so t = 12/0.8 = 15 seconds.",
   "added": "2026-12-29"
+ },
+ {
+  "id": "a-particle-starts-from-rest-and-moves-with-constant-accelera",
+  "chapter": "Physics: Kinematics",
+  "question": "A particle starts from rest and moves with constant acceleration 2.5 m/s^2 for 6 s. Find its displacement.",
+  "options": [
+   40,
+   45,
+   50,
+   55
+  ],
+  "unit": "m",
+  "answer": 1,
+  "solution": "The acceleration is constant, so use s = ut + 0.5 a t^2. Initial speed u is zero. Substitute a = 2.5 m/s^2 and t = 6 s. The calculation gives s = 45 m.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-car-traveling-at-30-m-s-decelerates-uniformly-to-10-m-s-in",
+  "chapter": "Physics: Kinematics",
+  "question": "A car traveling at 30 m/s decelerates uniformly to 10 m/s in 5 s. Find the distance covered during this deceleration.",
+  "options": [
+   90,
+   95,
+   100,
+   110
+  ],
+  "unit": "m",
+  "answer": 2,
+  "solution": "First find the acceleration a = (v‑u)/t = (10‑30)/5 = -4 m/s^2. Then distance s = ut + 0.5 a t^2 with u = 30 m/s and t = 5 s. Substituting gives s = 100 m.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-train-starts-from-rest-and-its-acceleration-varies-with-ti",
+  "chapter": "Physics: Kinematics",
+  "question": "A train starts from rest and its acceleration varies with time as a(t)=0.3 t m/s^2. What is its speed after 10 s?",
+  "options": [
+   13.5,
+   14,
+   15,
+   16
+  ],
+  "unit": "m/s",
+  "answer": 2,
+  "solution": "Speed is the integral of acceleration: v = ∫0^10 0.3 t dt = 0.3 t^2/2 evaluated from 0 to 10 s, giving 15 m/s.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-ball-is-thrown-vertically-upward-from-ground-with-speed-20",
+  "chapter": "Physics: Kinematics",
+  "question": "A ball is thrown vertically upward from ground with speed 20 m/s. Find the maximum height it reaches. (g = 9.8 m/s^2)",
+  "options": [
+   18,
+   20.4,
+   21.5,
+   22
+  ],
+  "unit": "m",
+  "answer": 1,
+  "solution": "At the highest point the vertical speed becomes zero. Using v^2 = u^2 - 2 g h, solve for h = u^2/(2g) = 400/(19.6) ≈ 20.4 m.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-particle-moves-along-the-x-axis-with-velocity-v-t-6-t-1-t-",
+  "chapter": "Physics: Kinematics",
+  "question": "A particle moves along the x‑axis with velocity v(t)=6 t/(1+t^2) m/s. Find the total distance traveled from t=0 to t=3 s.",
+  "options": [
+   6.5,
+   6.91,
+   7,
+   7.2
+  ],
+  "unit": "m",
+  "answer": 1,
+  "solution": "Since v(t) is always positive, distance equals the integral of v from 0 to 3. ∫0^3 6t/(1+t^2) dt = 3 ln(1+t^2) evaluated from 0 to 3, yielding 3 ln(10) ≈ 6.91 m.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-mass-of-500-kg-is-placed-10-m-away-from-a-200-kg-mass-usin",
+  "chapter": "Physics: Gravitation",
+  "question": "A mass of 500 kg is placed 10 m away from a 200 kg mass. Using G=6.674e-11 N·m²/kg², what is the magnitude of the gravitational force between them?",
+  "options": [
+   3.34e-8,
+   6.67e-8,
+   1.33e-7,
+   2e-7
+  ],
+  "unit": "N",
+  "answer": 1,
+  "solution": "The force follows Newton's law of gravitation F=G*m1*m2/r^2. Substitute the given values for G, m1, m2 and r. Compute the product of the masses, divide by the square of the distance, and multiply by G. The result is 6.67e-8 newtons.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "calculate-the-acceleration-due-to-gravity-at-an-altitude-of-",
+  "chapter": "Physics: Gravitation",
+  "question": "Calculate the acceleration due to gravity at an altitude of 400 km above Earth’s surface. Use M=5.97e24 kg, R=6.371e6 m, and G=6.674e-11 N·m²/kg².",
+  "options": [
+   7.5,
+   8.69,
+   9.81,
+   10.2
+  ],
+  "unit": "m/s^2",
+  "answer": 1,
+  "solution": "Gravity at a distance r from Earth’s centre is g=GM/r^2. Add the altitude to the Earth’s radius to get r. Insert the values for G, M and r, then evaluate. The acceleration comes out to about 8.69 m/s².",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "a-satellite-has-perigee-altitude-300-km-and-apogee-altitude-",
+  "chapter": "Physics: Gravitation",
+  "question": "A satellite has perigee altitude 300 km and apogee altitude 1200 km above Earth (R=6.371e6 m). Using GM=3.986e14 m³/s², find its orbital period.",
+  "options": [
+   4500,
+   5980,
+   6800,
+   7200
+  ],
+  "unit": "s",
+  "answer": 1,
+  "solution": "The semi‑major axis a is the average of the perigee and apogee distances from Earth’s centre. Compute a, raise it to the third power and divide by GM. Take the square root and multiply by 2π to obtain the period. The calculation yields approximately 5.98×10³ s.",
+  "added": "2026-12-30"
+ },
+ {
+  "id": "an-80-kg-object-is-on-earth-g-9-81-m-s2-and-on-the-moon-mass",
+  "chapter": "Physics: Gravitation",
+  "question": "An 80 kg object is on Earth (g=9.81 m/s²) and on the Moon (mass=7.35e22 kg, radius=1.74e6 m, G=6.674e-11). What is the difference in its weight between the two bodies?",
+  "options": [
+   500,
+   600,
+   655,
+   720
+  ],
+  "unit": "N",
+  "answer": 2,
+  "solution": "Weight equals mass times local gravitational acceleration. Compute Earth weight using 9.81 m/s². For the Moon, first find its surface gravity g=GM/R², then multiply by the mass. Subtract Moon weight from Earth weight to get the difference, about 655 N.",
+  "added": "2026-12-30"
  }
 ]
