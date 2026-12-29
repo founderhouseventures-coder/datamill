@@ -755,5 +755,135 @@
    }
   ],
   "added": "2026-12-28"
+ },
+ {
+  "slug": "six-month-roadmap-to-build-a-home-photography-studio",
+  "title": "Six-Month Roadmap to Build a Home Photography Studio",
+  "description": "Step-by-step plan to set up a functional home photography studio, covering space preparation, equipment acquisition, lighting setup, workflow optimization, and a final launch checkpoint.",
+  "sections": [
+   {
+    "heading": "Phase 1: Space Planning (Weeks 1-2)",
+    "items": [
+     "Week 1: Measure the room dimensions, note ceiling height, power outlet locations, and natural light sources.",
+     "Week 2: Sketch at least two layout options showing shooting area, backdrop placement, and storage space.",
+     "Week 2: Remove unnecessary furniture and clear the designated zone to create a dedicated work area.",
+     "Checkpoint: Finalize the floor plan and list any minor modifications needed before equipment arrives."
+    ]
+   },
+   {
+    "heading": "Phase 2: Equipment Research & Purchase (Weeks 3-6)",
+    "items": [
+     "Week 3: List essential gear – camera body, versatile lens, tripod, continuous lights, backdrop, and accessories.",
+     "Week 4: Compare specifications and read user feedback for each item to narrow down choices.",
+     "Week 4: Set a spending limit for each category while keeping overall budget in mind.",
+     "Week 5: Purchase the camera body and chosen lens from a trusted retailer.",
+     "Week 6: Order the lighting kit, softbox, and backdrop stand.",
+     "Checkpoint: All core equipment is delivered, unboxed, and ready for assembly."
+    ]
+   },
+   {
+    "heading": "Phase 3: Lighting & Background Setup (Weeks 7-10)",
+    "items": [
+     "Week 7: Assemble the backdrop stand and hang a neutral-colored backdrop securely.",
+     "Week 8: Mount the main continuous light, position it at a 45-degree angle to the shooting area, and attach a softbox.",
+     "Week 8: Add a reflector or fill light opposite the main source to reduce shadows.",
+     "Week 9: Adjust light intensity and distance to achieve even illumination across the backdrop.",
+     "Week 10: Use a gray card to calibrate white balance on the camera for consistent color.",
+     "Checkpoint: Consistent, well‑balanced lighting is confirmed through a series of test shots."
+    ]
+   },
+   {
+    "heading": "Phase 4: Workflow & Post-Processing (Weeks 11-14)",
+    "items": [
+     "Week 11: Create a folder hierarchy on the computer and define a clear file‑naming convention for raw files.",
+     "Week 12: Install editing software, import preset curves, and configure default export settings.",
+     "Week 12: Set up an automated backup schedule to copy raw files to an external drive nightly.",
+     "Week 13: Write a step‑by‑step editing checklist covering exposure, color correction, and sharpening.",
+     "Week 14: Process a batch of five test images from import to final export using the checklist.",
+     "Checkpoint: The complete workflow runs smoothly on at least five images without errors."
+    ]
+   },
+   {
+    "heading": "Phase 5: Test Shoots & Launch (Weeks 15-24)",
+    "items": [
+     "Week 15: Invite a friend for a portrait session to evaluate lighting, backdrop, and camera settings.",
+     "Week 16: Adjust backdrop height and light distance based on the portrait results.",
+     "Week 17: Conduct a product shoot of small items to test detail capture and depth of field.",
+     "Week 18: Review all test images, refine editing presets, and note any equipment tweaks needed.",
+     "Week 19: Build a simple online portfolio page showcasing the best images.",
+     "Week 24: Announce the studio’s availability on social platforms and share the portfolio link.",
+     "Checkpoint: Receive the first external inquiry or client booking confirming studio readiness."
+    ]
+   }
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "slug": "six-month-roadmap-to-land-a-remote-front-end-developer-position",
+  "title": "Six-Month Roadmap to Land a Remote Front-End Developer Position",
+  "description": "A step‑by‑step plan to build skills, create a remote‑ready portfolio, and secure a full‑time remote front‑end developer job in six months.",
+  "sections": [
+   {
+    "heading": "Phase 1: Foundations (Weeks 1‑4)",
+    "items": [
+     "Week 1: Review HTML5 semantics and build a static page that includes a header, navigation, main content, and footer.",
+     "Week 2: Practice CSS Flexbox layout by recreating a responsive three‑column design and test it on multiple screen sizes.",
+     "Week 3: Learn modern JavaScript fundamentals such as arrow functions, promises, and modules, then solve ten coding exercises.",
+     "Week 4: Set up a public code hosting repository, commit daily work, and write a brief README describing the project.",
+     "Checkpoint: Ensure you can deploy the static site to a free static‑site host and share the URL for feedback."
+    ]
+   },
+   {
+    "heading": "Phase 2: Skill Deepening (Weeks 5‑8)",
+    "items": [
+     "Week 5: Learn CSS Grid by building a portfolio layout with header, gallery, and contact sections.",
+     "Week 6: Implement a small JavaScript project that fetches data from a public API and displays it in a dynamic list.",
+     "Week 7: Study responsive design principles and refactor earlier pages to work on mobile, tablet, and desktop breakpoints.",
+     "Week 8: Add basic accessibility features such as semantic landmarks, alt text, and focus order, then run an accessibility audit tool.",
+     "Checkpoint: Have a fully responsive, accessible mini‑project deployed and reviewed by a peer."
+    ]
+   },
+   {
+    "heading": "Phase 3: Portfolio & Personal Brand (Weeks 9‑12)",
+    "items": [
+     "Week 9: Select three best projects, polish their code, and write concise case‑study descriptions for each.",
+     "Week 10: Create a simple portfolio site using a static site generator, include project cards, an about page, and contact form.",
+     "Week 11: Write a professional summary and update the online resume, focusing on remote work skills and collaboration tools.",
+     "Week 12: Publish the portfolio site, share the URL on a professional network, and request feedback from two experienced developers.",
+     "Checkpoint: Receive at least two actionable critiques and incorporate the suggestions."
+    ]
+   },
+   {
+    "heading": "Phase 4: Job Search Strategies (Weeks 13‑16)",
+    "items": [
+     "Week 13: Research remote‑friendly companies, compile a list of 20 target employers, and note their hiring timelines.",
+     "Week 14: Tailor cover letters for each target, emphasizing experience with asynchronous communication and self‑management.",
+     "Week 15: Apply to at least five positions per week, tracking application status in a spreadsheet.",
+     "Week 16: Engage in online developer communities, answer questions, and post about your recent projects to increase visibility.",
+     "Checkpoint: Secure at least two interview invitations from the applied positions."
+    ]
+   },
+   {
+    "heading": "Phase 5: Interviews & Offers (Weeks 17‑20)",
+    "items": [
+     "Week 17: Prepare for technical interviews by reviewing common front‑end algorithms and practicing whiteboard coding on a virtual board.",
+     "Week 18: Conduct mock interviews with a peer, focusing on explaining thought process and handling behavioral questions about remote work.",
+     "Week 19: Attend scheduled interviews, take notes on each experience, and send thank‑you messages within 24 hours.",
+     "Week 20: Evaluate any offers, compare role responsibilities, and negotiate start date and remote equipment support.",
+     "Checkpoint: Accept a role that matches your skill set and remote work preferences."
+    ]
+   },
+   {
+    "heading": "Phase 6: Onboarding Prep (Weeks 21‑24)",
+    "items": [
+     "Week 21: Set up a dedicated home office with ergonomic furniture, dual monitors, and a reliable internet connection.",
+     "Week 22: Familiarize yourself with the company’s version‑control workflow, issue tracker, and communication channels.",
+     "Week 23: Complete any onboarding tutorials, code style guides, and security trainings provided by the employer.",
+     "Week 24: Deliver a small contribution to the codebase, such as fixing a minor bug, to demonstrate readiness.",
+     "Checkpoint: Complete the first sprint successfully and receive positive feedback from the team."
+    ]
+   }
+  ],
+  "added": "2026-12-29"
  }
 ]
