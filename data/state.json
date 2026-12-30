@@ -1,49 +1,49 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 30,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798573662193
   },
   "framescout": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798573672470
   },
   "kisansetu": {
-   "made": 4,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798577321637
   },
   "cramwise": {
-   "made": 12,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798584921411
   },
   "campusflow": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798588668203
   },
   "people-trestle": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798598478943
   },
   "waymark": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798598517886
   },
   "gatherly": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798606001294
@@ -62,7 +62,7 @@
   }
  },
  "budget": 90000,
- "day": "2026-12-30",
- "tokens": 92879,
+ "day": "2026-12-31",
+ "tokens": 0,
  "aiPausedUntil": 1798609629573
 }
