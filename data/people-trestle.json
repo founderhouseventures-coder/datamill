@@ -587,5 +587,68 @@
    }
   ],
   "added": "2026-12-27"
+ },
+ {
+  "slug": "onboarding-checklist-for-data-entry-operator-small-indian-company",
+  "title": "Onboarding Checklist for Data Entry Operator – Small Indian Company",
+  "description": "Helps a new data entry operator settle in, learn systems, and start accurate daily work.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Confirm the joining date and reporting time with the hiring manager.",
+     "Prepare a workstation with a functioning computer and chair.",
+     "Create a list of daily data entry tasks and templates for the new hire.",
+     "Share the office location and nearest landmark with the new employee.",
+     "Ask the team to welcome the new member on their first day.",
+     "Set up a basic email account for work communication."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Give a short office tour including the desk, washroom, and pantry.",
+     "Introduce the new hire to the immediate team and supervisor.",
+     "Explain the daily attendance process and break timings.",
+     "Show where to save completed files and where to find source documents.",
+     "Review the data entry format and accuracy expectations for the role.",
+     "Issue an identity card if the company provides one."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Train the new hire on the company's data entry software and shortcuts.",
+     "Assign a small batch of records to enter under supervision.",
+     "Check the entered data for errors and provide same-day feedback.",
+     "Explain how to raise a query when a source document is unclear.",
+     "Review the end-of-day report submission process with the supervisor.",
+     "Allow the new hire to shadow a senior operator for two hours daily."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Increase the daily data entry volume to match the team average.",
+     "Conduct a weekly accuracy review and discuss improvement areas.",
+     "Teach how to back up completed work on the shared drive.",
+     "Explain the process for requesting leave or informing about absence.",
+     "Invite the new hire to suggest any format that speeds up data entry.",
+     "Schedule a one-on-one meeting to review performance and clarify doubts."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide login credentials for the data entry system and email.",
+     "Grant read-only access to the folder containing source documents.",
+     "Give edit access to the folder where completed entries are stored.",
+     "Install any required typing or data validation software on the workstation.",
+     "Share the contact number of the IT support person for system issues.",
+     "Ensure the workstation has a working keyboard, mouse, and monitor."
+    ]
+   }
+  ],
+  "added": "2026-12-30"
  }
 ]

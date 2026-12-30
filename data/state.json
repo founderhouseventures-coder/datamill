@@ -31,10 +31,10 @@
    "lastOk": 1798588668203
   },
   "people-trestle": {
-   "made": 0,
-   "fails": 7,
-   "nextTry": 1798573945142,
-   "lastOk": 1798339463274,
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798592732733,
+   "lastOk": 1798590873620,
    "error": "draft repeats an existing topic"
   },
   "waymark": {
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-30",
- "tokens": 27704,
+ "tokens": 41067,
  "aiPausedUntil": 1798502513767
 }
