@@ -1438,5 +1438,65 @@
   "answer": 2,
   "solution": "The acceleration at height h is g' = G M / (R + h)^2. Adding the altitude to Earth's radius gives the distance from the centre. Substituting the constants produces the required value.",
   "added": "2026-12-30"
+ },
+ {
+  "id": "two-point-masses-of-50-kg-each-are-kept-2-m-apart-using-g-6-",
+  "chapter": "Physics: Gravitation",
+  "question": "Two point masses of 50 kg each are kept 2 m apart. Using G=6.674e-11 N·m²/kg², what is the magnitude of the gravitational force between them?",
+  "options": [
+   2.34e-8,
+   4.17e-8,
+   6.28e-8,
+   1e-7
+  ],
+  "unit": "N",
+  "answer": 1,
+  "solution": "Compute the product of the masses (50*50=2500). Divide the separation squared (2²=4). Multiply by G: 6.674e-11*2500/4 gives 4.171e-8 N, which rounds to 4.17e-8 N.",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "at-a-distance-equal-to-twice-earth-s-radius-r-6-371e6-m-from",
+  "chapter": "Physics: Gravitation",
+  "question": "At a distance equal to twice Earth’s radius (R=6.371e6 m) from Earth’s centre, what is the gravitational acceleration? Use the surface value g0=9.81 m/s².",
+  "options": [
+   1.23,
+   2.45,
+   4.91,
+   9.81
+  ],
+  "unit": "m/s^2",
+  "answer": 1,
+  "solution": "Gravitational acceleration varies as 1/r². At 2R the factor is (1/2)²=1/4, so a= g0/4 = 9.81/4 = 2.4525 m/s², rounded to 2.45 m/s².",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "a-satellite-moves-in-a-circular-orbit-just-above-earth-s-sur",
+  "chapter": "Physics: Gravitation",
+  "question": "A satellite moves in a circular orbit just above Earth’s surface (R=6.371e6 m). Using G=6.674e-11 N·m²/kg² and Earth mass M=5.972e24 kg, what is its orbital period?",
+  "options": [
+   4200,
+   5060,
+   7600,
+   9100
+  ],
+  "unit": "s",
+  "answer": 1,
+  "solution": "The period is T=2π√(R³/GM). Insert R, G and M, evaluate the ratio R³/GM≈6.48e5, take the square root (~805 s) and multiply by 2π to obtain ≈5.06×10³ s.",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "two-masses-200-kg-and-500-kg-are-separated-by-8-m-what-is-th",
+  "chapter": "Physics: Gravitation",
+  "question": "Two masses, 200 kg and 500 kg, are separated by 8 m. What is the gravitational potential energy of the system? Use G=6.674e-11 N·m²/kg².",
+  "options": [
+   -0.0000025,
+   -0.00000167,
+   -8.34e-7,
+   -4.17e-7
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "U = -G·m₁·m₂/r. Multiply the masses (200·500=1.0e5), divide by r (8 m) to get 1.25e4, then multiply by G: -6.674e-11·1.25e4 = -8.3425e-7 J, rounded to -8.34e-7 J.",
+  "added": "2026-12-31"
  }
 ]
