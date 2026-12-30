@@ -1498,5 +1498,50 @@
   "answer": 2,
   "solution": "U = -G·m₁·m₂/r. Multiply the masses (200·500=1.0e5), divide by r (8 m) to get 1.25e4, then multiply by G: -6.674e-11·1.25e4 = -8.3425e-7 J, rounded to -8.34e-7 J.",
   "added": "2026-12-31"
+ },
+ {
+  "id": "a-convex-lens-of-focal-length-20-cm-forms-an-image-of-a-cand",
+  "chapter": "Physics: Ray optics",
+  "question": "A convex lens of focal length 20 cm forms an image of a candle placed 30 cm from the lens. Find the image distance from the lens (real image side).",
+  "options": [
+   45,
+   60,
+   75,
+   90
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "Use the thin‑lens formula 1/f = 1/v + 1/u with u = 30 cm and f = 20 cm. Rearrange to 1/v = 1/f - 1/u. Substituting the numbers gives 1/v = 1/20 - 1/30 = 1/60, so v = 60 cm on the image side.",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "two-thin-lenses-are-in-contact-a-convex-lens-f1-12-cm-and-a-",
+  "chapter": "Physics: Ray optics",
+  "question": "Two thin lenses are in contact: a convex lens f1 = +12 cm and a concave lens f2 = -18 cm. An object is placed 30 cm to the left of the combination. Find the image distance from the lens system (positive if on the image side).",
+  "options": [
+   -240,
+   -210,
+   -180,
+   -150
+  ],
+  "unit": "cm",
+  "answer": 2,
+  "solution": "First find the equivalent focal length: 1/f_eq = 1/12 + 1/(-18) = 1/36, so f_eq = 36 cm. Use the lens formula with u = 30 cm: 1/v = 1/f_eq - 1/u = 1/36 - 1/30 = -1/180, giving v = -180 cm. The negative sign indicates a virtual image on the object side.",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "a-magnifying-glass-has-a-power-of-5-dioptres-in-air-what-is-",
+  "chapter": "Physics: Ray optics",
+  "question": "A magnifying glass has a power of +5 dioptres in air. What is its focal length in centimetres?",
+  "options": [
+   10,
+   20,
+   30,
+   40
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "The focal length in metres is the reciprocal of the power: f = 1/5 = 0.20 m. Converting metres to centimetres (multiply by 100) gives f = 20 cm.",
+  "added": "2026-12-31"
  }
 ]
