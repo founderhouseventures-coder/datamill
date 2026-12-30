@@ -31,17 +31,16 @@
    "lastOk": 1798588668203
   },
   "people-trestle": {
-   "made": 1,
-   "fails": 2,
-   "nextTry": 1798598260685,
-   "lastOk": 1798590873620,
-   "error": "The operation was aborted due to timeout"
-  },
-  "waymark": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798509881050
+   "lastOk": 1798598478943
+  },
+  "waymark": {
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798598517886
   },
   "gatherly": {
    "made": 0,
@@ -64,6 +63,6 @@
  },
  "budget": 90000,
  "day": "2026-12-30",
- "tokens": 47222,
+ "tokens": 67728,
  "aiPausedUntil": 1798502513767
 }

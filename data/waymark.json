@@ -885,5 +885,126 @@
    }
   ],
   "added": "2026-12-29"
+ },
+ {
+  "slug": "10-week-roadmap-to-build-a-small-vegetable-garden",
+  "title": "10-Week Roadmap to Build a Small Vegetable Garden",
+  "description": "Plan, prepare, plant, and care for a small home vegetable garden over ten weeks.",
+  "sections": [
+   {
+    "heading": "Week 1-2: Planning and Site Selection",
+    "items": [
+     "Walk your yard at different times of day to find a spot with at least six hours of direct light.",
+     "Measure the space and sketch a simple layout with paths between planting beds.",
+     "List vegetables your household eats often and that grow well in your local season.",
+     "Check if the chosen spot has easy access to a water source.",
+     "Decide whether to use raised beds, containers, or in-ground rows based on your soil and space."
+    ]
+   },
+   {
+    "heading": "Week 3-4: Soil Preparation and Tool Gathering",
+    "items": [
+     "Remove grass, weeds, and large rocks from the planting area by hand or with a spade.",
+     "Loosen the soil to a depth of about eight inches using a garden fork.",
+     "Mix in compost or aged organic matter to improve soil texture and nutrients.",
+     "Gather a trowel, hand fork, watering can, and gloves in one place.",
+     "Test soil drainage by digging a small hole, filling it with water, and watching how fast it disappears."
+    ]
+   },
+   {
+    "heading": "Week 5-6: Choosing and Planting Seeds",
+    "items": [
+     "Select seed varieties suited to your climate and the current planting window.",
+     "Sow fast-growing crops like radishes or lettuce directly into prepared beds.",
+     "Start slower crops like tomatoes or peppers in small containers indoors if needed.",
+     "Plant seeds at the depth listed on the packet and cover gently with soil.",
+     "Label each row or container with the crop name and planting date."
+    ]
+   },
+   {
+    "heading": "Week 7-8: Early Care and Watering Routine",
+    "items": [
+     "Water newly planted seeds lightly every day until seedlings appear.",
+     "Thin out crowded seedlings so each plant has space shown on the seed packet.",
+     "Pull weeds as soon as they appear to reduce competition for water and nutrients.",
+     "Check the underside of leaves for insects and remove any you find by hand.",
+     "Set up a simple support stake for tall plants like beans or tomatoes."
+    ]
+   },
+   {
+    "heading": "Week 9-10: Maintenance and First Harvest Check",
+    "items": [
+     "Water in the early morning to reduce evaporation and leaf wetness.",
+     "Add a thin layer of straw or dried leaves around plants to hold moisture.",
+     "Harvest outer leaves of lettuce or radishes when they reach a usable size.",
+     "Remove any yellowing or diseased leaves to keep plants healthy.",
+     "Note which crops grew well and which struggled for next season's plan."
+    ]
+   }
+  ],
+  "added": "2026-12-30"
+ },
+ {
+  "slug": "twelve-week-roadmap-to-prepare-for-a-community-theater-audition",
+  "title": "Twelve-Week Roadmap to Prepare for a Community Theater Audition",
+  "description": "A step-by-step plan to select monologues, rehearse, and feel ready for a local theater audition.",
+  "sections": [
+   {
+    "heading": "Weeks 1-2: Choose and Read Plays",
+    "items": [
+     "Read three local theater scripts to understand the style and roles available.",
+     "Pick one play that fits your age range and interests.",
+     "Choose one monologue from that play to work on.",
+     "Print or copy the monologue and mark pauses and emphasis.",
+     "Research the theater's audition requirements and sign-up process.",
+     "Set a regular rehearsal time on your calendar."
+    ]
+   },
+   {
+    "heading": "Weeks 3-4: Learn the Monologue",
+    "items": [
+     "Read the monologue out loud every day to memorize the words.",
+     "Break the monologue into small sections and learn one section at a time.",
+     "Record yourself speaking the monologue and listen to the playback.",
+     "Practice in front of a mirror to watch your facial expressions.",
+     "Ask a friend to listen and give honest feedback.",
+     "Time your performance to make sure it fits the limit."
+    ]
+   },
+   {
+    "heading": "Weeks 5-6: Add Movement and Voice",
+    "items": [
+     "Decide where to stand and how to move during each part of the monologue.",
+     "Practice speaking clearly and projecting your voice without shouting.",
+     "Use hand gestures that match the meaning of the lines.",
+     "Rehearse in different rooms to get used to new spaces.",
+     "Work on breathing calmly before you start speaking.",
+     "Run the full monologue three times in a row without stopping."
+    ]
+   },
+   {
+    "heading": "Weeks 7-9: Mock Auditions and Refinement",
+    "items": [
+     "Perform the monologue for two different people and note their comments.",
+     "Simulate a full audition by entering the room, introducing yourself, and performing.",
+     "Adjust your pacing based on how the mock audience reacts.",
+     "Choose comfortable clothes that fit the character but allow movement.",
+     "Prepare a short introduction about yourself and why you want the role.",
+     "Rehearse the introduction and monologue together until smooth."
+    ]
+   },
+   {
+    "heading": "Weeks 10-12: Final Prep and Audition Day",
+    "items": [
+     "Do a full dress rehearsal in your audition clothes one week before the event.",
+     "Get a full night of sleep the night before the audition.",
+     "Arrive at the venue early to find the room and warm up your voice.",
+     "Bring a printed copy of your monologue and a water bottle.",
+     "Take a few deep breaths before you introduce yourself.",
+     "After the audition, write down what went well and what to improve next time."
+    ]
+   }
+  ],
+  "added": "2026-12-30"
  }
 ]

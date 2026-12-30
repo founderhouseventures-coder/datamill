@@ -650,5 +650,65 @@
    }
   ],
   "added": "2026-12-30"
+ },
+ {
+  "slug": "onboarding-checklist-for-store-keeper-small-indian-company",
+  "title": "Onboarding Checklist for Store Keeper – Small Indian Company",
+  "description": "Steps to help a new store keeper settle in, learn stock processes, and start work smoothly.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Confirm the joining date and reporting time with the store in-charge.",
+     "Prepare a clean uniform and an ID card for the new employee.",
+     "Set up a locker or shelf space for personal belongings.",
+     "Print a list of regular suppliers and their contact numbers.",
+     "Arrange a basic safety briefing slot with the supervisor."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Welcome the new store keeper and introduce them to the team.",
+     "Show the store layout, entry and exit points, and emergency exits.",
+     "Explain the daily opening and closing routine for the store.",
+     "Issue keys, access cards, and any required safety gear.",
+     "Assign a buddy to guide them through the first shift."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Teach how to receive incoming stock and check it against the delivery challan.",
+     "Show how to label items and place them in the correct bins or racks.",
+     "Explain the process for recording daily stock movement in the register.",
+     "Train on how to handle damaged or expired goods.",
+     "Review attendance rules and leave application steps.",
+     "Practice issuing materials to other departments with proper sign-off."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Conduct a stock count together and compare it with the records.",
+     "Review monthly indents and help place orders for low-stock items.",
+     "Observe the store keeper during peak hours and give feedback.",
+     "Check that all pending vendor invoices are filed correctly.",
+     "Discuss any difficulties faced and agree on improvements.",
+     "Confirm understanding of waste disposal and store cleanliness standards."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide access to the store room and the stock register.",
+     "Share login details for the inventory computer, if used.",
+     "Issue a weighing scale, calculator, and marker pens for daily use.",
+     "Give a printed list of item codes and storage locations.",
+     "Show where to find packing material and dispatch labels."
+    ]
+   }
+  ],
+  "added": "2026-12-30"
  }
 ]
