@@ -32,10 +32,10 @@
   },
   "people-trestle": {
    "made": 1,
-   "fails": 1,
-   "nextTry": 1798592732733,
+   "fails": 2,
+   "nextTry": 1798598260685,
    "lastOk": 1798590873620,
-   "error": "draft repeats an existing topic"
+   "error": "The operation was aborted due to timeout"
   },
   "waymark": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2026-12-30",
- "tokens": 41067,
+ "tokens": 47222,
  "aiPausedUntil": 1798502513767
 }
