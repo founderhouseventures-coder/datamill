@@ -788,5 +788,63 @@
    }
   ],
   "added": "2026-12-29"
+ },
+ {
+  "slug": "class-6-8-school-science-fair-planning-template-india",
+  "title": "Class 6-8 School Science Fair Planning Template (India)",
+  "description": "A concise template to organize a one‑day science fair for middle‑school students, covering preparation, schedule, volunteers, materials, and post‑event wrap‑up.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Confirm the date and venue with the school administration and book the auditorium.",
+     "Send invitation letters to participating classes and external judges at least two weeks in advance.",
+     "Create a list of experiment stations and assign a class to each station.",
+     "Arrange for a safety briefing and ensure all experiments comply with basic safety guidelines.",
+     "Prepare a budget sheet for materials and request necessary funds from the school."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "09:00 – 09:30: Arrival of participants, registration desk opens and name tags are handed out.",
+     "09:30 – 09:45: Opening remarks by the principal and explanation of the fair rules.",
+     "09:45 – 12:00: Students visit experiment stations, conduct demonstrations, and record observations.",
+     "12:00 – 12:30: Lunch break with refreshments served in the cafeteria.",
+     "12:30 – 13:30: Judges evaluate projects and fill scoring sheets.",
+     "13:30 – 14:00: Award ceremony, announcement of winners, and closing thanks."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator – oversees overall planning and day‑of execution.",
+     "Safety officer – checks each experiment for hazards and monitors compliance.",
+     "Volunteer teachers – guide students at each station and answer questions.",
+     "Judges – assess projects based on predefined criteria and record scores.",
+     "Registration desk staff – manage participant check‑in and distribute materials."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Tables and chairs arranged for each experiment station.",
+     "First‑aid kit and fire extinguisher placed near the venue entrance.",
+     "Printed schedule, rule sheet, and scoring forms for judges.",
+     "Basic lab equipment such as beakers, test tubes, and measuring tools.",
+     "Refreshments including water, juice, and light snacks for participants."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Collect all scoring sheets and tabulate results within 24 hours.",
+     "Send thank‑you emails to judges, volunteers, and participating teachers.",
+     "Take photographs of the event and upload them to the school’s online gallery.",
+     "Conduct a brief debrief with the organizing team to note improvements for next year."
+    ]
+   }
+  ],
+  "added": "2026-12-30"
  }
 ]

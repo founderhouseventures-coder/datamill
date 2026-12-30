@@ -43,11 +43,10 @@
    "lastOk": 1798598517886
   },
   "gatherly": {
-   "made": 0,
-   "fails": 1,
-   "nextTry": 1798604110415,
-   "lastOk": 1798516616145,
-   "error": "editor scored 7: Generic event checklist with only superficial India localization; lacks permissions, weather contingency, budget, and book-tracking specifics needed for real use."
+   "made": 1,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798606001294
   },
   "workundo": {
    "made": 0,
@@ -64,6 +63,6 @@
  },
  "budget": 90000,
  "day": "2026-12-30",
- "tokens": 84222,
- "aiPausedUntil": 1798502513767
+ "tokens": 92879,
+ "aiPausedUntil": 1798609629573
 }
