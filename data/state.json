@@ -25,10 +25,10 @@
    "lastOk": 1798670458403
   },
   "campusflow": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798588668203
+   "lastOk": 1798674105468
   },
   "people-trestle": {
    "made": 0,
@@ -64,5 +64,5 @@
  "budget": 90000,
  "day": "2026-12-31",
  "tokens": 16104,
- "aiPausedUntil": 1798674070259
+ "aiPausedUntil": 1798677705473
 }
