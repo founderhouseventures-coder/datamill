@@ -26,10 +26,10 @@
    "error": "The operation was aborted due to timeout"
   },
   "campusflow": {
-   "made": 0,
+   "made": 1,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798674105468
+   "lastOk": 1798761117543
   },
   "people-trestle": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2027-01-01",
- "tokens": 0,
- "aiPausedUntil": 1798760009138
+ "tokens": 3410,
+ "aiPausedUntil": 1798764707686
 }
