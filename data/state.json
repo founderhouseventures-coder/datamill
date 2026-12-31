@@ -20,8 +20,8 @@
   },
   "cramwise": {
    "made": 7,
-   "fails": 1,
-   "nextTry": 1798679719560,
+   "fails": 2,
+   "nextTry": 1798685436418,
    "lastOk": 1798670458403,
    "error": "The operation was aborted due to timeout"
   },
