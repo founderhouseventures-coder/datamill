@@ -20,8 +20,8 @@
   },
   "cramwise": {
    "made": 7,
-   "fails": 2,
-   "nextTry": 1798685436418,
+   "fails": 3,
+   "nextTry": 1798693347154,
    "lastOk": 1798670458403,
    "error": "The operation was aborted due to timeout"
   },
@@ -38,10 +38,11 @@
    "lastOk": 1798678000812
   },
   "waymark": {
-   "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798598517886
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798688067188,
+   "lastOk": 1798685940169,
+   "error": "editor scored 6: Safe and generally accurate, but too generic: no specific DPI, file formats, naming template, or software, so a real reader cannot execute it without extra research."
   },
   "gatherly": {
    "made": 0,
@@ -64,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2026-12-31",
- "tokens": 39742,
+ "tokens": 65876,
  "aiPausedUntil": 1798677705473
 }

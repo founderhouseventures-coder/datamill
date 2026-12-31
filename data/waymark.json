@@ -1006,5 +1006,62 @@
    }
   ],
   "added": "2026-12-30"
+ },
+ {
+  "slug": "twelve-week-roadmap-to-learn-basic-woodworking-and-build-a-small-bookshelf",
+  "title": "Twelve-Week Roadmap to Learn Basic Woodworking and Build a Small Bookshelf",
+  "description": "A step-by-step plan to go from first tool use to a finished handmade bookshelf in twelve weeks.",
+  "sections": [
+   {
+    "heading": "Weeks 1-2: Safety and Tool Basics",
+    "items": [
+     "Read the safety manual for each tool and wear eye and ear protection every time you work.",
+     "Set up a clean, well-lit workspace with enough room to move around a workbench safely.",
+     "Learn how to check that a drill battery is charged and how to change drill bits correctly.",
+     "Practice using a tape measure to mark straight lines on scrap wood with a pencil.",
+     "Checkpoint: demonstrate safe handling of each tool and produce several accurately marked boards."
+    ]
+   },
+   {
+    "heading": "Weeks 3-4: Measuring, Marking, and Cutting Practice",
+    "items": [
+     "Use a combination square to draw perfectly perpendicular lines across a board.",
+     "Practice cutting along a marked line with a hand saw while keeping the blade steady.",
+     "Cut several identical rectangles from scrap wood and check that their lengths match.",
+     "Learn how to clamp a board to a workbench so it does not shift while you cut.",
+     "Checkpoint: cut three boards to the same length with no visible gaps when stacked."
+    ]
+   },
+   {
+    "heading": "Weeks 5-7: Joinery Techniques and Small Practice Project",
+    "items": [
+     "Drill pilot holes in two boards and drive screws to make a simple butt joint.",
+     "Apply wood glue to a joint, clamp it tightly, and wipe away excess glue before it dries.",
+     "Build a small picture frame using mitered corners and reinforce it with corner brackets.",
+     "Test the strength of each joint by gently pushing on it after the glue has dried.",
+     "Checkpoint: complete a square picture frame with tight joints and filled screw holes."
+    ]
+   },
+   {
+    "heading": "Weeks 8-10: Design and Material Prep for Bookshelf",
+    "items": [
+     "Sketch a bookshelf design with overall height, width, shelf count, and shelf spacing.",
+     "Choose lumber at a supplier based on the dimensions in your sketch and inspect each board for straightness.",
+     "Cut all side panels, shelves, and back pieces to length using your saw and a straight guide.",
+     "Checkpoint: lay out all cut pieces and confirm they match your design dimensions."
+    ]
+   },
+   {
+    "heading": "Weeks 11-12: Assembly, Finishing, and Final Review",
+    "items": [
+     "Assemble the bookshelf frame by attaching the shelves to the side panels with glue and screws.",
+     "Attach the back panel to keep the structure square and stable.",
+     "Sand the entire bookshelf, starting with coarse paper and finishing with fine paper.",
+     "Apply a wood finish of your choice and let it cure fully before placing anything on the shelves.",
+     "Checkpoint: place the bookshelf in its spot, load it with books, and confirm it stands level and sturdy."
+    ]
+   }
+  ],
+  "added": "2026-12-31"
  }
 ]
