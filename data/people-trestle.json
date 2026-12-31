@@ -710,5 +710,133 @@
    }
   ],
   "added": "2026-12-30"
+ },
+ {
+  "slug": "onboarding-checklist-for-field-service-technician-small-indian-company",
+  "title": "Onboarding Checklist for Field Service Technician - Small Indian Company",
+  "description": "A practical onboarding plan for a new field service technician joining a small Indian company, covering setup, first days, and tools.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Confirm the joining date, reporting time, and branch office address with the hiring manager.",
+     "Ask for the list of documents to carry, such as identity proof, educational certificates, and experience letters.",
+     "Check that the company uniform, identity card, and basic tool kit are ready for collection on the first day.",
+     "Save the phone numbers of the supervisor and the dispatch coordinator in your mobile phone.",
+     "Review the list of service areas assigned to the branch so you know the travel routes.",
+     "Confirm whether you need to bring your own two-wheeler or if one will be provided by the company."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Report to the branch office at the agreed time and meet the branch manager and supervisor.",
+     "Complete the joining formalities and collect your identity card, uniform, and safety shoes.",
+     "Receive a short tour of the workshop, spare parts store, and the vehicle parking area.",
+     "Learn how to fill out the daily service report and job completion sheet.",
+     "Shadow a senior technician on one customer visit to observe the standard greeting and checklist.",
+     "Understand the escalation process if a customer is not available or the issue cannot be fixed on site."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Visit at least three customer sites with a senior technician and assist with basic checks and part replacement.",
+     "Learn to use the diagnostic tools and testing equipment available in the company vehicle.",
+     "Practice filling out service reports independently and submit them to the supervisor at the end of each day.",
+     "Study the product manuals and common fault codes for the equipment handled by the branch.",
+     "Learn the procedure for returning faulty parts and requesting new spares from the store.",
+     "Attend a brief safety briefing on handling tools, electrical components, and customer premises.",
+     "Review the weekly route plan and confirm the locations of the customers assigned to you."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Handle solo service visits for routine complaints under the remote guidance of the supervisor.",
+     "Maintain a log of all spare parts used and inform the store when stock runs low.",
+     "Collect signed feedback from customers after each completed job and share it with the supervisor.",
+     "Learn how to escalate repeat complaints to the senior technician or branch manager.",
+     "Participate in the monthly team meeting to discuss common issues and service improvements.",
+     "Review your attendance, travel claims, and pending service reports with the admin executive.",
+     "Set personal goals for reducing repeat visits and solving more problems on the first visit."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Receive keys to the company vehicle and the toolbox assigned to you.",
+     "Get login credentials for the mobile app used to receive job assignments and update job status.",
+     "Learn how to access digital product manuals and warranty cards on the company tablet or phone.",
+     "Obtain the contact list of spare parts vendors and authorized service partners.",
+     "Understand the process to request fuel reimbursement and vehicle maintenance through the office.",
+     "Know where to find the first aid kit and fire extinguisher in the company vehicle."
+    ]
+   }
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "slug": "onboarding-checklist-for-purchase-executive-small-indian-company",
+  "title": "Onboarding Checklist for Purchase Executive – Small Indian Company",
+  "description": "Helps a new purchase executive learn vendor handling, purchase orders, and inventory basics in the first month.",
+  "sections": [
+   {
+    "heading": "Before day one",
+    "items": [
+     "Share the joining date, reporting time, and office address with the new hire.",
+     "Prepare a workstation with a desk, chair, and basic stationery.",
+     "Create a list of active vendors and pending purchase orders for review.",
+     "Set up an email ID and request system access from the admin.",
+     "Assign a teammate to guide the new hire during the first week.",
+     "Print the purchase policy and vendor contact sheet for reference."
+    ]
+   },
+   {
+    "heading": "Day one",
+    "items": [
+     "Welcome the new hire and introduce them to the team and floor layout.",
+     "Show the attendance register or biometric system and explain shift timings.",
+     "Review the company purchase process using a recent sample order.",
+     "Explain how to log calls and emails with vendors in the shared register.",
+     "Provide the employee handbook and explain leave application steps.",
+     "Set a short meeting with the reporting manager to discuss daily tasks."
+    ]
+   },
+   {
+    "heading": "First week",
+    "items": [
+     "Process at least two purchase orders under supervision and file the copies.",
+     "Call three existing vendors to confirm prices and delivery timelines.",
+     "Match two vendor invoices against delivery challans and purchase orders.",
+     "Update the stock register with received items and note any shortages.",
+     "Attend a brief meeting with the accounts team to understand payment terms.",
+     "Maintain a daily log of vendor conversations and follow-up dates."
+    ]
+   },
+   {
+    "heading": "First month",
+    "items": [
+     "Handle purchase requests for one product category independently.",
+     "Compare quotes from at least two vendors for a new requirement.",
+     "Prepare a weekly summary of pending purchase orders for the manager.",
+     "Resolve one vendor complaint or delivery delay with team support.",
+     "Reconcile the monthly vendor statement with the accounts team.",
+     "Suggest one improvement to the purchase tracking method used in the office."
+    ]
+   },
+   {
+    "heading": "Access and tools",
+    "items": [
+     "Provide login credentials for the company email and purchase tracking sheet.",
+     "Share access to the vendor contact list and price history folder.",
+     "Give access to the shared drive where purchase order templates are stored.",
+     "Issue a company SIM card or landline extension for vendor calls.",
+     "Grant view access to inventory levels and stock reorder points.",
+     "Install a basic calculator and PDF reader on the work computer."
+    ]
+   }
+  ],
+  "added": "2026-12-31"
  }
 ]
