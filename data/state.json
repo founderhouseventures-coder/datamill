@@ -20,8 +20,8 @@
   },
   "cramwise": {
    "made": 1,
-   "fails": 1,
-   "nextTry": 1798766862580,
+   "fails": 2,
+   "nextTry": 1798772696242,
    "lastOk": 1798764761462,
    "error": "The operation was aborted due to timeout"
   },
@@ -33,16 +33,16 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 1,
-   "nextTry": 1798766654973,
+   "fails": 2,
+   "nextTry": 1798772370704,
    "lastOk": 1798678000812,
    "error": "draft repeats an existing topic"
   },
   "waymark": {
-   "made": 0,
+   "made": 2,
    "fails": 0,
    "nextTry": 0,
-   "lastOk": 1798689994865
+   "lastOk": 1798769171244
   },
   "gatherly": {
    "made": 0,
@@ -65,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2027-01-01",
- "tokens": 20034,
+ "tokens": 53990,
  "aiPausedUntil": 1798764707686
 }
