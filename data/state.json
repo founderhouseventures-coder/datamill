@@ -27,8 +27,8 @@
   "campusflow": {
    "made": 0,
    "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798761117543
+   "nextTry": 1798858363489,
+   "lastOk": 1798847563489
   },
   "people-trestle": {
    "made": 0,
@@ -64,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2027-01-02",
- "tokens": 6885,
- "aiPausedUntil": 1798847534563
+ "tokens": 10433,
+ "aiPausedUntil": 1798851163494
 }
