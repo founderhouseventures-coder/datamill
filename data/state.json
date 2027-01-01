@@ -19,10 +19,10 @@
    "lastOk": 1798749140788
   },
   "cramwise": {
-   "made": 0,
-   "fails": 3,
-   "nextTry": 1798693347154,
-   "lastOk": 1798670458403,
+   "made": 1,
+   "fails": 1,
+   "nextTry": 1798766862580,
+   "lastOk": 1798764761462,
    "error": "The operation was aborted due to timeout"
   },
   "campusflow": {
@@ -33,9 +33,10 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798678000812
+   "fails": 1,
+   "nextTry": 1798766654973,
+   "lastOk": 1798678000812,
+   "error": "draft repeats an existing topic"
   },
   "waymark": {
    "made": 0,
@@ -64,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2027-01-01",
- "tokens": 3410,
+ "tokens": 20034,
  "aiPausedUntil": 1798764707686
 }

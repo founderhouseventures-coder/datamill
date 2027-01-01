@@ -1543,5 +1543,20 @@
   "answer": 1,
   "solution": "The focal length in metres is the reciprocal of the power: f = 1/5 = 0.20 m. Converting metres to centimetres (multiply by 100) gives f = 20 cm.",
   "added": "2026-12-31"
+ },
+ {
+  "id": "a-thin-convex-lens-has-focal-length-15-cm-an-object-is-place",
+  "chapter": "Physics: Ray optics",
+  "question": "A thin convex lens has focal length 15 cm. An object is placed 45 cm in front of the lens. Find the image distance measured from the lens (positive for a real image).",
+  "options": [
+   15,
+   22.5,
+   30,
+   45
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "Use the thin lens formula 1/f = 1/v + 1/u. Substitute f=15 cm and object distance u=45 cm. Solve for 1/v = 1/15 - 1/45 = 2/45. Invert to get v = 45/2 = 22.5 cm, a real image on the opposite side of the lens.",
+  "added": "2027-01-01"
  }
 ]
