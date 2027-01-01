@@ -1558,5 +1558,170 @@
   "answer": 1,
   "solution": "Use the thin lens formula 1/f = 1/v + 1/u. Substitute f=15 cm and object distance u=45 cm. Solve for 1/v = 1/15 - 1/45 = 2/45. Invert to get v = 45/2 = 22.5 cm, a real image on the opposite side of the lens.",
   "added": "2027-01-01"
+ },
+ {
+  "id": "a-constant-force-f-4-i-3-j-n-acts-on-a-2-kg-particle-as-it-m",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A constant force F = (4 i + 3 j) N acts on a 2 kg particle as it moves along a straight path from position r1 = (1 i + 2 j) m to r2 = (5 i + 6 j) m. What is the work done by this force on the particle?",
+  "options": [
+   14,
+   20,
+   28,
+   32
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "The displacement vector of the particle is delta r = r2 - r1 = (4 i + 4 j) m. The work done by a constant force is the dot product of the force and displacement vectors. Therefore, W = F . delta r = (4)(4) + (3)(4) = 28 J.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-bullet-of-mass-0-02-kg-travelling-horizontally-at-400-m-s-",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A bullet of mass 0.02 kg travelling horizontally at 400 m/s strikes a wooden block and penetrates a distance of 0.25 m before coming to rest. What is the magnitude of the average resistive force exerted by the wood on the bullet?",
+  "options": [
+   1600,
+   3200,
+   6400,
+   8000
+  ],
+  "unit": "N",
+  "answer": 2,
+  "solution": "By the work-energy theorem, the work done by the resistive force equals the change in kinetic energy of the bullet. The initial kinetic energy is 0.5 * 0.02 * 400^2 = 1600 J, and the final kinetic energy is zero. Thus, the average resistive force magnitude is F = 1600 / 0.25 = 6400 N.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-block-of-mass-4-kg-is-pushed-against-a-horizontal-spring-o",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A block of mass 4 kg is pushed against a horizontal spring of spring constant 800 N/m, compressing it by 0.3 m on a frictionless surface. Upon release from rest, the block detaches from the spring and slides over a rough horizontal section of length 1.5 m having a coefficient of kinetic friction 0.2. Take acceleration due to gravity g = 10 m/s^2. What is the kinetic energy of the block after crossing the rough section?",
+  "options": [
+   12,
+   24,
+   36,
+   48
+  ],
+  "unit": "J",
+  "answer": 1,
+  "solution": "The initial elastic potential energy stored in the spring is 0.5 * k * x^2 = 0.5 * 800 * (0.3)^2 = 36 J. As the block traverses the rough section, friction does negative work given by W = -mu * m * g * d = -(0.2)(4)(10)(1.5) = -12 J. By conservation of energy, the kinetic energy after crossing the section is 36 - 12 = 24 J.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "an-electric-pump-lifts-3600-kg-of-water-per-minute-from-a-we",
+  "chapter": "Physics: Work, energy and power",
+  "question": "An electric pump lifts 3600 kg of water per minute from a well of depth 20 m and expels it horizontally through a nozzle at a speed of 10 m/s. Take acceleration due to gravity g = 10 m/s^2. What is the minimum power delivered by the pump to the water?",
+  "options": [
+   12000,
+   15000,
+   18000,
+   24000
+  ],
+  "unit": "W",
+  "answer": 1,
+  "solution": "The rate of mass delivered is 3600 kg / 60 s = 60 kg/s. The work done per unit time includes increasing potential energy and imparting kinetic energy. Therefore, the power delivered is P = (dm/dt) * (g * h + 0.5 * v^2) = 60 * (10 * 20 + 0.5 * 10^2) = 15000 W.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-particle-of-mass-1-kg-moves-along-the-x-axis-under-a-conse",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A particle of mass 1 kg moves along the x-axis under a conservative force with potential energy U(x) = 0.5*x^4 - 4*x^2 joules, where x is in metres. If the total mechanical energy of the particle is 0 J, what is the maximum speed attained by the particle?",
+  "options": [
+   2,
+   2.83,
+   4,
+   5.66
+  ],
+  "unit": "m/s",
+  "answer": 2,
+  "solution": "The kinetic energy is maximum where the potential energy is minimum. Setting dU/dx = 2*x^3 - 8*x = 0 gives x^2 = 4, where U_min = 0.5*(16) - 4*(4) = -8 J. Since total energy E = K + U = 0 J, the maximum kinetic energy is K_max = 8 J. The maximum speed is then v_max = sqrt(2 * 8 / 1) = 4.0 m/s.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-block-of-mass-0-45-kg-is-attached-to-the-lower-end-of-a-ve",
+  "chapter": "Physics: Work, energy and power",
+  "question": "A block of mass 0.45 kg is attached to the lower end of a vertical light spring of spring constant 20 N/m. Initially, the block is supported so that the spring is unstretched, and then it is released from rest. Take acceleration due to gravity g = 10 m/s^2. What is the maximum speed attained by the block during its vertical fall?",
+  "options": [
+   1.06,
+   1.5,
+   2.25,
+   3
+  ],
+  "unit": "m/s",
+  "answer": 1,
+  "solution": "Maximum speed is achieved at the equilibrium position where the net force is zero: k * x = m * g, giving x = 0.225 m. By the work-energy theorem, the maximum kinetic energy is K_max = m * g * x - 0.5 * k * x^2 = 0.50625 J. Solving 0.5 * m * v_max^2 = 0.50625 J yields v_max = sqrt(2 * 0.50625 / 0.45) = 1.5 m/s.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-fish-rests-at-the-bottom-of-a-beaker-filled-with-water-to-",
+  "chapter": "Physics: Ray optics",
+  "question": "A fish rests at the bottom of a beaker filled with water to a real depth of 12 cm. The refractive index of water is 4/3. Viewed from air above, what is the apparent depth of the fish?",
+  "options": [
+   8,
+   9,
+   12,
+   16
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "For near normal viewing, apparent depth equals real depth divided by the refractive index of the medium. Substituting 12 cm and 4/3 gives 9 cm. The fish therefore appears closer to the surface.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-small-object-is-placed-30-cm-in-front-of-a-thin-convex-len",
+  "chapter": "Physics: Ray optics",
+  "question": "A small object is placed 30 cm in front of a thin convex lens of focal length 10 cm. What is the image distance from the lens?",
+  "options": [
+   6,
+   15,
+   20,
+   30
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "Using the thin lens formula for a real object and convex lens, image distance equals object distance times focal length divided by object distance minus focal length. Substitution gives 15 cm on the other side of the lens.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "parallel-rays-in-air-strike-a-convex-spherical-glass-surface",
+  "chapter": "Physics: Ray optics",
+  "question": "Parallel rays in air strike a convex spherical glass surface of radius of curvature 20 cm that separates air from glass of refractive index 1.5. At what distance inside the glass is the image formed?",
+  "options": [
+   20,
+   30,
+   40,
+   60
+  ],
+  "unit": "cm",
+  "answer": 3,
+  "solution": "For refraction at a spherical surface with the object at infinity, image distance equals refractive index times radius divided by refractive index minus one. Substitution yields 60 cm inside the glass.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "a-glass-prism-has-a-refracting-angle-of-60-degrees-and-produ",
+  "chapter": "Physics: Ray optics",
+  "question": "A glass prism has a refracting angle of 60 degrees and produces an angle of minimum deviation of 30 degrees. What is its refractive index?",
+  "options": [
+   1.22,
+   1.41,
+   1.5,
+   1.73
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "At minimum deviation, refractive index equals sine of half the sum of prism angle and deviation divided by sine of half the prism angle. Using 60 degrees and 30 degrees gives sine 45 divided by sine 30, which is about 1.41.",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "two-thin-convex-lenses-of-focal-lengths-20-cm-and-30-cm-are-",
+  "chapter": "Physics: Ray optics",
+  "question": "Two thin convex lenses of focal lengths 20 cm and 30 cm are placed coaxially with a separation of 10 cm in air. What is the equivalent focal length of the combination?",
+  "options": [
+   12,
+   15,
+   25,
+   60
+  ],
+  "unit": "cm",
+  "answer": 1,
+  "solution": "The equivalent focal length of two separated thin lenses follows from the sum of their powers minus the separation divided by the product of focal lengths. Substitution gives 15 cm.",
+  "added": "2027-01-01"
  }
 ]
