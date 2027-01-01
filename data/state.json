@@ -1,31 +1,31 @@
 {
  "jobs": {
   "grant-firn": {
-   "made": 30,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798745501923
   },
   "framescout": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798745510372
   },
   "kisansetu": {
-   "made": 4,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798749140788
   },
   "cramwise": {
-   "made": 12,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798773230380
   },
   "campusflow": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798761117543
@@ -38,13 +38,13 @@
    "error": "draft repeats an existing topic"
   },
   "waymark": {
-   "made": 2,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798769171244
   },
   "gatherly": {
-   "made": 1,
+   "made": 0,
    "fails": 0,
    "nextTry": 0,
    "lastOk": 1798775212774
@@ -63,7 +63,7 @@
   }
  },
  "budget": 90000,
- "day": "2027-01-01",
- "tokens": 90801,
+ "day": "2027-01-02",
+ "tokens": 0,
  "aiPausedUntil": 1798778863308
 }
