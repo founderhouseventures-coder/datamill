@@ -1030,5 +1030,132 @@
    }
   ],
   "added": "2027-01-01"
+ },
+ {
+  "slug": "neighborhood-children-s-drawing-and-storytelling-afternoon-india",
+  "title": "Neighborhood Children's Drawing and Storytelling Afternoon (India)",
+  "description": "A small community gathering where local children draw pictures and share short stories in a park or common area.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Choose a shaded park or society lawn and confirm the date with parents one week ahead.",
+     "Make a simple list of attending children and their ages with contact numbers.",
+     "Ask each child to bring a small drawing pad or notebook.",
+     "Arrange a few mats or low stools for sitting on the ground.",
+     "Confirm a volunteer to tell a short story at the start.",
+     "Check that the area has drinking water and a first aid box nearby."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "Welcome children and parents and mark attendance on the list.",
+     "Begin with a ten-minute group story told by the volunteer.",
+     "Hand out drawing paper and colors for the children to start.",
+     "Let children walk around and describe each other's drawings in turns.",
+     "Serve light snacks and water during a short break.",
+     "Collect finished drawings for a quick display on a wall or string.",
+     "Thank everyone and note feedback for the next gathering."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator: handles date, venue, and parent communication.",
+     "Story volunteer: tells a short, simple story to open the session.",
+     "Art helper: distributes paper and colors and refills them as needed.",
+     "Snack server: sets out snacks and water and cleans up after the break.",
+     "Safety monitor: watches children near the road or water source.",
+     "Photographer: takes a few photos of drawings and smiling faces with permission."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Drawing paper and notebooks for each child.",
+     "Crayons, colored pencils, and erasers in a shared box.",
+     "Mats or low plastic stools for sitting outdoors.",
+     "A portable speaker or microphone if the park is large.",
+     "Drinking water bottles and disposable cups.",
+     "A first aid box with bandages and antiseptic wipes.",
+     "Clothesline and clips to display finished drawings."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Collect all leftover paper, colors, and trash from the venue.",
+     "Store drawings safely or return them to the children.",
+     "Send a thank-you message to parents and volunteers.",
+     "Write down what worked well and what to change next time.",
+     "Check the venue for any damage and report it if needed."
+    ]
+   }
+  ],
+  "added": "2027-01-02"
+ },
+ {
+  "slug": "neighborhood-sunday-tree-plantation-and-care-drive",
+  "title": "Neighborhood Sunday Tree Plantation and Care Drive",
+  "description": "Plan a small local tree planting event with residents in India.",
+  "sections": [
+   {
+    "heading": "Before the event",
+    "items": [
+     "Choose a sunny open space in the neighborhood and get permission from the local authority or society.",
+     "Select native saplings that suit the local soil and weather.",
+     "Invite neighbors through a notice board and a simple message group two weeks ahead.",
+     "Ask each household to bring one small digging tool and a water container.",
+     "Assign a date early in the morning to avoid heat and traffic.",
+     "Check that saplings are healthy and free from pests before bringing them."
+    ]
+   },
+   {
+    "heading": "Run sheet",
+    "items": [
+     "Gather at the meeting point by 7:00 am for a short welcome and safety talk.",
+     "Mark planting spots with sticks and keep at least two meters between each sapling.",
+     "Dig holes, place saplings, fill soil, and press gently around the base.",
+     "Water each sapling immediately after planting.",
+     "Tie a soft support stick to each sapling if needed.",
+     "Take a group photo and note the location of each planted tree."
+    ]
+   },
+   {
+    "heading": "People and roles",
+    "items": [
+     "Event coordinator to manage the schedule and talk to local authorities.",
+     "Sapling in-charge to check plant quality and hand them out.",
+     "Digging team leader to guide volunteers on hole size and spacing.",
+     "Watering team leader to ensure every sapling gets water.",
+     "First aid volunteer to handle minor cuts or insect bites.",
+     "Record keeper to write down names of volunteers and tree locations."
+    ]
+   },
+   {
+    "heading": "Supplies",
+    "items": [
+     "Healthy native saplings in biodegradable bags.",
+     "Shovels and small hand trowels for digging.",
+     "Watering cans or buckets filled with water.",
+     "Wooden stakes and soft cloth ties for support.",
+     "Gloves and hand sanitizer for volunteers.",
+     "A notebook and pen for recording details."
+    ]
+   },
+   {
+    "heading": "After the event",
+    "items": [
+     "Water the saplings every morning for the first two weeks.",
+     "Put up a simple sign asking people not to step on the young plants.",
+     "Assign one neighbor each week to check soil moisture and remove weeds.",
+     "Replace any sapling that does not survive within a month.",
+     "Share photos and growth updates with the neighborhood group.",
+     "Plan a follow-up meet after six months to review tree health."
+    ]
+   }
+  ],
+  "added": "2027-01-02"
  }
 ]
