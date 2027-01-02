@@ -1723,5 +1723,125 @@
   "answer": 1,
   "solution": "The equivalent focal length of two separated thin lenses follows from the sum of their powers minus the separation divided by the product of focal lengths. Substitution gives 15 cm.",
   "added": "2027-01-01"
+ },
+ {
+  "id": "calculate-the-heat-required-to-raise-2-00-g-of-water-from-25",
+  "chapter": "Chemistry: Thermochemistry",
+  "question": "Calculate the heat required to raise 2.00 g of water from 25 °C to 80 °C. Specific heat of water = 4.18 J g⁻¹ °C⁻¹.",
+  "options": [
+   380,
+   420,
+   460,
+   500
+  ],
+  "unit": "J",
+  "answer": 2,
+  "solution": "Find the temperature change: 80‑25 = 55 °C. Multiply the mass by the specific heat: 2.00 g × 4.18 J g⁻¹ °C⁻¹ = 8.36 J °C⁻¹. Finally, 8.36 × 55 = 459.8 J, which rounds to 460 J.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-calorimeter-of-heat-capacity-0-150-kj-k-1-contains-100-g-w",
+  "chapter": "Chemistry: Thermochemistry",
+  "question": "A calorimeter of heat capacity 0.150 kJ K⁻¹ contains 100 g water at 25 °C. A 3.00 g metal initially at 120 °C is placed in it and the final temperature becomes 30 °C. Find the metal’s specific heat capacity (J g⁻¹ °C⁻¹).",
+  "options": [
+   8.9,
+   9.8,
+   10.5,
+   11.2
+  ],
+  "unit": "J g⁻¹ °C⁻¹",
+  "answer": 2,
+  "solution": "Heat gained by water: 100 g·4.18 J g⁻¹ °C⁻¹·5 °C = 2090 J = 2.09 kJ. Heat gained by calorimeter: 0.150 kJ K⁻¹·5 K = 0.75 kJ. Total gained = 2.84 kJ. Heat lost by metal = m·c·ΔT = 3 g·c·90 °C. Convert to kJ: 0.003·c·90 = 0.27 c kJ. Equate 0.27 c = 2.84 → c = 10.5 J g⁻¹ °C⁻¹.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-250-w-electric-heater-runs-for-2-5-minutes-how-much-heat-e",
+  "chapter": "Chemistry: Thermochemistry",
+  "question": "A 250 W electric heater runs for 2.5 minutes. How much heat energy is supplied?",
+  "options": [
+   35,
+   37.5,
+   40,
+   42.5
+  ],
+  "unit": "kJ",
+  "answer": 1,
+  "solution": "Convert time to seconds: 2.5 min × 60 s min⁻¹ = 150 s. Energy = power × time = 250 W × 150 s = 37500 J = 37.5 kJ.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-fair-coin-is-tossed-3-times-what-is-the-probability-of-get",
+  "chapter": "Maths: Probability",
+  "question": "A fair coin is tossed 3 times. What is the probability of getting exactly 2 heads?",
+  "options": [
+   0.125,
+   0.25,
+   0.375,
+   0.5
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "A fair coin tossed three times has eight equally likely outcomes. Exactly two heads appear in three of these outcomes. Dividing the favorable cases by the total cases gives the required probability.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-bag-contains-4-red-and-6-blue-balls-two-balls-are-drawn-at",
+  "chapter": "Maths: Probability",
+  "question": "A bag contains 4 red and 6 blue balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "options": [
+   0.0667,
+   0.133,
+   0.16,
+   0.4
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "The probability that the first ball drawn is red is 4 out of 10. Without replacement, the second ball has a 3 out of 9 chance of being red. Multiplying these conditional probabilities gives the answer.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "two-fair-six-sided-dice-are-rolled-what-is-the-probability-t",
+  "chapter": "Maths: Probability",
+  "question": "Two fair six-sided dice are rolled. What is the probability that the sum is 7 or 11?",
+  "options": [
+   0.111,
+   0.167,
+   0.222,
+   0.278
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "Rolling two dice produces 36 equally likely ordered pairs. Six pairs sum to 7 and two pairs sum to 11. Adding these favorable pairs and dividing by 36 yields the probability.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-box-contains-3-defective-and-7-non-defective-bulbs-three-b",
+  "chapter": "Maths: Probability",
+  "question": "A box contains 3 defective and 7 non-defective bulbs. Three bulbs are chosen at random without replacement. What is the probability that exactly one is defective?",
+  "options": [
+   0.21,
+   0.315,
+   0.525,
+   0.63
+  ],
+  "unit": "",
+  "answer": 2,
+  "solution": "There are three possible positions for the single defective bulb among the three draws. For any fixed position, multiply the probabilities of drawing defective, non-defective, then non-defective without replacement. Adding the three identical cases gives the final probability.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "in-a-group-of-8-people-what-is-the-probability-that-at-least",
+  "chapter": "Maths: Probability",
+  "question": "In a group of 8 people, what is the probability that at least two share the same birth month? Assume all 12 months are equally likely and independent.",
+  "options": [
+   0.0464,
+   0.5,
+   0.833,
+   0.954
+  ],
+  "unit": "",
+  "answer": 3,
+  "solution": "First find the probability that all eight people have distinct birth months by multiplying the fractions of unused months. Subtract this value from one to obtain the probability that at least two share a month.",
+  "added": "2027-01-02"
  }
 ]

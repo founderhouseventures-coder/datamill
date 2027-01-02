@@ -19,10 +19,10 @@
    "lastOk": 1798836457438
   },
   "cramwise": {
-   "made": 0,
+   "made": 8,
    "fails": 1,
-   "nextTry": 1798853231195,
-   "lastOk": 1798773230380,
+   "nextTry": 1798857299432,
+   "lastOk": 1798855416300,
    "error": "The operation was aborted due to timeout"
   },
   "campusflow": {
@@ -40,9 +40,10 @@
   },
   "waymark": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798769171244
+   "fails": 1,
+   "nextTry": 1798857164486,
+   "lastOk": 1798769171244,
+   "error": "editor scored 6: Safe and broadly accurate, but too generic to execute: no flour types, hydration ratios, discard amounts, temperatures, or gram measurements despite recommending a scale. A real reade"
   },
   "gatherly": {
    "made": 0,
@@ -65,6 +66,6 @@
  },
  "budget": 90000,
  "day": "2027-01-02",
- "tokens": 22004,
+ "tokens": 58021,
  "aiPausedUntil": 1798851163494
 }
