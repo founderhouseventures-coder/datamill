@@ -1429,5 +1429,164 @@
    }
   ],
   "added": "2027-01-01"
+ },
+ {
+  "slug": "physics-ray-optics-class-test-1",
+  "title": "Physics: Ray optics: class test 1",
+  "description": "Ten checked questions on Physics: Ray optics, with an answer key.",
+  "chapter": "Physics: Ray optics",
+  "questions": [
+   {
+    "id": "a-convex-lens-of-focal-length-20-cm-forms-an-image-of-a-cand",
+    "chapter": "Physics: Ray optics",
+    "question": "A convex lens of focal length 20 cm forms an image of a candle placed 30 cm from the lens. Find the image distance from the lens (real image side).",
+    "options": [
+     45,
+     60,
+     75,
+     90
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "Use the thin‑lens formula 1/f = 1/v + 1/u with u = 30 cm and f = 20 cm. Rearrange to 1/v = 1/f - 1/u. Substituting the numbers gives 1/v = 1/20 - 1/30 = 1/60, so v = 60 cm on the image side.",
+    "added": "2026-12-31"
+   },
+   {
+    "id": "two-thin-lenses-are-in-contact-a-convex-lens-f1-12-cm-and-a-",
+    "chapter": "Physics: Ray optics",
+    "question": "Two thin lenses are in contact: a convex lens f1 = +12 cm and a concave lens f2 = -18 cm. An object is placed 30 cm to the left of the combination. Find the image distance from the lens system (positive if on the image side).",
+    "options": [
+     -240,
+     -210,
+     -180,
+     -150
+    ],
+    "unit": "cm",
+    "answer": 2,
+    "solution": "First find the equivalent focal length: 1/f_eq = 1/12 + 1/(-18) = 1/36, so f_eq = 36 cm. Use the lens formula with u = 30 cm: 1/v = 1/f_eq - 1/u = 1/36 - 1/30 = -1/180, giving v = -180 cm. The negative sign indicates a virtual image on the object side.",
+    "added": "2026-12-31"
+   },
+   {
+    "id": "a-magnifying-glass-has-a-power-of-5-dioptres-in-air-what-is-",
+    "chapter": "Physics: Ray optics",
+    "question": "A magnifying glass has a power of +5 dioptres in air. What is its focal length in centimetres?",
+    "options": [
+     10,
+     20,
+     30,
+     40
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "The focal length in metres is the reciprocal of the power: f = 1/5 = 0.20 m. Converting metres to centimetres (multiply by 100) gives f = 20 cm.",
+    "added": "2026-12-31"
+   },
+   {
+    "id": "a-thin-convex-lens-has-focal-length-15-cm-an-object-is-place",
+    "chapter": "Physics: Ray optics",
+    "question": "A thin convex lens has focal length 15 cm. An object is placed 45 cm in front of the lens. Find the image distance measured from the lens (positive for a real image).",
+    "options": [
+     15,
+     22.5,
+     30,
+     45
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "Use the thin lens formula 1/f = 1/v + 1/u. Substitute f=15 cm and object distance u=45 cm. Solve for 1/v = 1/15 - 1/45 = 2/45. Invert to get v = 45/2 = 22.5 cm, a real image on the opposite side of the lens.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "a-fish-rests-at-the-bottom-of-a-beaker-filled-with-water-to-",
+    "chapter": "Physics: Ray optics",
+    "question": "A fish rests at the bottom of a beaker filled with water to a real depth of 12 cm. The refractive index of water is 4/3. Viewed from air above, what is the apparent depth of the fish?",
+    "options": [
+     8,
+     9,
+     12,
+     16
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "For near normal viewing, apparent depth equals real depth divided by the refractive index of the medium. Substituting 12 cm and 4/3 gives 9 cm. The fish therefore appears closer to the surface.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "a-small-object-is-placed-30-cm-in-front-of-a-thin-convex-len",
+    "chapter": "Physics: Ray optics",
+    "question": "A small object is placed 30 cm in front of a thin convex lens of focal length 10 cm. What is the image distance from the lens?",
+    "options": [
+     6,
+     15,
+     20,
+     30
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "Using the thin lens formula for a real object and convex lens, image distance equals object distance times focal length divided by object distance minus focal length. Substitution gives 15 cm on the other side of the lens.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "parallel-rays-in-air-strike-a-convex-spherical-glass-surface",
+    "chapter": "Physics: Ray optics",
+    "question": "Parallel rays in air strike a convex spherical glass surface of radius of curvature 20 cm that separates air from glass of refractive index 1.5. At what distance inside the glass is the image formed?",
+    "options": [
+     20,
+     30,
+     40,
+     60
+    ],
+    "unit": "cm",
+    "answer": 3,
+    "solution": "For refraction at a spherical surface with the object at infinity, image distance equals refractive index times radius divided by refractive index minus one. Substitution yields 60 cm inside the glass.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "a-glass-prism-has-a-refracting-angle-of-60-degrees-and-produ",
+    "chapter": "Physics: Ray optics",
+    "question": "A glass prism has a refracting angle of 60 degrees and produces an angle of minimum deviation of 30 degrees. What is its refractive index?",
+    "options": [
+     1.22,
+     1.41,
+     1.5,
+     1.73
+    ],
+    "unit": "",
+    "answer": 1,
+    "solution": "At minimum deviation, refractive index equals sine of half the sum of prism angle and deviation divided by sine of half the prism angle. Using 60 degrees and 30 degrees gives sine 45 divided by sine 30, which is about 1.41.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "two-thin-convex-lenses-of-focal-lengths-20-cm-and-30-cm-are-",
+    "chapter": "Physics: Ray optics",
+    "question": "Two thin convex lenses of focal lengths 20 cm and 30 cm are placed coaxially with a separation of 10 cm in air. What is the equivalent focal length of the combination?",
+    "options": [
+     12,
+     15,
+     25,
+     60
+    ],
+    "unit": "cm",
+    "answer": 1,
+    "solution": "The equivalent focal length of two separated thin lenses follows from the sum of their powers minus the separation divided by the product of focal lengths. Substitution gives 15 cm.",
+    "added": "2027-01-01"
+   },
+   {
+    "id": "a-ray-of-light-reflects-off-a-plane-mirror-if-the-angle-betw",
+    "chapter": "Physics: Ray optics",
+    "question": "A ray of light reflects off a plane mirror. If the angle between the incident ray and the mirror's surface is 25 degrees, what is the angle of reflection in degrees?",
+    "options": [
+     25,
+     50,
+     65,
+     90
+    ],
+    "unit": "degrees",
+    "answer": 1,
+    "solution": "The angle of incidence equals the angle of reflection. Since the given angle is measured from the mirror's surface, the angle of incidence is 25 degrees. Doubling this gives the angle between the incident and reflected rays.",
+    "added": "2027-01-02"
+   }
+  ],
+  "added": "2027-01-02"
  }
 ]
