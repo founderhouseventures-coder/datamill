@@ -1843,5 +1843,65 @@
   "answer": 3,
   "solution": "First find the probability that all eight people have distinct birth months by multiplying the fractions of unused months. Subtract this value from one to obtain the probability that at least two share a month.",
   "added": "2027-01-02"
+ },
+ {
+  "id": "a-ray-of-light-reflects-off-a-plane-mirror-if-the-angle-betw",
+  "chapter": "Physics: Ray optics",
+  "question": "A ray of light reflects off a plane mirror. If the angle between the incident ray and the mirror's surface is 25 degrees, what is the angle of reflection in degrees?",
+  "options": [
+   25,
+   50,
+   65,
+   90
+  ],
+  "unit": "degrees",
+  "answer": 1,
+  "solution": "The angle of incidence equals the angle of reflection. Since the given angle is measured from the mirror's surface, the angle of incidence is 25 degrees. Doubling this gives the angle between the incident and reflected rays.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "how-many-molecules-are-present-in-18-0-g-of-water-h2o-molar-",
+  "chapter": "Chemistry: Mole concept",
+  "question": "How many molecules are present in 18.0 g of water (H2O)? (Molar mass of H2O = 18.0 g/mol, Avogadro's number = 6.022e23 mol-1)",
+  "options": [
+   3.01e+23,
+   6.02e+23,
+   9.03e+23,
+   1.2e+24
+  ],
+  "unit": "molecules",
+  "answer": 1,
+  "solution": "First calculate the number of moles by dividing mass by molar mass. Then use Avogadro's number to convert moles to molecules.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-card-is-drawn-from-a-well-shuffled-pack-of-52-cards-what-i",
+  "chapter": "Maths: Probability",
+  "question": "A card is drawn from a well shuffled pack of 52 cards. What is the probability that it is either a heart or a queen?",
+  "options": [
+   0.25,
+   0.308,
+   0.365,
+   0.4
+  ],
+  "unit": "",
+  "answer": 1,
+  "solution": "There are 13 hearts and 4 queens. Queen of hearts counted twice, so use inclusion-exclusion. Result is 16/52.",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "a-fair-coin-is-tossed-until-first-head-appears-what-is-the-p",
+  "chapter": "Maths: Probability",
+  "question": "A fair coin is tossed until first head appears. What is the probability that it takes exactly 4 tosses?",
+  "options": [
+   0.0625,
+   0.125,
+   0.188,
+   0.25
+  ],
+  "unit": "",
+  "answer": 0,
+  "solution": "Need first three tosses tails and fourth head. Each toss independent with probability 1/2. Product gives 1/16.",
+  "added": "2027-01-02"
  }
 ]

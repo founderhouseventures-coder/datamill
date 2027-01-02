@@ -19,17 +19,16 @@
    "lastOk": 1798836457438
   },
   "cramwise": {
-   "made": 8,
-   "fails": 1,
-   "nextTry": 1798857299432,
-   "lastOk": 1798855416300,
-   "error": "The operation was aborted due to timeout"
+   "made": 12,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798859731880
   },
   "campusflow": {
    "made": 0,
    "fails": 0,
-   "nextTry": 1798858363489,
-   "lastOk": 1798847563489
+   "nextTry": 1798870462102,
+   "lastOk": 1798859662102
   },
   "people-trestle": {
    "made": 0,
@@ -39,11 +38,10 @@
    "error": "draft repeats an existing topic"
   },
   "waymark": {
-   "made": 0,
-   "fails": 1,
-   "nextTry": 1798857164486,
-   "lastOk": 1798769171244,
-   "error": "editor scored 6: Safe and broadly accurate, but too generic to execute: no flour types, hydration ratios, discard amounts, temperatures, or gram measurements despite recommending a scale. A real reade"
+   "made": 2,
+   "fails": 0,
+   "nextTry": 0,
+   "lastOk": 1798859684305
   },
   "gatherly": {
    "made": 0,
@@ -66,6 +64,6 @@
  },
  "budget": 90000,
  "day": "2027-01-02",
- "tokens": 58021,
+ "tokens": 68860,
  "aiPausedUntil": 1798851163494
 }
