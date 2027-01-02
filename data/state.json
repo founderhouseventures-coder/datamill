@@ -20,9 +20,10 @@
   },
   "cramwise": {
    "made": 0,
-   "fails": 0,
-   "nextTry": 0,
-   "lastOk": 1798773230380
+   "fails": 1,
+   "nextTry": 1798853231195,
+   "lastOk": 1798773230380,
+   "error": "The operation was aborted due to timeout"
   },
   "campusflow": {
    "made": 0,
@@ -32,8 +33,8 @@
   },
   "people-trestle": {
    "made": 0,
-   "fails": 3,
-   "nextTry": 1798780290361,
+   "fails": 4,
+   "nextTry": 1798865620532,
    "lastOk": 1798678000812,
    "error": "draft repeats an existing topic"
   },
@@ -64,6 +65,6 @@
  },
  "budget": 90000,
  "day": "2027-01-02",
- "tokens": 10433,
+ "tokens": 22004,
  "aiPausedUntil": 1798851163494
 }
